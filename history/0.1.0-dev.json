@@ -1,0 +1,10 @@
+{
+  "Source/FactoryIndustry/FactoryIndustry.Build.cs": "956f50b0f611d6f4817aa1324acbb14930f6ae631d95b768c71532820729bc12",
+  "Source/FactoryIndustry/Private/FactoryIndustry.cpp": "db734651c27592d7201a6371d7d8571a8b3dec883d98be84f54efb15a5a63bd8",
+  "Source/FactoryIndustry/Private/IndustryCatalogue.cpp": "887ff106a33c264a34d310738247da7524f453f799045bfbac06cad9818207c7",
+  "Source/FactoryIndustry/Private/IndustryProducerCompatibility.cpp": "4d692b06f640c1c815b252127bcfdef5b22079d19f1abb28851b2baa462827c3",
+  "Source/FactoryIndustry/Private/IndustryWorkshop.cpp": "68e8d24a2d57987557527e2c7ec0578855ea1788284a0cc355f64e0e4517c025",
+  "Source/FactoryIndustry/Public/IndustryCatalogue.h": "d4895d75e48e079cb44865c9fe091a5605172b6e03c7ef73d1e57d8670f9f43f",
+  "Source/FactoryIndustry/Public/IndustryProducerCompatibility.h": "870de1232b830fac30de06cf41d769582057a8d120f55e54afd32bf9a87385ac",
+  "Source/FactoryIndustry/Public/IndustryWorkshop.h": "4d6c66bd4f826043bc446113162e6ce80f7a41075b7f3429d0ca75c5840bd60a"
+}
