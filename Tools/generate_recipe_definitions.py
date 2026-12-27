@@ -1,11 +1,11 @@
-"""Emit reusable recipes and the binding table for retained campaign identities."""
+"""Legacy generator retained as provenance only. Use export-handoff.cjs for the current snapshot."""
 
 from pathlib import Path
 import re
 
 
 MODULAR = Path(__file__).resolve().parents[3]
-SOURCE = MODULAR / "mods/OvertimeDev/Source/Highwater/Private/WorksCatalog.cpp"
+SOURCE = MODULAR / "Reference/PreGrid/mods/OvertimeDev/Source/Highwater/Private/WorksCatalog.cpp"
 PRIVATE = MODULAR / "Modules/Overtime/Source/Highwater/Private"
 INDUSTRY = MODULAR / "Modules/FactoryIndustry/Source/FactoryIndustry/Private"
 ROW = re.compile(r"^ GetMutableDefault<(UHWMake\w+)>\(\)->Setup\((.*)\);$", re.M)
@@ -24,6 +24,7 @@ def binding(symbol):
 
 
 def main():
+    raise RuntimeError("Legacy cross-module generator retired. Use Tools/export-handoff.cjs.")
     frozen = SOURCE.read_text(encoding="utf-8")
     original = PRIVATE / "WorksCatalog.cpp"
     campaign = original.read_text(encoding="utf-8")

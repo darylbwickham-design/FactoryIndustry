@@ -3,12 +3,12 @@
 // Measurements in cm. The vanilla Manufacturer uses four 400 cm bays.
 const fs = require('node:fs'), path = require('node:path'), assert = require('node:assert/strict');
 const root = path.resolve(__dirname,'../../..'), home = path.join(root,'IndustryGrid');
-const modular = path.resolve(root,'../OvertimeModular');
+const modular = path.resolve(root,'Reference/PreGrid');
 const original = path.join(modular,'Recovered-821/Raw');
 const tools = path.join(modular,'mods/OvertimeDev/Tools');
 const source = path.resolve(__dirname,'../Source/FactoryIndustry/Private');
 const baseline = path.join(home,'baseline-043/FactoryIndustry/Source/FactoryIndustry/Private');
-process.env.HW_ART6 = path.join(home,'ModelQA');
+process.env.HW_ART6 = path.resolve(__dirname,'../.qa/grid');
 const {buildings} = require(path.join(tools,'catalog.cjs'));
 const art = name => require(path.join(tools,'Art',name+'.cjs'));
 const layout = art('port-layout');
