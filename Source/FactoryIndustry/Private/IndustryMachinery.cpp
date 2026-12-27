@@ -1,5 +1,8 @@
 
 #include "IndustryMachinery.h"
+#include "IndustryWorkshop.h"
+#include "IndustryBenchTools.h"
+#include "IndustryProviderRegistry.h"
 #include "Components/BoxComponent.h"
 #include "Engine/StaticMesh.h"
 #include "Engine/Texture2D.h"
@@ -39,11 +42,12 @@ namespace IndustryHardware
   #include "WorksVolumes.inl"
   Add(-L*.5+4,-W*.5+4,1,L*.5-4,W*.5-4,H);
  }
- void Ladder(AActor* Owner,USceneComponent* Frame,int32 Index,double X,double Y,double Start,double Top)
+ void Ladder(AActor* Owner,USceneComponent* Frame,int32 Index,double X,double Y,double Start,double Top,double Outward=-90.)
  {
   auto* Rungs=Owner->CreateDefaultSubobject<UFGLadderComponent>(FName(*FString::Printf(TEXT("HWLadder%d"),Index)));
   Rungs->SetupAttachment(Frame);
-  Rungs->SetRelativeLocationAndRotation(FVector(X,Y-42.,(Start+Top+10.)*.5),FRotator(0.,90.,0.));
+  const FRotator Facing(0.,FRotator::NormalizeAxis(Outward+180.),0.);
+  Rungs->SetRelativeLocationAndRotation(FVector(X,Y,(Start+Top+10.)*.5)-Facing.Vector()*42.,Facing);
   Rungs->SetBoxExtent(FVector(43,39,(Top-Start+10.)*.5),false);
   Rungs->SetCanEverAffectNavigation(false);
   Rungs->SetCollisionEnabled(ECollisionEnabled::QueryOnly);
@@ -53,11 +57,12 @@ namespace IndustryHardware
   Rungs->mClimbableLookAngle=55.f;
   Rungs->mEndClimbingLookAngle=78.f;
  }
- void Dock(AActor* Owner,USceneComponent* Frame,FVector Position)
+ void Dock(AActor* Owner,USceneComponent* Frame,FVector Position,double Yaw=-90.,int32 Index=0)
  {
-  auto* Port=Owner->CreateDefaultSubobject<UFGAttachmentPointComponent>(TEXT("Walkway"));
+  const FName Name=Index?FName(*FString::Printf(TEXT("Walkway%d"),Index)):FName(TEXT("Walkway"));
+  auto* Port=Owner->CreateDefaultSubobject<UFGAttachmentPointComponent>(Name);
   Port->SetupAttachment(Frame);
-  Port->SetRelativeLocationAndRotation(Position,FRotator(0.,-90.,0.));
+  Port->SetRelativeLocationAndRotation(Position,FRotator(0.,Yaw,0.));
   static ConstructorHelpers::FClassFinder<UFGAttachmentPointType> Walkway(TEXT("/Game/FactoryGame/Buildable/-Shared/AttachmentPointTypes/APT_Walkway"));
   // These two editor defaults are private in the 1.1 SDK.
   auto* Type=FindFProperty<FClassProperty>(Port->GetClass(),TEXT("mType"));
@@ -72,16 +77,39 @@ namespace IndustryHardware
  // including those reconstructed during a save load.
  void RegisterDeck(AFGBuildable* Owner,TArray<FFGAttachmentPoint>& Points)
  {
-  auto* Port=Owner->FindComponentByClass<UFGAttachmentPointComponent>();
-  if(!Port)return;
-  FFGAttachmentPoint Point=Port->CreateAttachmentPoint(Owner);
-  Point.RelativeTransform=Port->GetRelativeTransform();
-  Point.Owner=Owner;
-  for(auto& P:Points)if(P.Type==Point.Type&&P.RelativeTransform.Equals(Point.RelativeTransform))return;
-  Points.Add(Point);
+  TInlineComponentArray<UFGAttachmentPointComponent*> Ports(Owner);
+  for(auto* Port:Ports){
+   if(Port->GetAttachmentPointUsage()==EAttachmentPointUsage::EAPU_HologramOnly)continue;
+   FFGAttachmentPoint Point=Port->CreateAttachmentPoint(Owner);
+   Point.RelativeTransform=Port->GetRelativeTransform();
+   Point.Owner=Owner;
+   if(Point.Type&&!Points.ContainsByPredicate([&](const auto& P){return P.Type==Point.Type&&P.RelativeTransform.Equals(Point.RelativeTransform);}))Points.Add(Point);
+  }
  }
  void Access(AActor* Owner,USceneComponent* Frame,const TCHAR* Key)
  {
+  // Keep the original ladder and forward dock names stable on saved machines.
+  struct FEntry { const TCHAR* Key; int32 X,Y,Z,Yaw; bool bLadder; };
+  static constexpr FEntry Entries[]={
+#include "IndustryCatwalks.inl"
+  };
+  int32 Docks=0,Climbs=100;
+  for(const FEntry& E:Entries){
+   if(FCString::Strcmp(Key,E.Key))continue;
+   if(E.bLadder)Ladder(Owner,Frame,Climbs++,E.X,E.Y,0,E.Z,E.Yaw);
+   else Dock(Owner,Frame,FVector(E.X,E.Y,E.Z),E.Yaw,++Docks);
+  }
+  if(Docks){
+   auto* Deck=Owner->CreateDefaultSubobject<UStaticMeshComponent>(TEXT("AccessExtension"));
+   const FString Name=FString(TEXT("SM_FI_Walk_"))+Key;
+   ConstructorHelpers::FObjectFinder<UStaticMesh> Shape(*(TEXT("/FactoryIndustry/Works/")+Name+TEXT(".")+Name));
+   Deck->SetStaticMesh(Shape.Object);
+   Deck->SetupAttachment(Frame);
+   Deck->SetMobility(EComponentMobility::Static);
+   Deck->SetCollisionProfileName(TEXT("BlockAll"));
+   Deck->SetGenerateOverlapEvents(false);
+   Deck->SetCanEverAffectNavigation(false);
+  }
   #include "WorksAccess.inl"
  }
  const TCHAR* BodyAsset(const TCHAR* Key)
@@ -101,6 +129,20 @@ namespace IndustryHardware
   Model->SetCollisionProfileName(TEXT("BlockAll"));
   ConstructorHelpers::FObjectFinder<UStaticMesh> Shape(*IndustryArtPath(FString(TEXT("SM_"))+BodyAsset(Key)));
   Model->SetStaticMesh(Shape.Object);
+  static const TSet<FName> Auxiliaries={
+#include "IndustryServices.inl"
+  };
+  if(Auxiliaries.Contains(FName(Key))){
+   auto* Service=Owner->CreateDefaultSubobject<UStaticMeshComponent>(TEXT("AuxiliaryEquipment"));
+   const FString Name=FString(TEXT("SM_FI_Service_"))+Key;
+   ConstructorHelpers::FObjectFinder<UStaticMesh> Detail(*(TEXT("/FactoryIndustry/Works/")+Name+TEXT(".")+Name));
+   Service->SetStaticMesh(Detail.Object);
+   Service->SetupAttachment(Model);
+   Service->SetMobility(EComponentMobility::Static);
+   Service->SetCollisionEnabled(ECollisionEnabled::NoCollision);
+   Service->SetGenerateOverlapEvents(false);
+   Service->SetCanEverAffectNavigation(false);
+  }
   if(Kind==EIndustryFrame::FieldDrill||Kind==EIndustryFrame::GridDrill)return Model;
   if(Owner->IsA<AFGBuildable>()){UIndustryMachineMotion::Fit(Owner,Model,Key);if(Kind!=EIndustryFrame::Workshop)Access(Owner,Model,Key);}
   return Model;
@@ -117,9 +159,10 @@ namespace IndustryHardware
   if(auto* Max=FindFProperty<FIntProperty>(Socket->GetClass(),TEXT("mMaxNumConnectionLinks"))) Max->SetPropertyValue_InContainer(Socket,1);}
   auto* Use=FindFProperty<FBoolProperty>(AFGBuildable::StaticClass(),TEXT("mIsUseable"));
   auto* Widget=FindFProperty<FSoftClassProperty>(AFGBuildable::StaticClass(),TEXT("mInteractWidgetSoftClass"));
-  if(Use&&Widget)
-  {
+  if(ensureMsgf(Use,TEXT("Missing use flag for %s"),*Owner->GetName()))
    Use->SetPropertyValue_InContainer(Owner,true);
+  if(ensureMsgf(Widget,TEXT("Missing widget property for %s"),*Owner->GetName()))
+  {
    *Widget->ContainerPtrToValuePtr<FSoftObjectPtr>(Owner)=FSoftObjectPath(Generator?
     TEXT("/Game/FactoryGame/Buildable/-Shared/Widgets/Widget_Generator.Widget_Generator_C"):
     TEXT("/Game/FactoryGame/Buildable/-Shared/Widgets/Widget_Manufacturing.Widget_Manufacturing_C"));
@@ -246,8 +289,22 @@ void AIndustryGenerator::InitWorks(const TCHAR* Key,const TCHAR* Title,const TCH
  if(!mPowerInfo)mPowerInfo=CreateDefaultSubobject<UFGPowerInfoComponent>(TEXT("WorksPower"));
  WorksPlug=IndustryHardware::Terminal(this,IndustryHardware::Body(this,Key,Kind),Width,Height,true,Kind);
 }
+void AIndustryMachine::RefreshIndustrySettings()
+{
+ // Apply validated per-world settings on the actor, never on shared defaults.
+ if(const auto* Registry=GetWorld()->GetSubsystem<UIndustryProviderRegistry>()){
+  FIndustryMachineSettings Policy;
+  if(Registry->GetMachineSettings(EquipmentId,Policy)){
+   if(Policy.Speed>0)mManufacturingSpeed=RatedSpeed(Policy.Speed);
+   if(Policy.PowerMW>=0)
+    if(auto* Power=FindFProperty<FFloatProperty>(AFGBuildableFactory::StaticClass(),TEXT("mPowerConsumption")))
+     Power->SetPropertyValue_InContainer(this,Policy.PowerMW);
+  }
+ }
+}
 void AIndustryMachine::PostInitializeComponents()
 {
+ RefreshIndustrySettings();
  Super::PostInitializeComponents();
  IndustryHardware::RegisterDeck(this,mAttachmentPoints);
  if(mAttachmentPoints.Num())mShouldShowAttachmentPointVisuals=true;
@@ -289,7 +346,7 @@ static void ApplyEnamel(UMaterialInstanceDynamic* Paint,const FFactoryCustomizat
  for(int32 I=0;I<6;++I)
   Paint->SetScalarParameterValue(FName(*FString::Printf(TEXT("Swatch%d"),I)),Original?-1.f:S.Data[I]);
 }
-static void ApplyPaint(AFGBuildable* Building,const FFactoryCustomizationData& Swatch,EIndustryFrame Kind,FName Id)
+void ApplyIndustryPaint(AFGBuildable* Building,const FFactoryCustomizationData& Swatch,EIndustryFrame Kind,FName Id)
 {
  if(!Building->HasActorBegunPlay() && !Building->IsActorBeginningPlay())return;
  if(Building->GetNetMode()==NM_DedicatedServer||Swatch.Data.Num()<6)return;
@@ -313,14 +370,14 @@ static void ApplyPaint(AFGBuildable* Building,const FFactoryCustomizationData& S
 void AIndustryMachine::ApplyCustomizationData_Native(const FFactoryCustomizationData& Data)
 {
  Super::ApplyCustomizationData_Native(Data);
- ApplyPaint(this,Data,MachineFrame(),GetEquipmentId());
+ ApplyIndustryPaint(this,Data,MachineFrame(),GetEquipmentId());
 }
 void AIndustryGenerator::ApplyCustomizationData_Native(const FFactoryCustomizationData& Data)
 {
  Super::ApplyCustomizationData_Native(Data);
- ApplyPaint(this,Data,EIndustryFrame::Powered,NAME_None);
+ ApplyIndustryPaint(this,Data,EIndustryFrame::Powered,NAME_None);
 }
-static void InstallPaint(AFGBuildable* Building,EIndustryFrame Kind,FName Id)
+void InstallIndustryPaint(AFGBuildable* Building,EIndustryFrame Kind,FName Id)
 {
  if(Building->GetNetMode()==NM_DedicatedServer)return;
  auto* Paint=LoadObject<UMaterialInterface>(nullptr,*IndustryArtPath(TEXT("M_Field6")));
@@ -386,17 +443,48 @@ static void InstallPaint(AFGBuildable* Building,EIndustryFrame Kind,FName Id)
   }
   Piece->SetMaterial(0,Finish);
  }
- ApplyPaint(Building,Building->GetCustomizationData_Native(),Kind,Id);
+ ApplyIndustryPaint(Building,Building->GetCustomizationData_Native(),Kind,Id);
 }
 void AIndustryGenerator::BeginPlay()
 {
  Super::BeginPlay();
- InstallPaint(this,EIndustryFrame::Powered,NAME_None);
+ InstallIndustryPaint(this,EIndustryFrame::Powered,NAME_None);
+}
+void AIndustryWorkshop::BeginPlay()
+{
+ Super::BeginPlay();
+ InstallIndustryPaint(this,EIndustryFrame::Workshop,IsA<AIndustryCrucible>()?FName(TEXT("FieldFurnace")):NAME_None);
+ if(GetNetMode()==NM_DedicatedServer)return;
+ auto* Tools=FindComponentByClass<UIndustryBenchDrive>();
+ TInlineComponentArray<UStaticMeshComponent*> Pieces(this);
+ for(auto* Piece:Pieces){
+  if(Piece->GetFName()==TEXT("BeltInletTrim")){
+   if(auto* Ink=Piece->CreateDynamicMaterialInstance(0))Ink->SetVectorParameterValue(TEXT("Signal"),FLinearColor(2.7f,.83f,.12f));
+  }else if(Tools&&Piece->GetFName()==TEXT("BeltOutletTrim"))Tools->Output=Piece->CreateDynamicMaterialInstance(0);
+ }
+}
+void AIndustryWorkshop::ApplyCustomizationData_Native(const FFactoryCustomizationData& Data)
+{
+ Super::ApplyCustomizationData_Native(Data);
+ ApplyIndustryPaint(this,Data,EIndustryFrame::Workshop,IsA<AIndustryCrucible>()?FName(TEXT("FieldFurnace")):NAME_None);
 }
 void AIndustryMachine::BeginPlay()
 {
+ // A derived Blueprint can serialize an empty soft reference over the
+ // native constructor. Restore the steam manufacturer's interaction
+ // before AFGBuildable caches it. Preserve a valid custom widget.
+ if(GetEquipmentId()==TEXT("Boiler")){
+  if(auto* Use=FindFProperty<FBoolProperty>(AFGBuildable::StaticClass(),TEXT("mIsUseable")))
+   Use->SetPropertyValue_InContainer(this,true);
+  if(GetNetMode()!=NM_DedicatedServer&&!GetInteractWidgetClass()){
+   if(auto* Widget=FindFProperty<FSoftClassProperty>(AFGBuildable::StaticClass(),TEXT("mInteractWidgetSoftClass")))
+    *Widget->ContainerPtrToValuePtr<FSoftObjectPtr>(this)=FSoftObjectPath(
+     TEXT("/Game/FactoryGame/Buildable/-Shared/Widgets/Widget_Manufacturing.Widget_Manufacturing_C"));
+   if(!GetInteractWidgetClass())UE_LOG(LogIndustryEquipment,Error,TEXT("Boiler %s could not load native manufacturer UI"),*GetPathName());
+  }
+ }
  Super::BeginPlay();
- InstallPaint(this,MachineFrame(),GetEquipmentId());
+ InstallIndustryPaint(this,MachineFrame(),GetEquipmentId());
  if(MachineFrame()!=EIndustryFrame::FieldDrill)InstallSignals();
  if(HasAuthority()&&mOutputInventory)mOutputInventory->OnItemAddedDelegate.AddUniqueDynamic(this,&AIndustryMachine::CountOutput);
 }

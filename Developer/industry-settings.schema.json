@@ -1,0 +1,29 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Industry settings patch v1",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["schema", "profile", "revision", "edits"],
+  "properties": {
+    "schema": {"const": 1},
+    "profile": {"type": "string", "pattern": "^[A-Za-z0-9_-]+(\\.[A-Za-z0-9_-]+)+$"},
+    "revision": {"type": "integer", "minimum": 1},
+    "edits": {
+      "type": "array", "minItems": 1,
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["target", "field", "op", "value"],
+        "properties": {
+          "target": {"type": "string", "minLength": 1},
+          "field": {"enum": ["Speed", "PowerMW"]},
+          "op": {"const": "replace"},
+          "value": {"type": "number"}
+        },
+        "if": {"properties": {"field": {"const": "Speed"}}},
+        "then": {"properties": {"value": {"exclusiveMinimum": 0, "maximum": 100}}},
+        "else": {"properties": {"value": {"minimum": 0, "maximum": 1000000}}}
+      }
+    }
+  }
+}

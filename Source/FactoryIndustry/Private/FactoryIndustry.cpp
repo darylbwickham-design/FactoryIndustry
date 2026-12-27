@@ -1,5 +1,7 @@
 #include "Modules/ModuleManager.h"
 #include "IndustryMachinery.h"
+#include "IndustryBinding.h"
+#include "Hologram/FGBuildableHologram.h"
 #include "FGFactoryConnectionComponent.h"
 #include "Hologram/FGConveyorBeltHologram.h"
 #include "Patching/NativeHookManager.h"
@@ -11,13 +13,13 @@ class FFactoryIndustryModule final : public FDefaultModuleImpl
   // The belt enters the housing at its actual snapped endpoint.
   // Keep clearance checks against every unrelated building.
   for(auto* Building:const_cast<AFGConveyorBeltHologram*>(Preview)->GetAnyConnectedBuildables()){
-   if(Cast<AIndustryMachine>(Building))Ignored.Add(Building);
+   if(Cast<AIndustryMachine>(Building)||(Building&&Building->ActorHasTag(TEXT("FactoryIndustry.Fitted"))))Ignored.Add(Building);
   }
  }
  static void AimBelt(TCallScope<bool(*)(AFGConveyorBeltHologram*,const FHitResult&)>& Scope,AFGConveyorBeltHologram* Preview,const FHitResult& Hit)
  {
-  auto* Plant=Cast<AIndustryMachine>(Hit.GetActor());
-  if(!Plant)return;
+  auto* Plant=Hit.GetActor();
+  if(!Plant||(!Cast<AIndustryMachine>(Plant)&&!Plant->ActorHasTag(TEXT("FactoryIndustry.Fitted"))))return;
   TInlineComponentArray<UFGFactoryConnectionComponent*> Ports(Plant);
   UFGFactoryConnectionComponent* Best=nullptr;
   double Score=DBL_MAX;
@@ -37,12 +39,15 @@ class FFactoryIndustryModule final : public FDefaultModuleImpl
   Aim.Normal=Aim.ImpactNormal=Best->GetForwardVector();
   if(!Scope(Preview,Aim))Scope(Preview,Hit);
  }
+    FDelegateHandle HologramHandle;
     FDelegateHandle SnapHandle;
     FDelegateHandle ClearanceHandle;
 public:
     void StartupModule() override
     {
 #if !WITH_EDITOR
+        if (const auto* Placement=GetDefault<AFGBuildableHologram>())
+            HologramHandle=SUBSCRIBE_METHOD_VIRTUAL_AFTER(AFGBuildableHologram::BeginPlay,Placement,&UIndustryPresentation::FitPreview);
         if (const auto* Sample = GetDefault<AFGConveyorBeltHologram>())
         {
             SnapHandle = SUBSCRIBE_METHOD_VIRTUAL(AFGConveyorBeltHologram::TrySnapToActor, Sample, &FFactoryIndustryModule::AimBelt);
@@ -55,6 +60,7 @@ public:
     void ShutdownModule() override
     {
 #if !WITH_EDITOR
+        if (HologramHandle.IsValid()) UNSUBSCRIBE_METHOD(AFGBuildableHologram::BeginPlay,HologramHandle);
         if (SnapHandle.IsValid()) UNSUBSCRIBE_METHOD(AFGConveyorBeltHologram::TrySnapToActor, SnapHandle);
         if (ClearanceHandle.IsValid()) UNSUBSCRIBE_METHOD(AFGConveyorBeltHologram::GetIgnoredClearanceActors, ClearanceHandle);
 #endif

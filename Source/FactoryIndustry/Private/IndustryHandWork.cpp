@@ -1,4 +1,5 @@
 #include "IndustryMachinery.h"
+#include "IndustryBenchTools.h"
 
 #include "Engine/StaticMesh.h"
 #include "Engine/World.h"
@@ -391,8 +392,13 @@ FIndustryToolStroke AIndustryHandMachine::ToolStroke(TSubclassOf<UFGRecipe>) con
 
 void AIndustryHandMachine::FitHandTools(USceneComponent* Frame,const TCHAR* Key)
 {
+ IndustryBench::Build(this,Frame,Key,Tools,&Pack);
+}
+void IndustryBench::Build(AActor* Owner,USceneComponent* Frame,const TCHAR* Key,FTools& Tools,
+ TObjectPtr<UStaticMeshComponent>* Pack)
+{
  auto Part=[&](const TCHAR* Label,const TCHAR* Asset,FVector Origin){
-  auto* C=CreateDefaultSubobject<UStaticMeshComponent>(FName(Label));
+  auto* C=Owner->CreateDefaultSubobject<UStaticMeshComponent>(FName(Label));
   C->SetupAttachment(Frame);
   C->SetMobility(EComponentMobility::Movable);
   C->SetCollisionEnabled(ECollisionEnabled::NoCollision);
@@ -405,8 +411,10 @@ void AIndustryHandMachine::FitHandTools(USceneComponent* Frame,const TCHAR* Key)
  };
  bool Crusher=FCString::Strcmp(Key,TEXT("FieldCrusher"))==0;
  bool Furnace=FCString::Strcmp(Key,TEXT("FieldFurnace"))==0;
- Pack=Part(TEXT("PortableDrive"),TEXT("Motor"),Crusher?FVector(57,-35,65):Furnace?FVector(44,-35,60):FVector(55,-28,60));
- Pack->SetVisibility(false);
+ if(Pack){
+  *Pack=Part(TEXT("PortableDrive"),TEXT("Motor"),Crusher?FVector(57,-35,65):Furnace?FVector(44,-35,60):FVector(55,-28,60));
+  (*Pack)->SetVisibility(false);
+ }
  if(Crusher){
   Tools.Add(Part(TEXT("JawA"),TEXT("Roll"),FVector(-16,0,87)));
   Tools.Add(Part(TEXT("JawB"),TEXT("Roll"),FVector(16,0,87)));
@@ -428,8 +436,13 @@ void AIndustryHandMachine::ToolMotion()
 {
  if(Tools.IsEmpty()||!IsValid(Tools[0]))return;
  if(!WasRecentlyRendered(.35f)&&GetWorld()->GetTimeSeconds()>2.)return;
- const bool Live=Drive.Load()&&IsProducing();
- const double P=FMath::Clamp(double(GetProductionProgress()),0.,1.);
+ IndustryBench::Advance(Tools,Tools.Num()==4?ToolStroke(GetCurrentRecipe()):FIndustryToolStroke{},
+  Drive.Load()&&IsProducing(),GetProductionProgress());
+}
+void IndustryBench::Advance(const FTools& Tools,const FIndustryToolStroke& Motion,bool Live,double Progress)
+{
+ if(Tools.Num()<2)return;
+ const double P=FMath::Clamp(Progress,0.,1.);
  auto Ease=[](double X){X=FMath::Clamp(X,0.,1.);return X*X*(3.-2.*X);};
  if(Tools.Num()==3){
   for(int32 I=0;I<2;I++)Tools[I]->SetRelativeRotation(FQuat(FVector::RightVector,(I?1.:-1.)*P*8.*PI));
@@ -448,7 +461,6 @@ void AIndustryHandMachine::ToolMotion()
   Tools[1]->SetRelativeLocation(FVector(0,Y,Z));
   Tools[1]->SetRelativeScale3D(FVector(Flow,Flow,FMath::Max(.01,(Z-72.)*Flow)));
  }else{
-  const auto Motion=ToolStroke(GetCurrentRecipe());
   const bool Wind=Motion.Mode==EIndustryToolMode::Wind;
   const bool Mix=Motion.Mode==EIndustryToolMode::Mix;
   Tools[1]->SetVisibility(Wind);

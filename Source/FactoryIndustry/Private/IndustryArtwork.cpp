@@ -6,6 +6,9 @@ const TSet<FName>& Owned()
  static const TSet<FName> Names = {
   TEXT("I_GridDrill"),
   TEXT("SM_GridDrill"),
+  TEXT("SM_FI_MountCrusher"),
+  TEXT("SM_FI_MountFurnace"),
+  TEXT("SM_FI_MountPress"),
   TEXT("I_Accelerator"),
   TEXT("I_Alloypot"),
   TEXT("I_BenchCrusher"),

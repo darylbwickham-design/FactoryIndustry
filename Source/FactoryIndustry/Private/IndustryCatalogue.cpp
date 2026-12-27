@@ -1,5 +1,9 @@
 #include "IndustryCatalogue.h"
 #include "IndustryRecipeDefinitions.h"
+#include "IndustryProviderRegistry.h"
+#include "IndustryBinding.h"
+#include "Subsystem/SubsystemActorManager.h"
+#include "FGGameMode.h"
 #include "IndustryDistrict.h"
 #include "FactoryWorldPlan.h"
 #include "FactorySettings.h"
@@ -152,7 +156,7 @@ void UIndustryWorldModule::DispatchLifecycleEvent(ELifecyclePhase Phase)
         {
             Settings->AddStartupSelection();
             auto Grants = UFactorySettings::StartupToggle(TEXT("FactoryIndustry.Startup.VanillaGrants"), TEXT("Industry"),
-                TEXT("Vanilla workshop milestones"), TEXT("Register the separate Factory Industry milestones in a fresh vanilla profile."),
+                TEXT("Legacy workshop milestones"), TEXT("Retained for existing workshop purchases only."),
                 TEXT("FactoryIndustry.Startup"), TEXT("VanillaGrants"), true);
             Grants.Validate = [World = GetWorld()](const FString& Value, FString& Reason)
             {
@@ -176,18 +180,9 @@ void UIndustryWorldModule::DispatchLifecycleEvent(ELifecyclePhase Phase)
             };
             Settings->Add(MoveTemp(Stockyard));
         }
-        auto Provider=UFactoryWorldPlan::NativeProvider(GetOwnerModReference(),TEXT("FactoryIndustry.Production"));
-        const FName IDs[]={TEXT("FactoryIndustry.Source.StockIron"),TEXT("FactoryIndustry.Process.CrushIron"),
-                           TEXT("FactoryIndustry.Process.FireIron"),TEXT("FactoryIndustry.Process.PressIron")};
-        for (int32 Index=0; Index<UE_ARRAY_COUNT(IDs); ++Index)
-        {
-            auto& Definition=Provider.Definitions.AddDefaulted_GetRef();
-            Definition.Id=IDs[Index];
-            Definition.bEntry=Index==0;
-            if (Index>0) Definition.Requires.Add(IDs[Index-1]);
-        }
-        Coordinator->RegisterProvider(Provider,Error);
-        if (!Error.IsEmpty()) UE_LOG(LogIndustryCatalogue,Error,TEXT("%s"),*Error);
+        auto* Profiles=GetWorld()->GetSubsystem<UIndustryProviderRegistry>();
+        if (!Profiles || !Profiles->Collect(Coordinator,GetOwnerModReference(),Error))
+            UE_LOG(LogIndustryCatalogue,Error,TEXT("Industry provider registration failed: %s"),*Error);
     }
     if (Phase != ELifecyclePhase::INITIALIZATION) return;
     const auto* Plan=Coordinator->Freeze(UFactoryWorldPlan::StartupSelection(),Error);
@@ -196,13 +191,28 @@ void UIndustryWorldModule::DispatchLifecycleEvent(ELifecyclePhase Phase)
         UE_LOG(LogIndustryCatalogue,Error,TEXT("%s"),*Error);
         return;
     }
+    // SML calls DispatchInit synchronously in RegisterSubsystemActor.
+    // Publish the committed profile before the actor reads its world binding.
+    if (auto* Subsystems=GetWorld()->GetSubsystem<USubsystemActorManager>())
+        Subsystems->RegisterSubsystemActor(AIndustryBinding::StaticClass());
     auto* Registry = GetWorld()->GetSubsystem<UModContentRegistry>();
     bool VanillaGrants=true;
     if (GConfig) GConfig->GetBool(TEXT("FactoryIndustry.Startup"),TEXT("VanillaGrants"),VanillaGrants,GGameIni);
-    const bool Grant=Plan->Stamp.Campaign.IsNone()&&VanillaGrants;
+
     bool Stockyard=false;
     if (GConfig) GConfig->GetBool(TEXT("FactoryIndustry.Startup"), TEXT("Stockyard"), Stockyard, GGameIni);
-    if (Stockyard && Plan->Stamp.Campaign.IsNone()) AIndustryStockyard::Start(GetWorld(), AIndustryStockyard::StaticClass());
+    const auto* Profiles=GetWorld()->GetSubsystem<UIndustryProviderRegistry>();
+    if (!Profiles || !Profiles->GetEffectiveProfile().Vanilla || !Plan->Stamp.Campaign.IsNone()) return;
+    if (Stockyard && Profiles->UsesVanilla()) AIndustryStockyard::Start(GetWorld(), AIndustryStockyard::StaticClass());
+
+    // Never publish the legacy chains on a new installation. Only restore
+    // their bindings when the manager positively identifies prior purchases.
+    const auto* Manager=AFGSchematicManager::Get(GetWorld());
+    if (!VanillaGrants || !Manager || !GetWorld()->URL.HasOption(AFGGameMode::LoadGameOption) ||
+        !(Manager->IsSchematicPurchased(UIndustryWorkshopMilestone::StaticClass()) ||
+          Manager->IsSchematicPurchased(UIndustryDistrictMilestone::StaticClass()) ||
+          Manager->IsSchematicPurchased(UIndustryWindMilestone::StaticClass()))) return;
+    const bool Grant=true;
     const auto Ore = LoadClass<UFGItemDescriptor>(nullptr,
         TEXT("/Game/FactoryGame/Resource/RawResources/OreIron/Desc_OreIron.Desc_OreIron_C"));
     const auto Ingot = LoadClass<UFGItemDescriptor>(nullptr,

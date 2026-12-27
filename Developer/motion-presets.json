@@ -1,0 +1,132 @@
+[
+  {
+    "equipment": "FactoryIndustry.Equipment.Toolbench",
+    "preset": "FactoryIndustry.Motion.Toolbench.Wind",
+    "examples": [
+      "Recipe_Stator_C",
+      "Recipe_ElectromagneticControlRod_C",
+      "Recipe_XmasWreath_C"
+    ]
+  },
+  {
+    "equipment": "FactoryIndustry.Equipment.Toolbench",
+    "preset": "FactoryIndustry.Motion.Toolbench.Index",
+    "examples": [
+      "Recipe_SpaceElevatorPart_2_C",
+      "Recipe_Motor_C",
+      "Recipe_SpaceElevatorPart_3_C"
+    ]
+  },
+  {
+    "equipment": "FactoryIndustry.Equipment.Toolbench",
+    "preset": "FactoryIndustry.Motion.Toolbench.Head",
+    "examples": [
+      "Recipe_IronPlateReinforced_C",
+      "Recipe_EncasedIndustrialBeam_C",
+      "Recipe_HeatSink_C"
+    ]
+  },
+  {
+    "equipment": "FactoryIndustry.Equipment.Toolbench",
+    "preset": "FactoryIndustry.Motion.Toolbench.Seat",
+    "examples": [
+      "Recipe_PlutoniumCell_C",
+      "Recipe_PressureConversionCube_C",
+      "Recipe_NobeliskCluster_C"
+    ]
+  },
+  {
+    "equipment": "FactoryIndustry.Equipment.Toolbench",
+    "preset": "FactoryIndustry.Motion.Toolbench.Turn",
+    "examples": [
+      "Recipe_Nobelisk_C",
+      "Recipe_CartridgeSmart_C",
+      "Recipe_Rebar_Stunshot_C"
+    ]
+  },
+  {
+    "equipment": "FactoryIndustry.Equipment.Toolbench",
+    "preset": "FactoryIndustry.Motion.Toolbench.Place",
+    "examples": [
+      "Recipe_CircuitBoard_C",
+      "Recipe_SpaceElevatorPart_6_C",
+      "Recipe_Fabric_C"
+    ]
+  },
+  {
+    "equipment": "FactoryIndustry.Equipment.Toolbench",
+    "preset": "FactoryIndustry.Motion.Toolbench.Compact",
+    "examples": [
+      "Recipe_Alternate_EnrichedCoal_C",
+      "Recipe_Gunpowder_C",
+      "Recipe_XmasStar_C"
+    ]
+  },
+  {
+    "equipment": "FactoryIndustry.Equipment.Rollstand",
+    "preset": "FactoryIndustry.Motion.Rollstand.Roll",
+    "examples": [
+      "Recipe_XmasBow_C"
+    ]
+  },
+  {
+    "equipment": "FactoryIndustry.Equipment.Rollstand",
+    "preset": "FactoryIndustry.Motion.Rollstand.Draw",
+    "examples": [
+      "Recipe_IronRod_C",
+      "Recipe_Cable_C",
+      "Recipe_Wire_C"
+    ]
+  },
+  {
+    "equipment": "FactoryIndustry.Equipment.Rollstand",
+    "preset": "FactoryIndustry.Motion.Rollstand.Form",
+    "examples": []
+  },
+  {
+    "equipment": "FactoryIndustry.Equipment.Rollstand",
+    "preset": "FactoryIndustry.Motion.Rollstand.Tube",
+    "examples": []
+  },
+  {
+    "equipment": "FactoryIndustry.Equipment.Rollstand",
+    "preset": "FactoryIndustry.Motion.Rollstand.Compact",
+    "examples": [
+      "Recipe_Biomass_Leaves_C",
+      "Recipe_Biomass_Wood_C",
+      "Recipe_Concrete_C"
+    ]
+  },
+  {
+    "equipment": "FactoryIndustry.Equipment.Fittingtable",
+    "preset": "FactoryIndustry.Motion.Fittingtable.Assemble",
+    "examples": [
+      "Recipe_CrystalOscillator_C",
+      "Recipe_MotorTurbo_C",
+      "Recipe_ComputerSuper_C"
+    ]
+  },
+  {
+    "equipment": "FactoryIndustry.Equipment.Fittingtable",
+    "preset": "FactoryIndustry.Motion.Fittingtable.Seal",
+    "examples": [
+      "Recipe_Alternate_ClassicBattery_C"
+    ]
+  },
+  {
+    "equipment": "FactoryIndustry.Equipment.Fittingtable",
+    "preset": "FactoryIndustry.Motion.Fittingtable.Fixture",
+    "examples": [
+      "Recipe_SpaceElevatorPart_8_C",
+      "Recipe_RadioControlUnit_C",
+      "Recipe_ModularFrameHeavy_C"
+    ]
+  },
+  {
+    "equipment": "FactoryIndustry.Equipment.Fittingtable",
+    "preset": "FactoryIndustry.Motion.Fittingtable.Drum",
+    "examples": [
+      "Recipe_SingularityCell_C"
+    ]
+  }
+]

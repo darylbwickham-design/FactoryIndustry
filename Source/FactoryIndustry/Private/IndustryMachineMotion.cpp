@@ -1,5 +1,6 @@
 #include "IndustryMachinery.h"
 #include "FGRecipe.h"
+#include "IndustryProviderRegistry.h"
 #include "Materials/MaterialInstanceDynamic.h"
 #include "Engine/StaticMesh.h"
 #include "Engine/World.h"
@@ -16,6 +17,10 @@ namespace HWDriveData
  };
  const int16 SheetLength[]={
  #include "WorksWeb.inl"
+ };
+ struct FOperation {const TCHAR* Plant;const TCHAR* Jobs;const TCHAR* Tracks;};
+ const FOperation Operations[]={
+ #include "IndustryOperations.inl"
  };
  const FPart Parts[]={
  #include "WorksMotion.inl"
@@ -105,6 +110,20 @@ void UIndustryMachineMotion::Pose(double Clock,double Load,double Lamp,double Pr
  FVector Scale(L(7)/4096.,L(8)/4096.,L(9)/4096.);
  if(Work)
  {
+  // A stopped machine keeps its fluid at rest. Animate the jet and the
+  // bath from the same process clock as the drop gate and ram.
+  if((P.Offset==3978 || P.Offset==4716) && !FCString::Strcmp(P.Plant,TEXT("Hearth")) && Scale.GetMin()>.002)
+   SetCustomPrimitiveDataFloat(14,float(Frame/368.));
+  if(P.Offset==125756 && !FCString::Strcmp(P.Plant,TEXT("Alloypot")) && Scale.GetMin()>.002)
+   SetCustomPrimitiveDataFloat(14,float(FMath::Clamp((Frame-631.)/118.,0.,1.)));
+  // The X channel is the cooling fraction for the rigid casting.
+  if(P.Offset>=5085 && P.Offset<=6192 && !FCString::Strcmp(P.Plant,TEXT("Hearth")) && Scale.X>.002){
+   SetCustomPrimitiveDataFloat(14,float(Scale.X));
+   Scale.X=1.;
+  }
+  // The luminous pool gives way to the solid surface. The rigid
+  // casting and the full-height liquid must never be visible together.
+  if(P.Offset==4716 && !FCString::Strcmp(P.Plant,TEXT("Hearth")) && Whole>=159)Scale=FVector::ZeroVector;
   const bool Visible=Scale.GetMin()>.002;
   if(Visible!=IsVisible())SetVisibility(Visible);
   if(!Visible)return;
@@ -129,7 +148,7 @@ void UIndustryMachineMotion::TickComponent(float dt,ELevelTick TickType,FActorCo
 {
  Super::TickComponent(dt,TickType,TickFunction);
  auto* Plant=Cast<AFGBuildableFactory>(GetOwner());
- if(Kind!=2||!Plant||(!Plant->IsA<AIndustryMachine>()&&!Plant->IsA<AIndustryGenerator>())){SetComponentTickEnabled(false);return;}
+ if(Kind!=2||!Plant||(!Plant->IsA<AFGBuildableManufacturer>()&&!Plant->IsA<AIndustryGenerator>())){SetComponentTickEnabled(false);return;}
  // Only one tick drives the entire plant. A small placement-dependent pickup delay
  // keeps adjacent machines from running in lockstep without offsetting any linkage.
  if(!Followers.Num()){
@@ -152,10 +171,11 @@ void UIndustryMachineMotion::TickComponent(float dt,ELevelTick TickType,FActorCo
  // Follow the manufacturer directly, including overclocking, reload, blocked
  // output, starvation and manual standby. A powered motor is not a craft timer.
  bool Changed=false;
- if(auto* Machine=Cast<AIndustryMachine>(Plant)){
+ if(auto* Machine=Cast<AFGBuildableManufacturer>(Plant)){
+  auto* Equipment=Cast<AIndustryMachine>(Plant);
   UClass* Job=Machine->GetCurrentRecipe().Get();
   LampCheck-=dt;
-  if(LampCheck<=0.){Machine->RefreshSignals();LampCheck=DormantVisual?1.:.3;}
+  if(Equipment&&LampCheck<=0.){Equipment->RefreshSignals();LampCheck=DormantVisual?1.:.3;}
   const FName JobName=Job?Job->GetFName():NAME_None;
   const double Now=Job?FMath::Clamp(double(Machine->GetProductionProgress()),0.,1.):0.;
   if(JobName!=DisplayRecipe){
@@ -163,18 +183,30 @@ void UIndustryMachineMotion::TickComponent(float dt,ELevelTick TickType,FActorCo
    IndexStep=0;
    Changed=true;
    FString Motion=JobName.ToString();
-   if(Machine->MachineFrame()==EIndustryFrame::Workshop){
+   if(Equipment&&Equipment->MachineFrame()==EIndustryFrame::Workshop){
     Motion.RemoveFromStart(TEXT("HWMakeField"));
     if(Motion==TEXT("Wire")||Motion==TEXT("Cable"))Motion=TEXT("Spring");
     if(Motion==TEXT("Bar")||Motion==TEXT("WireRod"))Motion=TEXT("Spindle");
     if(Motion==TEXT("Order")||Motion==TEXT("Tools"))Motion=TEXT("Rivets");
     Motion=TEXT("HWMake")+Motion;
    }
+   if(const auto* Profiles=GetWorld()->GetSubsystem<UIndustryProviderRegistry>()){
+    const auto Preset=Profiles->GetMotionPreset(Job);
+    if(!Preset.IsNone())Motion=Preset.ToString();
+   }
    const FString Token=TEXT("|")+Motion+TEXT("|");
+   const TCHAR* Operation=nullptr;
+   for(const auto& Candidate:HWDriveData::Operations){
+    if(!FCString::Strcmp(P.Plant,Candidate.Plant)&&FCString::Strstr(Candidate.Jobs,*Token)){
+     Operation=Candidate.Tracks;break;
+    }
+   }
    const UFGRecipe* Recipe=Job?Job->GetDefaultObject<UFGRecipe>():nullptr;
    for(UIndustryMachineMotion* D:Followers)if(IsValid(D)){
     const auto* Filter=HWDriveData::Parts[D->Track].Recipes;
-    D->Selected=HWDriveData::Parts[D->Track].Hardware||(Job&&(!Filter[0]||FCString::Strstr(Filter,*Token)!=nullptr));
+    const auto& Target=HWDriveData::Parts[D->Track];
+    D->Selected=Target.Hardware||(Job&&(!Filter[0]||FCString::Strstr(Filter,*Token)!=nullptr||
+       (Operation&&FCString::Strstr(Operation,*(FString(TEXT("|"))+Target.Key+TEXT("|")))!=nullptr)));
     if(!Recipe||D->Kind!=40)continue;
     const FString Key(HWDriveData::Parts[D->Track].Key);
     const bool Feed=Key.StartsWith(TEXT("Feed0_DP"));
@@ -210,15 +242,19 @@ void UIndustryMachineMotion::TickComponent(float dt,ELevelTick TickType,FActorCo
   Changed|=Batch!=Now;
   Batch=Now;
  }
+ const int32 Next=Live?2:Off?0:1;
+ const bool Settled=!Live&&!Changed&&Next==Band&&Speed==0&&Signal==Band&&Needle==0&&Rest<0;
+ // Settled equipment has no poses to advance. Poll the authoritative
+ // state four times per second, restoring motion immediately on wake.
+ const float Interval=DormantVisual?.5f:Settled?.25f:Dist>64000000.?.1f:Dist>16000000.?.05f:0.f;
+ if(!FMath::IsNearlyEqual(GetComponentTickInterval(),Interval))SetComponentTickInterval(Interval);
+ if(Settled&&!Wake)return;
  bool Heading=false;
  if(FCString::Strcmp(P.Plant,TEXT("Toolbench"))==0){
   for(UIndustryMachineMotion* D:Followers)if(IsValid(D)&&D->Selected&&D->GetFName()==TEXT("Drive_Toolbench_41")){Heading=true;break;}
   if(Changed||Band<0)for(UIndustryMachineMotion* D:Followers)if(IsValid(D)&&D->GetFName()==TEXT("Drive_Toolbench_4"))
    for(USceneComponent* C:D->GetAttachChildren())if(C&&C->GetFName()==TEXT("HeadingPlaten"))C->SetVisibility(Heading);
  }
- const int32 Next=Live?2:Off?0:1;
- const float Interval=DormantVisual?.5f:Dist>64000000.?.1f:Dist>16000000.?.05f:0.f;
- if(!FMath::IsNearlyEqual(GetComponentTickInterval(),Interval))SetComponentTickInterval(Interval);
  double Seconds=dt;
  if(Live&&Lead>0){const double Skip=FMath::Min(Lead,Seconds);Lead-=Skip;Seconds-=Skip;}
  Gap=Live?0.:Gap+Seconds;

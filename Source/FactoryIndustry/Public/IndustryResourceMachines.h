@@ -49,6 +49,7 @@ public:
  FString MineStatus() const;
  AFGResourceNode* BoundOreNode() const {return OreNode.Get();}
  int32 ReservedOre() const;
+ virtual float RatedSpeed(float Requested) const override {return Requested*NodeFactor();}
  float NodeFactor() const {return HeadGrade==0?1.f:float(HeadGrade)*.5f;}
 protected:
  virtual void DiscoverLocalOre() {}

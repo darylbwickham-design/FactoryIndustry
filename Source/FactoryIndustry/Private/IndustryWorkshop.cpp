@@ -1,6 +1,8 @@
 #include "IndustryWorkshop.h"
 #include "IndustryMachinery.h"
+#include "IndustryBenchTools.h"
 #include "Engine/StaticMesh.h"
+#include "Materials/MaterialInstanceDynamic.h"
 #include "FactoryCapabilities.h"
 #include "FGFactoryConnectionComponent.h"
 #include "FGPowerConnectionComponent.h"
@@ -20,9 +22,33 @@ namespace
     }
 }
 
+UIndustryBenchDrive::UIndustryBenchDrive()
+{
+    PrimaryComponentTick.bCanEverTick=true;
+    PrimaryComponentTick.bAllowTickOnDedicatedServer=false;
+    PrimaryComponentTick.TickGroup=TG_PostPhysics;
+}
+void UIndustryBenchDrive::TickComponent(float Delta,ELevelTick Type,FActorComponentTickFunction* TickFn)
+{
+    Super::TickComponent(Delta,Type,TickFn);
+    auto* Bench=Cast<AIndustryWorkshop>(GetOwner());
+    if (!Bench || !Bench->WasRecentlyRendered(.35f)) return;
+    const bool Running=Bench->IsProducing()&&!Bench->IsProductionPaused();
+    const bool Ready=Bench->GetCurrentRecipe()!=nullptr;
+    if (Output && (Ready!=bReady || !bInitialized))
+    {
+        bInitialized=true;
+        bReady=Ready;
+        Output->SetVectorParameterValue(TEXT("Signal"),Ready?FLinearColor(.47f,3.2f,1.08f):FLinearColor::Black);
+    }
+    if (!Running && !bMoving) return;
+    bMoving=Running;
+    IndustryBench::Advance(Tools,{},Running,Bench->GetProductionProgress());
+}
+
 FBox AIndustryWorkshop::MountEnvelope()
 {
-    // The two roller stands extend to X +/-108.515 and Y +/-117 cm.
+    // Keep the reserved workshop seat unchanged across saved layouts.
     return FBox(FVector(-110., -120., 0.), FVector(110., 120., 190.));
 }
 
@@ -46,6 +72,10 @@ void AIndustryWorkshop::InitializeWorkshop(const TCHAR* Body, const FText& Name,
     ConstructorHelpers::FObjectFinderOptional<UStaticMesh> Mesh(*BodyPath);
     Model->SetStaticMesh(Mesh.Get());
     Model->SetCollisionProfileName(TEXT("BlockAll"));
+    auto* Animation=CreateDefaultSubobject<UIndustryBenchDrive>(TEXT("BenchTools"));
+    const TCHAR* Tool=FCString::Strcmp(Body,TEXT("SM_BenchCrusher"))==0?TEXT("FieldCrusher"):
+        FCString::Strcmp(Body,TEXT("SM_BenchFurnace"))==0?TEXT("FieldFurnace"):TEXT("FieldPress");
+    IndustryBench::Build(this,Model,Tool,Animation->Tools);
 
     if (!mPowerInfo) mPowerInfo = CreateDefaultSubobject<UFGPowerInfoComponent>(TEXT("WorkshopPowerInfo"));
     WorkshopPower = CreateDefaultSubobject<UFGPowerConnectionComponent>(TEXT("WorkshopPower"));
@@ -58,27 +88,16 @@ void AIndustryWorkshop::InitializeWorkshop(const TCHAR* Body, const FText& Name,
     if (const auto* Widget = FindFProperty<FSoftClassProperty>(AFGBuildable::StaticClass(), TEXT("mInteractWidgetSoftClass")))
         *Widget->ContainerPtrToValuePtr<FSoftObjectPtr>(this) = FSoftObjectPath(
             TEXT("/Game/FactoryGame/Buildable/-Shared/Widgets/Widget_Manufacturing.Widget_Manufacturing_C"));
-    // Keep the hand-fed bench mesh intact. These two bevelled steel plate
-    // profiles form an open carriage, leaving the work surface visible.
-    static ConstructorHelpers::FObjectFinder<UStaticMesh> Plate(*IndustryArtPath(TEXT("SM_Drive_Preheater_14")));
-    static ConstructorHelpers::FObjectFinder<UStaticMesh> Sill(*IndustryArtPath(TEXT("SM_Drive_Preheater_3")));
-    static ConstructorHelpers::FObjectFinder<UStaticMesh> Roller(*IndustryArtPath(TEXT("SM_FieldRoll")));
-    static ConstructorHelpers::FObjectFinder<UStaticMesh> Guide(*IndustryArtPath(TEXT("SM_FieldGuide")));
-    const auto Fit = [this](USceneComponent* Parent, FName PartName, UStaticMesh* Shape,
-                            FVector Location, FRotator Rotation = FRotator::ZeroRotator)
-    {
-        auto* Part = CreateDefaultSubobject<UStaticMeshComponent>(PartName);
-        Part->SetupAttachment(Parent);
-        Part->SetStaticMesh(Shape);
-        Part->SetRelativeLocationAndRotation(Location, Rotation);
-        Part->SetCollisionEnabled(ECollisionEnabled::NoCollision);
-        Part->SetGenerateOverlapEvents(false);
-        Part->SetCanEverAffectNavigation(false);
-    };
-    // Turn two 146 cm uprights lengthwise under the sills.
-    Fit(Model, TEXT("BenchRailLeft"), Plate.Object, FVector(73., -34., 56.), FRotator(0., 90., 90.));
-    Fit(Model, TEXT("BenchRailRight"), Plate.Object, FVector(73., 34., 56.), FRotator(0., 90., 90.));
-    const auto Port = [this, Model, &Fit](FName PortName, bool Output)
+    // Compact, process-specific transfer hardware sits inside the original
+    // seat. The automatic machines retain both belt components and power.
+    const FString TransferName=FString(TEXT("SM_FI_Mount"))+FString(Body).RightChop(8);
+    ConstructorHelpers::FObjectFinder<UStaticMesh> Transfer(*IndustryArtPath(TransferName));
+    auto* Housing=CreateDefaultSubobject<UStaticMeshComponent>(TEXT("TransferCase"));
+    Housing->SetupAttachment(Model);
+    Housing->SetStaticMesh(Transfer.Object);
+    Housing->SetCollisionEnabled(ECollisionEnabled::NoCollision);
+    Housing->SetCanEverAffectNavigation(false);
+    const auto Port = [this, Model](FName PortName, bool Output)
     {
         auto* Connection = CreateDefaultSubobject<UFGFactoryConnectionComponent>(PortName);
         Connection->SetupAttachment(Model);
@@ -86,28 +105,16 @@ void AIndustryWorkshop::InitializeWorkshop(const TCHAR* Body, const FText& Name,
         Connection->SetConnectorClearance(15);
         Connection->SetRelativeLocationAndRotation(FVector(Output ? 100. : -100., 0., 100.),
                                                    FRotator(0., Output ? 0. : 180., 0.));
-        // All fittings use the port's outward frame. The 15.515 cm roller
-        // radius brings the crown exactly level with the belt.
-        const FRotator Across(0., 90., 0.);
-        Fit(Connection, Output ? TEXT("OutletPostL") : TEXT("InletPostL"), Plate.Object,
-            FVector(-5.5, -100., -100.), Across);
-        Fit(Connection, Output ? TEXT("OutletPostR") : TEXT("InletPostR"), Plate.Object,
-            FVector(-5.5, 100., -100.), Across);
-        Fit(Connection, Output ? TEXT("OutletSillL") : TEXT("InletSillL"), Sill.Object,
-            FVector(-16., -58.5, -34.), Across);
-        Fit(Connection, Output ? TEXT("OutletSillR") : TEXT("InletSillR"), Sill.Object,
-            FVector(-16., 58.5, -34.), Across);
-        Fit(Connection, Output ? TEXT("OutletRoller") : TEXT("InletRoller"), Roller.Object,
-            FVector(-7., 0., -15.515));
-
-        // Register the guide face (X 64.5) on the posts and the arrow
-        // centre (Z 72.384) on the belt. The full factory lining has a
-        // closed 198 cm end cap which would hide these small machines.
-        const FVector TrimOrigin(-65., 0., -72.384);
-        Fit(Connection, Output ? TEXT("OutletGuide") : TEXT("InletGuide"), Guide.Object, TrimOrigin);
-        const TCHAR* Arrow = Output ? TEXT("SM_Port5BeltOut") : TEXT("SM_Port5BeltIn");
+        // Register the arrow centres on the smaller cheek plates.
+        const TCHAR* Arrow=Output?TEXT("SM_Port5BeltOut"):TEXT("SM_Port5BeltIn");
         ConstructorHelpers::FObjectFinder<UStaticMesh> Fitting(*IndustryArtPath(Arrow));
-        Fit(Connection, Output ? TEXT("BeltOutletTrim") : TEXT("BeltInletTrim"), Fitting.Object, TrimOrigin);
+        auto* Indicator=CreateDefaultSubobject<UStaticMeshComponent>(Output?TEXT("BeltOutletTrim"):TEXT("BeltInletTrim"));
+        Indicator->SetupAttachment(Connection);
+        Indicator->SetStaticMesh(Fitting.Object);
+        Indicator->SetCollisionEnabled(ECollisionEnabled::NoCollision);
+        Indicator->SetCanEverAffectNavigation(false);
+        Indicator->SetRelativeScale3D(FVector(.4));
+        Indicator->SetRelativeLocation(FVector(-25.4,0.,-28.9536));
     };
     Port(TEXT("FactoryConnectionInput1"), false);
     Port(TEXT("FactoryConnectionOutput1"), true);

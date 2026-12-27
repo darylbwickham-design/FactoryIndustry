@@ -6,6 +6,6 @@ public class FactoryIndustry : ModuleRules
     {
         PCHUsage = PCHUsageMode.UseExplicitOrSharedPCHs;
         PublicDependencyModuleNames.AddRange(new[] { "Core", "CoreUObject", "Engine", "FactoryGame", "SML", "FactoryParts" });
-        PrivateDependencyModuleNames.AddRange(new[] { "Slate", "SlateCore", "InputCore" });
+        PrivateDependencyModuleNames.AddRange(new[] { "AssetRegistry", "Projects", "Json", "Slate", "SlateCore", "InputCore" });
     }
 }

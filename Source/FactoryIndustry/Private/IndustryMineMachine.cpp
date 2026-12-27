@@ -121,7 +121,10 @@ void AIndustryMineMachine::SpinDrill()
 
 void AIndustryMineMachine::SelectLocalRecipe(const TArray<TSubclassOf<UFGRecipe>>& Choices)
 {
- if(HasAuthority()&&!Choices.IsEmpty()&&!Choices.Contains(GetCurrentRecipe())&&
+ // Distance only orders the menu. A saved selection and charged ore belong
+ // to their original job, even if a neighbouring seam streams in first.
+ if(HasAuthority() && Choices.Num()==1 && Choices[0] && !GetCurrentRecipe() &&
+    !HasSeam && !BoreJob && !ReservedOre() &&
     (!mOutputInventory||mOutputInventory->IsEmpty()))SetRecipe(Choices[0]);
 }
 
@@ -134,6 +137,7 @@ void AIndustryMineMachine::GetLifetimeReplicatedProps(TArray<FLifetimeProperty>&
 void AIndustryMineMachine::ApplyGrade()
 {
  mManufacturingSpeed=NodeFactor()*((MachineFrame()==EIndustryFrame::GridDrill)?1.5f:1.f);
+ RefreshIndustrySettings();
 }
 int32 AIndustryMineMachine::ReservedOre() const
 {

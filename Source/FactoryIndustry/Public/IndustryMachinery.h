@@ -51,6 +51,8 @@ public:
     virtual void BeginPlay() override;
     virtual EIndustryFrame MachineFrame() const { return EIndustryFrame::Powered; }
     FName GetEquipmentId() const { return EquipmentId; }
+    void RefreshIndustrySettings();
+    virtual float RatedSpeed(float Requested) const { return Requested; }
     int32 ReadOutputCount(TSubclassOf<UFGItemDescriptor> Item);
     void InstallSignals();
     void RefreshSignals();

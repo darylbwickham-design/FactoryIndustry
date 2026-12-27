@@ -1,0 +1,116 @@
+{
+  "WaterPump": [
+    {
+      "lane": 3,
+      "pin": [
+        0,
+        -460,
+        240
+      ],
+      "yaw": -90,
+      "depth": 584
+    }
+  ],
+  "OilPump": [
+    {
+      "lane": 3,
+      "pin": [
+        0,
+        760,
+        175
+      ],
+      "yaw": 90,
+      "depth": 558
+    }
+  ],
+  "FrackingExtractor": [
+    {
+      "lane": 3,
+      "pin": [
+        100,
+        0,
+        375
+      ],
+      "yaw": 0,
+      "depth": 99
+    }
+  ],
+  "GeneratorCoal": [
+    {
+      "lane": 0,
+      "pin": [
+        200,
+        1100,
+        100
+      ],
+      "yaw": 90,
+      "depth": 352
+    },
+    {
+      "lane": 2,
+      "pin": [
+        -200,
+        1141.68,
+        175
+      ],
+      "yaw": 90,
+      "depth": 408
+    }
+  ],
+  "GeneratorFuel": [
+    {
+      "lane": 2,
+      "pin": [
+        0.001,
+        -860.187,
+        175
+      ],
+      "yaw": -90,
+      "depth": 570
+    }
+  ],
+  "GeneratorNuclear": [
+    {
+      "lane": 0,
+      "pin": [
+        -200,
+        1987.798,
+        100
+      ],
+      "yaw": 90,
+      "depth": 317
+    },
+    {
+      "lane": 1,
+      "pin": [
+        200,
+        1987.816,
+        100
+      ],
+      "yaw": 90,
+      "depth": 317
+    },
+    {
+      "lane": 2,
+      "pin": [
+        0,
+        2064.934,
+        575
+      ],
+      "yaw": 90,
+      "depth": 362
+    }
+  ],
+  "AlienPowerBuilding": [
+    {
+      "lane": 0,
+      "pin": [
+        0,
+        910,
+        100
+      ],
+      "yaw": 90,
+      "depth": 678
+    }
+  ]
+}

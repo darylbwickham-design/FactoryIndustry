@@ -1,0 +1,9 @@
+{
+  "schema": 1,
+  "profile": "Example.Profile.Mill",
+  "revision": 1,
+  "edits": [
+    {"target": "FactoryIndustry.Equipment.Toolbench", "field": "Speed", "op": "replace", "value": 0.75},
+    {"target": "FactoryIndustry.Equipment.Toolbench", "field": "PowerMW", "op": "replace", "value": 9}
+  ]
+}
