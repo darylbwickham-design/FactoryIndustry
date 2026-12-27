@@ -1,11 +1,18 @@
 # Factory Industry
 
-**Standalone** — Add useful machines and conversion recipes for vanilla resources. Retain the vanilla path by default. Start with the crusher, kiln, press, hand-emptied drill and a powered belt miner. Keep geology, machinery motion, power and logistics together in this release.
+Development build for CL 588266, SML 3.12.1 and Factory Parts 0.4.1. This pass is **not qualified for live saves**.
 
-**Public interface to design** — Register material and deposit mappings, machine families, multiple named recipe sets, cycle times, power curves, port layouts, placement rules, tooling and workpiece presets. Accept external item classes and optional sound events. Provide workshop mounting against a supplied transform without requiring Factory Outpost.
+The new standalone path preserves stock build entitlements and production recipes. It targets the eleven approved manufacturing roles and nine additional power and extraction roles through a world-specific presentation adapter. It does not publish a second starter production chain. The Crafting Bench, Equipment Workshop, MAM, all biomass burners and native miners remain outside the substitution table.
 
-**Overtime** — Use the current ore chains, alternate trade-offs, unlocks and shared drive rules. Field Drills identify the local ore and allow choice only for multiple types. Powered extraction enables belted output. Keep the Equipment Workshop. Route early production through workshop machines. Preserve existing port alignment, item collision, colour assignments and distance-based animation budgets.
+Use [the provider guide](Developer/PROVIDERS.md) for the typed profile API, registration timing and example tuning patch. The campaign still consumes the deprecated 838-row recipe view. Full separation needs a coordinated campaign cutover. No consumer code is generated into another module.
 
-[Source](../../mods/OvertimeDev/Source/Highwater/Private) includes FieldStand.cpp, MineHead.cpp, Strata.cpp, Drive.cpp, Logbook.cpp, Civil.cpp, SteamBase.cpp, RopeBase.cpp, Works.cpp and generated Works tables. Inspect WorksCatalog.cpp for shared registration and Fieldwork.cpp for world and scanning hooks. [Art sources](../../mods/OvertimeDev/Tools/Art) include the rig and socket generators.
+## Using the development branch
 
-**Proof** — Run a vanilla ore conversion, a third-party custom ore conversion and the original Overtime recipe through the same machine. Verify output rates, UI, belt snap, power, drive refunds, recipe persistence and offscreen animation cost.
+Start with the [public wiki](https://github.com/darylbwickham-design/FactoryIndustry/wiki), [API 1.1 reference](https://github.com/darylbwickham-design/FactoryIndustry/wiki/Reference) and [setup walkthrough](https://github.com/darylbwickham-design/FactoryIndustry/wiki/Setup). The [plugin descriptor](FactoryIndustry.uplugin) gives the dependency ranges. Use this branch with a matching SDK and FactoryParts. This repository is source and uncooked content. It is not a packaged mod.
+
+- [Public headers](Source/FactoryIndustry/Public) and [provider implementation](Source/FactoryIndustry/Private/IndustryProviderRegistry.cpp)
+- [Settings schema](Developer/industry-settings.schema.json), [sample patch](Developer/Example.Profile.Mill.json) and [motion presets](Developer/motion-presets.json)
+- [Restore editable assets and verify the layout](Developer/AUTHORING.md)
+- [Industry editor audit](Source/FactoryIndustry/Private/IndustryAuditCommandlet.cpp)
+
+The development editor recorded 791 passing assertions. The access pass joined 62 of 73 paired galleries and preserved all 273 walkway snap positions. These are editor and offline results. In-game placement, traversal, recipes, customization, save compatibility, multiplayer, performance and visual parity still need qualification. Back up worlds and use disposable saves for testing.
