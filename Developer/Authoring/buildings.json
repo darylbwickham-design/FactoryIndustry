@@ -1,0 +1,1562 @@
+[
+  {
+    "id": "Breaker",
+    "title": "Ore Crusher",
+    "desc": "Crushes ore, chalk and spent refractory. A second belt carries fines or aggregate.",
+    "l": 1600,
+    "w": 1200,
+    "h": 1000,
+    "ports": [
+      4,
+      1,
+      2,
+      0,
+      0
+    ],
+    "speed": 1.0,
+    "base": "AHWMachine",
+    "singleYield": true,
+    "refit": "DPRefitBreaker",
+    "pitch": 320
+  },
+  {
+    "id": "Hearth",
+    "title": "Smelting Furnace",
+    "desc": "Smelts crushed ore and remelts scrap. Charcoal improves iron recovery, with slag discharged on a second belt. The furnace also carbonises sawn timber.",
+    "l": 800,
+    "w": 1200,
+    "h": 980,
+    "ports": [
+      4,
+      2,
+      2,
+      0,
+      0
+    ],
+    "speed": 1.0,
+    "base": "AHWMachine",
+    "singleYield": true,
+    "refit": "DPRefitHearth",
+    "pitch": 320
+  },
+  {
+    "id": "Rollstand",
+    "title": "Rolling Mill",
+    "desc": "Rolls billets into sheet, bar and structural sections. A second belt collects offcuts and mill scale.",
+    "l": 1600,
+    "w": 1200,
+    "h": 890,
+    "ports": [
+      5,
+      2,
+      2,
+      1,
+      0
+    ],
+    "speed": 1.0,
+    "base": "AHWMachine",
+    "singleYield": true,
+    "refit": "DPRefitRollstand",
+    "pitch": 320
+  },
+  {
+    "id": "Toolbench",
+    "title": "Machining Center",
+    "desc": "Cuts gears, shafts, contacts and fasteners. A separate outlet collects swarf and trimmings.",
+    "l": 800,
+    "w": 1200,
+    "h": 850,
+    "ports": [
+      4,
+      2,
+      2,
+      1,
+      0
+    ],
+    "speed": 1.0,
+    "base": "AHWMachine",
+    "singleYield": true,
+    "refit": "DPRefitToolbench",
+    "pitch": 320
+  },
+  {
+    "id": "Fittingtable",
+    "title": "Mechanical Assembler",
+    "desc": "Brings parts from four conveyors together at a single assembly fixture. Output amplification is disabled to prevent duplicate returns.",
+    "l": 1600,
+    "w": 1600,
+    "h": 1130,
+    "ports": [
+      6,
+      4,
+      1,
+      0,
+      0
+    ],
+    "speed": 1.0,
+    "base": "AHWMachine",
+    "singleYield": true
+  },
+  {
+    "id": "Shaker",
+    "title": "Ore Separator",
+    "desc": "Sorts ore and salvaged parts. Three discharge belts keep crushed siderite, heavy sand and aggregate separate. Output amplification is disabled to prevent duplicate returns.",
+    "l": 1600,
+    "w": 1600,
+    "h": 930,
+    "ports": [
+      9,
+      1,
+      3,
+      0,
+      0
+    ],
+    "speed": 1.0,
+    "base": "AHWMachine",
+    "singleYield": true,
+    "refit": "DPRefitShaker"
+  },
+  {
+    "id": "Alloypot",
+    "title": "Alloy Furnace",
+    "desc": "Melts and casts alloys in a tilting ladle. Slag or spent moulding sand leaves on a separate belt.",
+    "l": 1600,
+    "w": 1600,
+    "h": 1110,
+    "ports": [
+      8,
+      3,
+      2,
+      1,
+      0
+    ],
+    "speed": 1.0,
+    "base": "AHWMachine",
+    "singleYield": true,
+    "refit": "DPRefitAlloypot"
+  },
+  {
+    "id": "Kiln",
+    "title": "Rotary Kiln",
+    "desc": "Calcines chalk, fires ceramics and sinters ferrite in a rotating drum. A pipe collects exhaust or condensate. Output amplification is disabled to prevent duplicate returns.",
+    "l": 2400,
+    "w": 2000,
+    "h": 1580,
+    "ports": [
+      14,
+      3,
+      2,
+      2,
+      1
+    ],
+    "speed": 1.0,
+    "base": "AHWMachine",
+    "singleYield": true,
+    "refit": "DPRefitKiln"
+  },
+  {
+    "id": "Gantry",
+    "title": "Assembly Gantry",
+    "desc": "Lifts heavy components into position to assemble compressors, traction units and cloud engines. Output amplification is disabled to prevent duplicate returns.",
+    "l": 3200,
+    "w": 2400,
+    "h": 1970,
+    "ports": [
+      32,
+      4,
+      1,
+      0,
+      0
+    ],
+    "speed": 1.0,
+    "base": "AHWMachine",
+    "singleYield": true
+  },
+  {
+    "id": "Melttower",
+    "title": "Induction Furnace",
+    "desc": "Melts iron concentrate and delivers molten iron to a continuous caster by pipe.",
+    "l": 1600,
+    "w": 1600,
+    "h": 2150,
+    "ports": [
+      22,
+      1,
+      0,
+      0,
+      1
+    ],
+    "speed": 1.0,
+    "base": "AHWMachine",
+    "singleYield": false
+  },
+  {
+    "id": "Castingwheel",
+    "title": "Continuous Caster",
+    "desc": "Cools a continuous stream of molten iron and cuts the solid metal into billets.",
+    "l": 1600,
+    "w": 1600,
+    "h": 970,
+    "ports": [
+      10,
+      0,
+      1,
+      1,
+      0
+    ],
+    "speed": 1.0,
+    "base": "AHWMachine",
+    "singleYield": false
+  },
+  {
+    "id": "Still",
+    "title": "Solvent Still",
+    "desc": "Distils prepared feedstocks into fuels and solvents and recovers residual solids. Output amplification is disabled to prevent duplicate returns.",
+    "l": 2400,
+    "w": 1600,
+    "h": 1850,
+    "ports": [
+      18,
+      0,
+      1,
+      1,
+      1
+    ],
+    "speed": 1.0,
+    "base": "AHWMachine",
+    "singleYield": true
+  },
+  {
+    "id": "Mixer",
+    "title": "Industrial Mixer",
+    "desc": "Blends graded aggregate into backfill and mixes mineral slurries, pulp and industrial fluids. Output amplification is disabled to prevent duplicate returns.",
+    "l": 1600,
+    "w": 2000,
+    "h": 1170,
+    "ports": [
+      12,
+      3,
+      1,
+      3,
+      1
+    ],
+    "speed": 1.0,
+    "base": "AHWMachine",
+    "singleYield": true,
+    "refit": "DPRefitMixer"
+  },
+  {
+    "id": "Cleanbench",
+    "title": "Precision Assembler",
+    "desc": "Holds circuit boards, connectors and optical components in alignment during assembly.",
+    "l": 1600,
+    "w": 1600,
+    "h": 1190,
+    "ports": [
+      18,
+      4,
+      1,
+      0,
+      0
+    ],
+    "speed": 1.0,
+    "base": "AHWMachine",
+    "singleYield": false
+  },
+  {
+    "id": "Wetassembly",
+    "title": "Hydraulic Press",
+    "desc": "Presses components together under hydraulic load. Three conveyor inputs and a pipe supply the press. Output amplification is disabled to prevent duplicate returns.",
+    "l": 2400,
+    "w": 1600,
+    "h": 1560,
+    "ports": [
+      16,
+      3,
+      2,
+      1,
+      0
+    ],
+    "speed": 1.0,
+    "base": "AHWMachine",
+    "singleYield": true,
+    "refit": "DPRefitWetassembly"
+  },
+  {
+    "id": "Washdeck",
+    "title": "Ore Washer",
+    "desc": "Washes ore, leaches ash and cleans filter cloth. A drain carries wastewater separately from recovered solids. Output amplification is disabled to prevent duplicate returns.",
+    "l": 2400,
+    "w": 2400,
+    "h": 1210,
+    "ports": [
+      24,
+      1,
+      2,
+      1,
+      1
+    ],
+    "speed": 1.0,
+    "base": "AHWMachine",
+    "singleYield": true,
+    "refit": "DPRefitWashdeck"
+  },
+  {
+    "id": "Cylindermill",
+    "title": "Paper Mill",
+    "desc": "Processes mineral pulp into felt and card stock using water and kiln gas.",
+    "l": 2400,
+    "w": 1600,
+    "h": 1130,
+    "ports": [
+      10,
+      1,
+      1,
+      2,
+      0
+    ],
+    "speed": 1.0,
+    "base": "AHWMachine",
+    "singleYield": false
+  },
+  {
+    "id": "RidgeRotor",
+    "title": "Wind Turbine Mk.1",
+    "desc": "A compact wind turbine rated at 24 MW.",
+    "l": 800,
+    "w": 800,
+    "h": 1680,
+    "ports": [
+      -24,
+      0,
+      0,
+      0,
+      0
+    ],
+    "speed": 1.0,
+    "base": "AHWGenerator",
+    "singleYield": false
+  },
+  {
+    "id": "HighMast",
+    "title": "Wind Turbine Mk.2",
+    "desc": "A 150 MW wind turbine with a battery-backed governor.",
+    "l": 1600,
+    "w": 1600,
+    "h": 2920,
+    "ports": [
+      -150,
+      0,
+      0,
+      0,
+      0
+    ],
+    "speed": 1.0,
+    "base": "AHWGenerator",
+    "singleYield": false
+  },
+  {
+    "id": "Settler",
+    "title": "Settling Tank",
+    "desc": "Separates water from crude oil. Both outlets must drain before the next batch can settle.",
+    "l": 1600,
+    "w": 1600,
+    "h": 1030,
+    "ports": [
+      4,
+      0,
+      0,
+      1,
+      2
+    ],
+    "speed": 1.0,
+    "base": "AHWMachine",
+    "singleYield": false
+  },
+  {
+    "id": "Preheater",
+    "title": "Feed Heater",
+    "desc": "Heats oil before fractionation. Heat recovery reduces the demand for fresh water.",
+    "l": 2400,
+    "w": 1600,
+    "h": 1220,
+    "ports": [
+      14,
+      0,
+      0,
+      2,
+      1
+    ],
+    "speed": 1.0,
+    "base": "AHWMachine",
+    "singleYield": false
+  },
+  {
+    "id": "Fractionator",
+    "title": "Fractionating Column",
+    "desc": "Separates heated oil into naphtha and heavy oil residue. Each fraction leaves through its own pipe.",
+    "l": 2400,
+    "w": 1600,
+    "h": 2210,
+    "ports": [
+      26,
+      0,
+      0,
+      1,
+      2
+    ],
+    "speed": 1.0,
+    "base": "AHWMachine",
+    "singleYield": false
+  },
+  {
+    "id": "Reactor",
+    "title": "Process Reactor",
+    "desc": "Controls the temperature of a stirred batch to produce polymers or recover process chemicals. Output amplification is disabled to prevent duplicate returns.",
+    "l": 1600,
+    "w": 1600,
+    "h": 1310,
+    "ports": [
+      30,
+      2,
+      1,
+      2,
+      1
+    ],
+    "speed": 1.0,
+    "base": "AHWMachine",
+    "singleYield": true
+  },
+  {
+    "id": "Filler",
+    "title": "Filling Station",
+    "desc": "Fills and empties containers of liquid or gas. Empty containers leave by conveyor. Output amplification is disabled to prevent duplicate returns.",
+    "l": 1600,
+    "w": 1600,
+    "h": 1100,
+    "ports": [
+      8,
+      1,
+      1,
+      1,
+      1
+    ],
+    "speed": 1.0,
+    "base": "AHWMachine",
+    "singleYield": true
+  },
+  {
+    "id": "OilMill",
+    "title": "Wet Machining Center",
+    "desc": "Machines parts under a stream of cutting fluid. Used fluid leaves through a separate outlet for recovery. Output amplification is disabled to prevent duplicate returns.",
+    "l": 2400,
+    "w": 1600,
+    "h": 1170,
+    "ports": [
+      16,
+      2,
+      1,
+      1,
+      1
+    ],
+    "speed": 1.0,
+    "base": "AHWMachine",
+    "singleYield": true
+  },
+  {
+    "id": "Accelerator",
+    "title": "Induction Ring",
+    "desc": "Circulates a charge through a ring of electromagnets. Draws 500 MW while operating.",
+    "l": 3200,
+    "w": 2400,
+    "h": 1660,
+    "ports": [
+      500,
+      2,
+      1,
+      1,
+      0
+    ],
+    "speed": 1.0,
+    "base": "AHWMachine",
+    "singleYield": false
+  },
+  {
+    "id": "Transmuter",
+    "title": "Matter Separator",
+    "desc": "Separates material in an alternating field. A dedicated pipe carries process fluid.",
+    "l": 2400,
+    "w": 1600,
+    "h": 1750,
+    "ports": [
+      250,
+      2,
+      1,
+      1,
+      1
+    ],
+    "speed": 1.0,
+    "base": "AHWMachine",
+    "singleYield": false
+  },
+  {
+    "id": "Imprinter",
+    "title": "Quantum Imprinter",
+    "desc": "Aligns successive layers in a field chamber. Each active chamber draws 1 GW.",
+    "l": 2400,
+    "w": 1600,
+    "h": 1750,
+    "ports": [
+      1000,
+      3,
+      1,
+      1,
+      1
+    ],
+    "speed": 1.0,
+    "base": "AHWMachine",
+    "singleYield": false
+  },
+  {
+    "id": "MineHead",
+    "title": "Mine Head",
+    "desc": "Extracts material from a matching seam within 24 m. Output depends on node purity. Requires tools, process fluid and two clear output belts.",
+    "l": 2400,
+    "w": 1600,
+    "h": 1990,
+    "ports": [
+      34,
+      1,
+      2,
+      1,
+      0
+    ],
+    "speed": 1.0,
+    "base": "AHWMineHeadBase",
+    "singleYield": true
+  },
+  {
+    "id": "Boiler",
+    "title": "Water-Tube Boiler",
+    "desc": "Raises steam with solid, liquid or gaseous fuel. Separate pipes supply water and fuel. Ash leaves by conveyor. Output amplification is disabled to prevent duplicate returns.",
+    "l": 2400,
+    "w": 1600,
+    "h": 1780,
+    "ports": [
+      8,
+      2,
+      1,
+      2,
+      1
+    ],
+    "speed": 1.0,
+    "base": "AHWMachine",
+    "singleYield": true,
+    "refit": "DPRefitBoiler"
+  },
+  {
+    "id": "SteamTurbine",
+    "title": "Steam Turbine",
+    "desc": "Generates 150 MW from steam and cooling water. The condensate can be treated and returned to the boiler.",
+    "l": 2400,
+    "w": 1600,
+    "h": 1310,
+    "ports": [
+      0,
+      0,
+      0,
+      2,
+      1
+    ],
+    "speed": 1.0,
+    "base": "AHWSteamBase",
+    "singleYield": true
+  },
+  {
+    "id": "Ropeway",
+    "title": "Ropeway Terminal",
+    "desc": "Carries freight between powered terminals 36 to 600 m apart. Set one end to send and the other to receive. Press Ctrl+J while aiming at each terminal to link them, or Ctrl+Shift+J to disconnect.",
+    "l": 1600,
+    "w": 1600,
+    "h": 1690,
+    "ports": [
+      12,
+      1,
+      1,
+      0,
+      0
+    ],
+    "speed": 1.0,
+    "base": "AHWRopeBase",
+    "singleYield": true
+  },
+  {
+    "id": "DPMechanicalAssembler",
+    "title": "Assembly Line",
+    "desc": "Fits components into mechanical assemblies and forms flexible stock.",
+    "l": 1600,
+    "w": 2000,
+    "h": 1100,
+    "ports": [
+      4,
+      5,
+      2,
+      1,
+      1
+    ],
+    "speed": 1.0,
+    "base": "AHWMachine",
+    "singleYield": true,
+    "district": true
+  },
+  {
+    "id": "DPBlastFurnace",
+    "title": "Blast Furnace",
+    "desc": "Reduces crushed siderite with coke and flux. The gas main carries fuel gas away from the iron and slag outlets.",
+    "l": 1800,
+    "w": 1600,
+    "h": 2800,
+    "ports": [
+      10,
+      3,
+      2,
+      0,
+      1
+    ],
+    "speed": 1.0,
+    "base": "AHWMachine",
+    "singleYield": true,
+    "district": true
+  },
+  {
+    "id": "DPSteelConverter",
+    "title": "Steel Converter",
+    "desc": "Refines pig iron with oxygen. Lime binds impurities into the slag.",
+    "l": 1600,
+    "w": 1600,
+    "h": 2200,
+    "ports": [
+      8,
+      2,
+      3,
+      1,
+      0
+    ],
+    "speed": 1.0,
+    "base": "AHWMachine",
+    "singleYield": true,
+    "district": true
+  },
+  {
+    "id": "DPForgingHammer",
+    "title": "Forging Hammer",
+    "desc": "Shapes hot billets into axles and wheel blanks under repeated blows.",
+    "l": 1600,
+    "w": 1600,
+    "h": 1600,
+    "ports": [
+      12,
+      1,
+      2,
+      0,
+      0
+    ],
+    "speed": 1.0,
+    "base": "AHWMachine",
+    "singleYield": true,
+    "district": true
+  },
+  {
+    "id": "DPWheelLathe",
+    "title": "Wheel Lathe",
+    "desc": "Cuts the tread and flange on a forged railway wheel.",
+    "l": 1600,
+    "w": 1600,
+    "h": 1100,
+    "ports": [
+      8,
+      1,
+      2,
+      0,
+      0
+    ],
+    "speed": 1.0,
+    "base": "AHWMachine",
+    "singleYield": true,
+    "district": true
+  },
+  {
+    "id": "DPMatteSmelter",
+    "title": "Matte Smelter",
+    "desc": "Concentrates copper into matte and collects sulfur-bearing offgas.",
+    "l": 1600,
+    "w": 1600,
+    "h": 1800,
+    "ports": [
+      8,
+      2,
+      2,
+      0,
+      1
+    ],
+    "speed": 1.0,
+    "base": "AHWMachine",
+    "singleYield": true,
+    "district": true
+  },
+  {
+    "id": "DPCopperConverter",
+    "title": "Copper Converter",
+    "desc": "Blows air through copper matte to separate iron into slag.",
+    "l": 1600,
+    "w": 1600,
+    "h": 1400,
+    "ports": [
+      4,
+      1,
+      2,
+      1,
+      0
+    ],
+    "speed": 1.0,
+    "base": "AHWMachine",
+    "singleYield": true,
+    "district": true
+  },
+  {
+    "id": "DPContinuousCaster",
+    "title": "Billet Caster",
+    "desc": "Refines and casts copper bars into billets. Trim returns to the remelt line.",
+    "l": 1600,
+    "w": 1600,
+    "h": 1100,
+    "ports": [
+      6,
+      1,
+      2,
+      0,
+      0
+    ],
+    "speed": 1.0,
+    "base": "AHWMachine",
+    "singleYield": true,
+    "district": true
+  },
+  {
+    "id": "DPLimeSlaker",
+    "title": "Lime Slaker",
+    "desc": "Hydrates quicklime with a measured water charge.",
+    "l": 1600,
+    "w": 1600,
+    "h": 1100,
+    "ports": [
+      2,
+      1,
+      1,
+      1,
+      0
+    ],
+    "speed": 1.0,
+    "base": "AHWMachine",
+    "singleYield": true,
+    "district": true
+  },
+  {
+    "id": "DPClinkerCooler",
+    "title": "Clinker Cooler",
+    "desc": "Draws air through hot clinker before grinding.",
+    "l": 1600,
+    "w": 1600,
+    "h": 1100,
+    "ports": [
+      2,
+      1,
+      1,
+      0,
+      0
+    ],
+    "speed": 1.0,
+    "base": "AHWMachine",
+    "singleYield": true,
+    "district": true
+  },
+  {
+    "id": "DPCementMill",
+    "title": "Cement Mill",
+    "desc": "Grinds clinker and gypsum into cement, with an optional slag addition.",
+    "l": 1600,
+    "w": 1600,
+    "h": 1100,
+    "ports": [
+      8,
+      3,
+      1,
+      0,
+      0
+    ],
+    "speed": 1.0,
+    "base": "AHWMachine",
+    "singleYield": true,
+    "district": true
+  },
+  {
+    "id": "DPPrecastBed",
+    "title": "Precast Bed",
+    "desc": "Holds reinforcement and concrete in position while each section cures.",
+    "l": 1600,
+    "w": 1600,
+    "h": 1100,
+    "ports": [
+      8,
+      3,
+      1,
+      0,
+      0
+    ],
+    "speed": 1.0,
+    "base": "AHWMachine",
+    "singleYield": true,
+    "district": true
+  },
+  {
+    "id": "DPSlagGranulator",
+    "title": "Slag Granulator",
+    "desc": "Cools slag rapidly in water to produce a granular cement additive.",
+    "l": 1600,
+    "w": 1600,
+    "h": 1100,
+    "ports": [
+      2,
+      1,
+      1,
+      1,
+      1
+    ],
+    "speed": 1.0,
+    "base": "AHWMachine",
+    "singleYield": true,
+    "district": true
+  },
+  {
+    "id": "DPTunnelKiln",
+    "title": "Tunnel Kiln",
+    "desc": "Fires shaped clay and refractory pieces in a continuous hot zone.",
+    "l": 1600,
+    "w": 1600,
+    "h": 1100,
+    "ports": [
+      4,
+      4,
+      1,
+      0,
+      0
+    ],
+    "speed": 1.0,
+    "base": "AHWMachine",
+    "singleYield": true,
+    "district": true
+  },
+  {
+    "id": "DPGlassFurnace",
+    "title": "Glass Furnace",
+    "desc": "Melts silica and flux into a continuous glass stream. Broken glass can return to the charge.",
+    "l": 1600,
+    "w": 1600,
+    "h": 1200,
+    "ports": [
+      8,
+      4,
+      0,
+      0,
+      1
+    ],
+    "speed": 1.0,
+    "base": "AHWMachine",
+    "singleYield": true,
+    "district": true
+  },
+  {
+    "id": "DPFloatBath",
+    "title": "Float Bath",
+    "desc": "Spreads molten glass into a flat ribbon on a liquid metal bath.",
+    "l": 1600,
+    "w": 1600,
+    "h": 1100,
+    "ports": [
+      3,
+      0,
+      0,
+      1,
+      1
+    ],
+    "speed": 1.0,
+    "base": "AHWMachine",
+    "singleYield": true,
+    "district": true
+  },
+  {
+    "id": "DPAnnealingLehr",
+    "title": "Annealing Lehr",
+    "desc": "Cools the glass ribbon gradually to relieve stress before cutting.",
+    "l": 1600,
+    "w": 1600,
+    "h": 1100,
+    "ports": [
+      3,
+      0,
+      1,
+      1,
+      0
+    ],
+    "speed": 1.0,
+    "base": "AHWMachine",
+    "singleYield": true,
+    "district": true
+  },
+  {
+    "id": "DPFibreBushing",
+    "title": "Fibre Bushing",
+    "desc": "Draws glass through fine openings into continuous strands.",
+    "l": 1600,
+    "w": 1600,
+    "h": 1200,
+    "ports": [
+      12,
+      1,
+      1,
+      2,
+      1
+    ],
+    "speed": 1.0,
+    "base": "AHWMachine",
+    "singleYield": true,
+    "district": true
+  },
+  {
+    "id": "DPTimberSplitter",
+    "title": "Timber Splitter",
+    "desc": "Separates usable timber and plant fibre from collected vegetation. Seed stock leaves on a second belt.",
+    "l": 1600,
+    "w": 1600,
+    "h": 1100,
+    "ports": [
+      2,
+      1,
+      2,
+      0,
+      0
+    ],
+    "speed": 1.0,
+    "base": "AHWMachine",
+    "singleYield": true,
+    "district": true
+  },
+  {
+    "id": "DPPropagationNursery",
+    "title": "Propagation Nursery",
+    "desc": "Grows timber and fibre crops with compost and water. Seed returns through a separate outlet.",
+    "l": 1600,
+    "w": 1600,
+    "h": 1100,
+    "ports": [
+      2,
+      2,
+      4,
+      1,
+      0
+    ],
+    "speed": 1.0,
+    "base": "AHWMachine",
+    "singleYield": true,
+    "district": true
+  },
+  {
+    "id": "DPPaperMill",
+    "title": "Sheet Former",
+    "desc": "Forms pulp into sheet stock and applies insulating or mineral coatings.",
+    "l": 1600,
+    "w": 1600,
+    "h": 1100,
+    "ports": [
+      4,
+      3,
+      1,
+      0,
+      0
+    ],
+    "speed": 1.0,
+    "base": "AHWMachine",
+    "singleYield": true,
+    "district": true
+  },
+  {
+    "id": "DPFilterPress",
+    "title": "Filter Press",
+    "desc": "Forces liquid through cloth and retains suspended solids in a compact cake.",
+    "l": 1600,
+    "w": 1600,
+    "h": 1100,
+    "ports": [
+      2,
+      2,
+      2,
+      2,
+      2
+    ],
+    "speed": 1.0,
+    "base": "AHWMachine",
+    "singleYield": true,
+    "district": true
+  },
+  {
+    "id": "DPSettlingTank",
+    "title": "Clarifier",
+    "desc": "Separates suspended solids and immiscible liquids into individual streams.",
+    "l": 1600,
+    "w": 2000,
+    "h": 1100,
+    "ports": [
+      2,
+      1,
+      2,
+      2,
+      3
+    ],
+    "speed": 1.0,
+    "base": "AHWMachine",
+    "singleYield": true,
+    "district": true
+  },
+  {
+    "id": "DPCokeOvenBattery",
+    "title": "Coke Oven Battery",
+    "desc": "Heats coal in sealed chambers. Gas, tar and fine coke leave separately.",
+    "l": 1600,
+    "w": 1600,
+    "h": 1400,
+    "ports": [
+      4,
+      1,
+      2,
+      0,
+      2
+    ],
+    "speed": 1.0,
+    "base": "AHWMachine",
+    "singleYield": true,
+    "district": true
+  },
+  {
+    "id": "DPGasScrubber",
+    "title": "Gas Scrubber",
+    "desc": "Removes tar from fuel gas or captures sulfur compounds in a lime slurry.",
+    "l": 1600,
+    "w": 1600,
+    "h": 1600,
+    "ports": [
+      2,
+      1,
+      1,
+      2,
+      3
+    ],
+    "speed": 1.0,
+    "base": "AHWMachine",
+    "singleYield": true,
+    "district": true
+  },
+  {
+    "id": "DPTarStill",
+    "title": "Tar Still",
+    "desc": "Separates coal tar into pitch, oils and chemical feedstocks.",
+    "l": 1600,
+    "w": 2000,
+    "h": 1600,
+    "ports": [
+      2,
+      0,
+      1,
+      1,
+      4
+    ],
+    "speed": 1.0,
+    "base": "AHWMachine",
+    "singleYield": true,
+    "district": true
+  },
+  {
+    "id": "DPRecoveryBoiler",
+    "title": "Recovery Boiler",
+    "desc": "Recovers heat from byproducts and pulping chemicals from black liquor.",
+    "l": 1600,
+    "w": 1600,
+    "h": 2000,
+    "ports": [
+      2,
+      0,
+      1,
+      2,
+      2
+    ],
+    "speed": 1.0,
+    "base": "AHWMachine",
+    "singleYield": true,
+    "district": true
+  },
+  {
+    "id": "DPProcessReactor",
+    "title": "Reaction Train",
+    "desc": "Controls temperature and mixing across several sealed reaction stages.",
+    "l": 1600,
+    "w": 2400,
+    "h": 1200,
+    "ports": [
+      12,
+      2,
+      2,
+      4,
+      5
+    ],
+    "speed": 1.0,
+    "base": "AHWMachine",
+    "singleYield": true,
+    "district": true
+  },
+  {
+    "id": "DPAcidPlant",
+    "title": "Acid Plant",
+    "desc": "Converts sulfur-bearing offgas into a liquid acid stream.",
+    "l": 1600,
+    "w": 1600,
+    "h": 2000,
+    "ports": [
+      2,
+      0,
+      0,
+      2,
+      1
+    ],
+    "speed": 1.0,
+    "base": "AHWMachine",
+    "singleYield": true,
+    "district": true
+  },
+  {
+    "id": "DPSolventStill",
+    "title": "Extraction Still",
+    "desc": "Separates volatile solvents from resins and used process liquids.",
+    "l": 1600,
+    "w": 1600,
+    "h": 1400,
+    "ports": [
+      2,
+      1,
+      2,
+      2,
+      2
+    ],
+    "speed": 1.0,
+    "base": "AHWMachine",
+    "singleYield": true,
+    "district": true
+  },
+  {
+    "id": "DPFibreGrader",
+    "title": "Fibre Grader",
+    "desc": "Sorts plant fibre by length for paper, rope and filtration products.",
+    "l": 1600,
+    "w": 1600,
+    "h": 1100,
+    "ports": [
+      2,
+      1,
+      3,
+      0,
+      0
+    ],
+    "speed": 1.0,
+    "base": "AHWMachine",
+    "singleYield": true,
+    "district": true
+  },
+  {
+    "id": "DPPulpDigester",
+    "title": "Pulp Digester",
+    "desc": "Separates wood fibres from the compounds that bind them together.",
+    "l": 1600,
+    "w": 1600,
+    "h": 2000,
+    "ports": [
+      3,
+      1,
+      1,
+      2,
+      1
+    ],
+    "speed": 1.0,
+    "base": "AHWMachine",
+    "singleYield": true,
+    "district": true
+  },
+  {
+    "id": "DPFeedHeater",
+    "title": "Feedwater Evaporator",
+    "desc": "Uses steam to concentrate feedwater and dry saturated cartridges.",
+    "l": 1600,
+    "w": 1600,
+    "h": 1200,
+    "ports": [
+      2,
+      1,
+      1,
+      2,
+      2
+    ],
+    "speed": 1.0,
+    "base": "AHWMachine",
+    "singleYield": true,
+    "district": true
+  },
+  {
+    "id": "DPFractionatingColumn",
+    "title": "Vacuum Column",
+    "desc": "Splits washed refinery residue into four fractions under reduced pressure.",
+    "l": 1600,
+    "w": 1600,
+    "h": 2800,
+    "ports": [
+      4,
+      0,
+      0,
+      1,
+      4
+    ],
+    "speed": 1.0,
+    "base": "AHWMachine",
+    "singleYield": true,
+    "district": true
+  },
+  {
+    "id": "DPRubberCalender",
+    "title": "Rubber Calender",
+    "desc": "Works rubber into sheet stock and reincorporates clean trimmings.",
+    "l": 1600,
+    "w": 1600,
+    "h": 1100,
+    "ports": [
+      4,
+      2,
+      2,
+      1,
+      0
+    ],
+    "speed": 1.0,
+    "base": "AHWMachine",
+    "singleYield": true,
+    "district": true
+  },
+  {
+    "id": "DPCoilWinder",
+    "title": "Coil Winder",
+    "desc": "Draws and winds conductors for coils and foil capacitors.",
+    "l": 1600,
+    "w": 1600,
+    "h": 1100,
+    "ports": [
+      8,
+      3,
+      2,
+      1,
+      0
+    ],
+    "speed": 1.0,
+    "base": "AHWMachine",
+    "singleYield": true,
+    "district": true
+  },
+  {
+    "id": "DPPrecisionAssembler",
+    "title": "Electronics Line",
+    "desc": "Fits delicate electrical and mechanical components into instruments and controls.",
+    "l": 1600,
+    "w": 2000,
+    "h": 1100,
+    "ports": [
+      6,
+      5,
+      1,
+      0,
+      0
+    ],
+    "speed": 1.0,
+    "base": "AHWMachine",
+    "singleYield": true,
+    "district": true
+  },
+  {
+    "id": "DPCalibrationBench",
+    "title": "Calibration Bench",
+    "desc": "Sets the operating range of process instruments and protective trips.",
+    "l": 1600,
+    "w": 1600,
+    "h": 1100,
+    "ports": [
+      2,
+      4,
+      1,
+      0,
+      0
+    ],
+    "speed": 1.0,
+    "base": "AHWMachine",
+    "singleYield": true,
+    "district": true
+  },
+  {
+    "id": "DPEtchingLine",
+    "title": "Etching Line",
+    "desc": "Removes unmasked copper from circuit panels and collects the spent solution.",
+    "l": 1600,
+    "w": 1600,
+    "h": 1100,
+    "ports": [
+      6,
+      1,
+      1,
+      2,
+      1
+    ],
+    "speed": 1.0,
+    "base": "AHWMachine",
+    "singleYield": true,
+    "district": true
+  },
+  {
+    "id": "DPElectrolyticRecoveryCell",
+    "title": "Electrolytic Recovery Cell",
+    "desc": "Recovers dissolved copper from used etchant.",
+    "l": 1600,
+    "w": 1600,
+    "h": 1100,
+    "ports": [
+      12,
+      0,
+      1,
+      2,
+      2
+    ],
+    "speed": 1.0,
+    "base": "AHWMachine",
+    "singleYield": true,
+    "district": true
+  },
+  {
+    "id": "DPAirCompressor",
+    "title": "Air Compressor",
+    "desc": "Compresses filtered ambient air and dries it for pneumatic controls.",
+    "l": 1600,
+    "w": 1600,
+    "h": 1100,
+    "ports": [
+      8,
+      1,
+      1,
+      1,
+      1
+    ],
+    "speed": 1.0,
+    "base": "AHWMachine",
+    "singleYield": true,
+    "district": true
+  },
+  {
+    "id": "DPAirCondenser",
+    "title": "Air Condenser",
+    "desc": "Condenses low-pressure steam using ambient air.",
+    "l": 1600,
+    "w": 1600,
+    "h": 1100,
+    "ports": [
+      2,
+      0,
+      0,
+      1,
+      1
+    ],
+    "speed": 1.0,
+    "base": "AHWMachine",
+    "singleYield": true,
+    "district": true
+  },
+  {
+    "id": "DPSurfaceCondenser",
+    "title": "Surface Condenser",
+    "desc": "Transfers heat between separate steam and cooling-water circuits.",
+    "l": 1600,
+    "w": 1600,
+    "h": 1100,
+    "ports": [
+      8,
+      0,
+      0,
+      2,
+      2
+    ],
+    "speed": 1.0,
+    "base": "AHWMachine",
+    "singleYield": true,
+    "district": true
+  },
+  {
+    "id": "DPCoolingTower",
+    "title": "Cooling Tower",
+    "desc": "Rejects heat to the atmosphere and bleeds off concentrated salts.",
+    "l": 1600,
+    "w": 1600,
+    "h": 2400,
+    "ports": [
+      2,
+      0,
+      0,
+      1,
+      2
+    ],
+    "speed": 1.0,
+    "base": "AHWMachine",
+    "singleYield": true,
+    "district": true
+  },
+  {
+    "id": "DPPressureSwingSeparator",
+    "title": "Pressure Swing Separator",
+    "desc": "Separates compressed air into oxygen-rich and nitrogen-rich streams.",
+    "l": 1600,
+    "w": 1600,
+    "h": 1400,
+    "ports": [
+      8,
+      0,
+      0,
+      1,
+      2
+    ],
+    "speed": 1.0,
+    "base": "AHWMachine",
+    "singleYield": true,
+    "district": true
+  },
+  {
+    "id": "DPWorkshopBench",
+    "title": "Workshop Bench",
+    "desc": "Makes small batches of wire and round bar, assembles survey instruments and packs filters and seed stock.",
+    "l": 1600,
+    "w": 1600,
+    "h": 1100,
+    "ports": [
+      8,
+      3,
+      1,
+      0,
+      0
+    ],
+    "speed": 1.0,
+    "base": "AHWMachine",
+    "singleYield": true,
+    "district": true
+  },
+  {
+    "id": "DPTransportWorkshop",
+    "title": "Transport Workshop",
+    "desc": "Assembles road vehicles and trailers for freight orders.",
+    "l": 1600,
+    "w": 2000,
+    "h": 1100,
+    "ports": [
+      4,
+      5,
+      1,
+      0,
+      0
+    ],
+    "speed": 1.0,
+    "base": "AHWMachine",
+    "singleYield": true,
+    "district": true
+  },
+  {
+    "id": "DPRailServiceDepot",
+    "title": "Rail Service Depot",
+    "desc": "Fits running gear to freight bodies and assembles track sections.",
+    "l": 1800,
+    "w": 2000,
+    "h": 1200,
+    "ports": [
+      8,
+      5,
+      1,
+      0,
+      0
+    ],
+    "speed": 1.0,
+    "base": "AHWMachine",
+    "singleYield": true,
+    "district": true
+  },
+  {
+    "id": "FieldCrusher",
+    "title": "Sample Crusher",
+    "desc": "A hand-fed workshop machine with input and output trays.",
+    "l": 168,
+    "w": 156,
+    "h": 140,
+    "ports": [
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "speed": 0.75,
+    "base": "AHWFieldStand",
+    "singleYield": true,
+    "field": true
+  },
+  {
+    "id": "FieldFurnace",
+    "title": "Crucible Furnace",
+    "desc": "A hand-fed workshop machine with input and output trays.",
+    "l": 168,
+    "w": 156,
+    "h": 172,
+    "ports": [
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "speed": 0.75,
+    "base": "AHWFieldStand",
+    "singleYield": true,
+    "field": true
+  },
+  {
+    "id": "FieldPress",
+    "title": "Workshop Press",
+    "desc": "A hand-fed workshop machine with input and output trays.",
+    "l": 168,
+    "w": 156,
+    "h": 164,
+    "ports": [
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "speed": 0.75,
+    "base": "AHWFieldStand",
+    "singleYield": true,
+    "field": true
+  }
+]

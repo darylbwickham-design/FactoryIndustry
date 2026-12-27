@@ -1,0 +1,254 @@
+[
+  {
+    "vanilla_id": "Desc_SmelterMk1_C",
+    "vanilla_name": "Smelter",
+    "category": "Manufacturing",
+    "status": "mapped",
+    "machine_id": "Hearth",
+    "machine_name": "Smelting Furnace",
+    "notes": ""
+  },
+  {
+    "vanilla_id": "Desc_FoundryMk1_C",
+    "vanilla_name": "Foundry",
+    "category": "Manufacturing",
+    "status": "mapped",
+    "machine_id": "Alloypot",
+    "machine_name": "Alloy Furnace",
+    "notes": ""
+  },
+  {
+    "vanilla_id": "Desc_ConstructorMk1_C",
+    "vanilla_name": "Constructor",
+    "category": "Manufacturing",
+    "status": "mapped",
+    "machine_id": "Rollstand",
+    "machine_name": "Rolling Mill",
+    "notes": ""
+  },
+  {
+    "vanilla_id": "Desc_AssemblerMk1_C",
+    "vanilla_name": "Assembler",
+    "category": "Manufacturing",
+    "status": "mapped",
+    "machine_id": "Toolbench",
+    "machine_name": "Machining Center",
+    "notes": ""
+  },
+  {
+    "vanilla_id": "Desc_ManufacturerMk1_C",
+    "vanilla_name": "Manufacturer",
+    "category": "Manufacturing",
+    "status": "mapped",
+    "machine_id": "Fittingtable",
+    "machine_name": "Mechanical Assembler",
+    "notes": ""
+  },
+  {
+    "vanilla_id": "Desc_Packager_C",
+    "vanilla_name": "Packager",
+    "category": "Manufacturing",
+    "status": "mapped",
+    "machine_id": "Filler",
+    "machine_name": "Filling Station",
+    "notes": ""
+  },
+  {
+    "vanilla_id": "Desc_OilRefinery_C",
+    "vanilla_name": "Refinery",
+    "category": "Manufacturing",
+    "status": "mapped",
+    "machine_id": "DPSlagGranulator",
+    "machine_name": "Slag Granulator",
+    "notes": ""
+  },
+  {
+    "vanilla_id": "Desc_Blender_C",
+    "vanilla_name": "Blender",
+    "category": "Manufacturing",
+    "status": "mapped",
+    "machine_id": "Reactor",
+    "machine_name": "Process Reactor",
+    "notes": ""
+  },
+  {
+    "vanilla_id": "Desc_HadronCollider_C",
+    "vanilla_name": "Particle Accelerator",
+    "category": "Manufacturing",
+    "status": "mapped",
+    "machine_id": "Accelerator",
+    "machine_name": "Induction Ring",
+    "notes": ""
+  },
+  {
+    "vanilla_id": "Desc_Converter_C",
+    "vanilla_name": "Converter",
+    "category": "Manufacturing",
+    "status": "mapped",
+    "machine_id": "Transmuter",
+    "machine_name": "Matter Separator",
+    "notes": ""
+  },
+  {
+    "vanilla_id": "Desc_QuantumEncoder_C",
+    "vanilla_name": "Quantum Encoder",
+    "category": "Manufacturing",
+    "status": "mapped",
+    "machine_id": "Imprinter",
+    "machine_name": "Quantum Imprinter",
+    "notes": ""
+  },
+  {
+    "vanilla_id": "Desc_MinerMk1_C",
+    "vanilla_name": "Miner Mk.1",
+    "category": "Extraction",
+    "status": "unassigned",
+    "machine_id": null,
+    "machine_name": null,
+    "notes": ""
+  },
+  {
+    "vanilla_id": "Desc_MinerMk2_C",
+    "vanilla_name": "Miner Mk.2",
+    "category": "Extraction",
+    "status": "unassigned",
+    "machine_id": null,
+    "machine_name": null,
+    "notes": ""
+  },
+  {
+    "vanilla_id": "Desc_MinerMk3_C",
+    "vanilla_name": "Miner Mk.3",
+    "category": "Extraction",
+    "status": "unassigned",
+    "machine_id": null,
+    "machine_name": null,
+    "notes": ""
+  },
+  {
+    "vanilla_id": "Desc_WaterPump_C",
+    "vanilla_name": "Water Extractor",
+    "category": "Extraction",
+    "status": "unassigned",
+    "machine_id": null,
+    "machine_name": null,
+    "notes": ""
+  },
+  {
+    "vanilla_id": "Desc_OilPump_C",
+    "vanilla_name": "Oil Extractor",
+    "category": "Extraction",
+    "status": "unassigned",
+    "machine_id": null,
+    "machine_name": null,
+    "notes": ""
+  },
+  {
+    "vanilla_id": "Desc_FrackingSmasher_C",
+    "vanilla_name": "Resource Well Pressurizer",
+    "category": "Extraction",
+    "status": "unassigned",
+    "machine_id": null,
+    "machine_name": null,
+    "notes": ""
+  },
+  {
+    "vanilla_id": "Desc_FrackingExtractor_C",
+    "vanilla_name": "Resource Well Extractor",
+    "category": "Extraction",
+    "status": "unassigned",
+    "machine_id": null,
+    "machine_name": null,
+    "notes": ""
+  },
+  {
+    "vanilla_id": "Desc_GeneratorBiomass_Automated_C",
+    "vanilla_name": "Biomass Burner",
+    "category": "Generation",
+    "status": "unassigned",
+    "machine_id": null,
+    "machine_name": null,
+    "notes": ""
+  },
+  {
+    "vanilla_id": "Desc_GeneratorCoal_C",
+    "vanilla_name": "Coal-Powered Generator",
+    "category": "Generation",
+    "status": "unassigned",
+    "machine_id": null,
+    "machine_name": null,
+    "notes": ""
+  },
+  {
+    "vanilla_id": "Desc_GeneratorFuel_C",
+    "vanilla_name": "Fuel-Powered Generator",
+    "category": "Generation",
+    "status": "unassigned",
+    "machine_id": null,
+    "machine_name": null,
+    "notes": ""
+  },
+  {
+    "vanilla_id": "Desc_GeneratorGeoThermal_C",
+    "vanilla_name": "Geothermal Generator",
+    "category": "Generation",
+    "status": "unassigned",
+    "machine_id": null,
+    "machine_name": null,
+    "notes": ""
+  },
+  {
+    "vanilla_id": "Desc_GeneratorNuclear_C",
+    "vanilla_name": "Nuclear Power Plant",
+    "category": "Generation",
+    "status": "unassigned",
+    "machine_id": null,
+    "machine_name": null,
+    "notes": ""
+  },
+  {
+    "vanilla_id": "Desc_AlienPowerBuilding_C",
+    "vanilla_name": "Alien Power Augmenter",
+    "category": "Generation",
+    "status": "unassigned",
+    "machine_id": null,
+    "machine_name": null,
+    "notes": ""
+  },
+  {
+    "vanilla_id": "Desc_WorkBench_C",
+    "vanilla_name": "Crafting Bench",
+    "category": "Factory support",
+    "status": "unassigned",
+    "machine_id": null,
+    "machine_name": null,
+    "notes": ""
+  },
+  {
+    "vanilla_id": "Desc_Workshop_C",
+    "vanilla_name": "Equipment Workshop",
+    "category": "Factory support",
+    "status": "unassigned",
+    "machine_id": null,
+    "machine_name": null,
+    "notes": ""
+  },
+  {
+    "vanilla_id": "Desc_ResourceSink_C",
+    "vanilla_name": "AWESOME Sink",
+    "category": "Factory support",
+    "status": "unassigned",
+    "machine_id": null,
+    "machine_name": null,
+    "notes": ""
+  },
+  {
+    "vanilla_id": "Desc_SpaceElevator_C",
+    "vanilla_name": "Space Elevator",
+    "category": "Factory support",
+    "status": "unassigned",
+    "machine_id": null,
+    "machine_name": null,
+    "notes": ""
+  }
+]
