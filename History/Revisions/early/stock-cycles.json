@@ -1,0 +1,4846 @@
+[
+  {
+    "id": "Stock.SmelterMk1",
+    "job": "Recipe_IngotIron_C",
+    "checks": 1446,
+    "visible": [
+      "Drive_Hearth_6",
+      "Drive_Hearth_7",
+      "Drive_Hearth_8",
+      "Drive_Hearth_9",
+      "Drive_Hearth_16",
+      "Drive_Hearth_17"
+    ]
+  },
+  {
+    "id": "Stock.SmelterMk1",
+    "job": "Recipe_IngotCopper_C",
+    "checks": 1446,
+    "visible": [
+      "Drive_Hearth_6",
+      "Drive_Hearth_7",
+      "Drive_Hearth_8",
+      "Drive_Hearth_11",
+      "Drive_Hearth_16",
+      "Drive_Hearth_17"
+    ]
+  },
+  {
+    "id": "Stock.SmelterMk1",
+    "job": "Recipe_XmasBall1_C",
+    "checks": 1446,
+    "visible": [
+      "Drive_Hearth_6",
+      "Drive_Hearth_7",
+      "Drive_Hearth_8",
+      "Drive_Hearth_12",
+      "Drive_Hearth_16",
+      "Drive_Hearth_17"
+    ]
+  },
+  {
+    "id": "Stock.SmelterMk1",
+    "job": "Recipe_XmasBall2_C",
+    "checks": 1446,
+    "visible": [
+      "Drive_Hearth_6",
+      "Drive_Hearth_7",
+      "Drive_Hearth_8",
+      "Drive_Hearth_12",
+      "Drive_Hearth_16",
+      "Drive_Hearth_17"
+    ]
+  },
+  {
+    "id": "Stock.SmelterMk1",
+    "job": "Recipe_IngotCaterium_C",
+    "checks": 1446,
+    "visible": [
+      "Drive_Hearth_6",
+      "Drive_Hearth_7",
+      "Drive_Hearth_8",
+      "Drive_Hearth_11",
+      "Drive_Hearth_16",
+      "Drive_Hearth_17"
+    ]
+  },
+  {
+    "id": "Stock.SmelterMk1",
+    "job": "Recipe_PureAluminumIngot_C",
+    "checks": 1446,
+    "visible": [
+      "Drive_Hearth_6",
+      "Drive_Hearth_7",
+      "Drive_Hearth_8",
+      "Drive_Hearth_12",
+      "Drive_Hearth_16",
+      "Drive_Hearth_17"
+    ]
+  },
+  {
+    "id": "Stock.ConstructorMk1",
+    "job": "Recipe_IronPlate_C",
+    "checks": 1687,
+    "visible": [
+      "Drive_Rollstand_9",
+      "Drive_Rollstand_10",
+      "Drive_Rollstand_11",
+      "Drive_Rollstand_12",
+      "Drive_Rollstand_32",
+      "Drive_Rollstand_33",
+      "Drive_Rollstand_34"
+    ]
+  },
+  {
+    "id": "Stock.ConstructorMk1",
+    "job": "Recipe_IronRod_C",
+    "checks": 1687,
+    "visible": [
+      "Drive_Rollstand_9",
+      "Drive_Rollstand_10",
+      "Drive_Rollstand_11",
+      "Drive_Rollstand_32",
+      "Drive_Rollstand_35",
+      "Drive_Rollstand_67",
+      "Drive_Rollstand_73"
+    ]
+  },
+  {
+    "id": "Stock.ConstructorMk1",
+    "job": "Recipe_Biomass_Leaves_C",
+    "checks": 1687,
+    "visible": [
+      "Drive_Rollstand_9",
+      "Drive_Rollstand_10",
+      "Drive_Rollstand_11",
+      "Drive_Rollstand_76",
+      "Drive_Rollstand_77",
+      "Drive_Rollstand_78",
+      "Drive_Rollstand_79"
+    ]
+  },
+  {
+    "id": "Stock.ConstructorMk1",
+    "job": "Recipe_Biomass_Wood_C",
+    "checks": 1687,
+    "visible": [
+      "Drive_Rollstand_9",
+      "Drive_Rollstand_10",
+      "Drive_Rollstand_11",
+      "Drive_Rollstand_76",
+      "Drive_Rollstand_77",
+      "Drive_Rollstand_78",
+      "Drive_Rollstand_79"
+    ]
+  },
+  {
+    "id": "Stock.ConstructorMk1",
+    "job": "Recipe_Cable_C",
+    "checks": 1687,
+    "visible": [
+      "Drive_Rollstand_9",
+      "Drive_Rollstand_10",
+      "Drive_Rollstand_11",
+      "Drive_Rollstand_32",
+      "Drive_Rollstand_35",
+      "Drive_Rollstand_67",
+      "Drive_Rollstand_73"
+    ]
+  },
+  {
+    "id": "Stock.ConstructorMk1",
+    "job": "Recipe_Wire_C",
+    "checks": 1687,
+    "visible": [
+      "Drive_Rollstand_9",
+      "Drive_Rollstand_10",
+      "Drive_Rollstand_11",
+      "Drive_Rollstand_32",
+      "Drive_Rollstand_35",
+      "Drive_Rollstand_67",
+      "Drive_Rollstand_73"
+    ]
+  },
+  {
+    "id": "Stock.ConstructorMk1",
+    "job": "Recipe_Concrete_C",
+    "checks": 1687,
+    "visible": [
+      "Drive_Rollstand_9",
+      "Drive_Rollstand_10",
+      "Drive_Rollstand_11",
+      "Drive_Rollstand_76",
+      "Drive_Rollstand_77",
+      "Drive_Rollstand_78",
+      "Drive_Rollstand_79"
+    ]
+  },
+  {
+    "id": "Stock.ConstructorMk1",
+    "job": "Recipe_Screw_C",
+    "checks": 1687,
+    "visible": [
+      "Drive_Rollstand_9",
+      "Drive_Rollstand_10",
+      "Drive_Rollstand_11",
+      "Drive_Rollstand_32",
+      "Drive_Rollstand_35",
+      "Drive_Rollstand_67",
+      "Drive_Rollstand_73"
+    ]
+  },
+  {
+    "id": "Stock.ConstructorMk1",
+    "job": "Recipe_SteelBeam_C",
+    "checks": 5302,
+    "visible": [
+      "Drive_Rollstand_9",
+      "Drive_Rollstand_10",
+      "Drive_Rollstand_11",
+      "Drive_Rollstand_13",
+      "Drive_Rollstand_14",
+      "Drive_Rollstand_15",
+      "Drive_Rollstand_16",
+      "Drive_Rollstand_17",
+      "Drive_Rollstand_18",
+      "Drive_Rollstand_19",
+      "Drive_Rollstand_20",
+      "Drive_Rollstand_21",
+      "Drive_Rollstand_22",
+      "Drive_Rollstand_23",
+      "Drive_Rollstand_24",
+      "Drive_Rollstand_25",
+      "Drive_Rollstand_26",
+      "Drive_Rollstand_27",
+      "Drive_Rollstand_28",
+      "Drive_Rollstand_29",
+      "Drive_Rollstand_30",
+      "Drive_Rollstand_31"
+    ]
+  },
+  {
+    "id": "Stock.ConstructorMk1",
+    "job": "Recipe_SteelPipe_C",
+    "checks": 9640,
+    "visible": [
+      "Drive_Rollstand_9",
+      "Drive_Rollstand_10",
+      "Drive_Rollstand_11",
+      "Drive_Rollstand_37",
+      "Drive_Rollstand_38",
+      "Drive_Rollstand_39",
+      "Drive_Rollstand_40",
+      "Drive_Rollstand_41",
+      "Drive_Rollstand_42",
+      "Drive_Rollstand_43",
+      "Drive_Rollstand_44",
+      "Drive_Rollstand_45",
+      "Drive_Rollstand_46",
+      "Drive_Rollstand_47",
+      "Drive_Rollstand_48",
+      "Drive_Rollstand_49",
+      "Drive_Rollstand_50",
+      "Drive_Rollstand_51",
+      "Drive_Rollstand_52",
+      "Drive_Rollstand_53",
+      "Drive_Rollstand_54",
+      "Drive_Rollstand_55",
+      "Drive_Rollstand_56",
+      "Drive_Rollstand_57",
+      "Drive_Rollstand_58",
+      "Drive_Rollstand_59",
+      "Drive_Rollstand_60",
+      "Drive_Rollstand_61",
+      "Drive_Rollstand_62",
+      "Drive_Rollstand_63",
+      "Drive_Rollstand_64",
+      "Drive_Rollstand_65",
+      "Drive_Rollstand_66",
+      "Drive_Rollstand_68",
+      "Drive_Rollstand_69",
+      "Drive_Rollstand_70",
+      "Drive_Rollstand_71",
+      "Drive_Rollstand_72",
+      "Drive_Rollstand_74",
+      "Drive_Rollstand_75"
+    ]
+  },
+  {
+    "id": "Stock.ConstructorMk1",
+    "job": "Recipe_Silica_C",
+    "checks": 1687,
+    "visible": [
+      "Drive_Rollstand_9",
+      "Drive_Rollstand_10",
+      "Drive_Rollstand_11",
+      "Drive_Rollstand_76",
+      "Drive_Rollstand_77",
+      "Drive_Rollstand_78",
+      "Drive_Rollstand_79"
+    ]
+  },
+  {
+    "id": "Stock.ConstructorMk1",
+    "job": "Recipe_Quickwire_C",
+    "checks": 1687,
+    "visible": [
+      "Drive_Rollstand_9",
+      "Drive_Rollstand_10",
+      "Drive_Rollstand_11",
+      "Drive_Rollstand_32",
+      "Drive_Rollstand_35",
+      "Drive_Rollstand_67",
+      "Drive_Rollstand_73"
+    ]
+  },
+  {
+    "id": "Stock.ConstructorMk1",
+    "job": "Recipe_QuartzCrystal_C",
+    "checks": 1687,
+    "visible": [
+      "Drive_Rollstand_9",
+      "Drive_Rollstand_10",
+      "Drive_Rollstand_11",
+      "Drive_Rollstand_76",
+      "Drive_Rollstand_77",
+      "Drive_Rollstand_78",
+      "Drive_Rollstand_79"
+    ]
+  },
+  {
+    "id": "Stock.ConstructorMk1",
+    "job": "Recipe_SpikedRebar_C",
+    "checks": 1687,
+    "visible": [
+      "Drive_Rollstand_9",
+      "Drive_Rollstand_10",
+      "Drive_Rollstand_11",
+      "Drive_Rollstand_32",
+      "Drive_Rollstand_35",
+      "Drive_Rollstand_67",
+      "Drive_Rollstand_73"
+    ]
+  },
+  {
+    "id": "Stock.ConstructorMk1",
+    "job": "Recipe_CopperDust_C",
+    "checks": 1687,
+    "visible": [
+      "Drive_Rollstand_9",
+      "Drive_Rollstand_10",
+      "Drive_Rollstand_11",
+      "Drive_Rollstand_76",
+      "Drive_Rollstand_77",
+      "Drive_Rollstand_78",
+      "Drive_Rollstand_79"
+    ]
+  },
+  {
+    "id": "Stock.ConstructorMk1",
+    "job": "Recipe_IngotSAM_C",
+    "checks": 1687,
+    "visible": [
+      "Drive_Rollstand_9",
+      "Drive_Rollstand_10",
+      "Drive_Rollstand_11",
+      "Drive_Rollstand_76",
+      "Drive_Rollstand_77",
+      "Drive_Rollstand_78",
+      "Drive_Rollstand_79"
+    ]
+  },
+  {
+    "id": "Stock.ConstructorMk1",
+    "job": "Recipe_FicsiteMesh_C",
+    "checks": 1687,
+    "visible": [
+      "Drive_Rollstand_9",
+      "Drive_Rollstand_10",
+      "Drive_Rollstand_11",
+      "Drive_Rollstand_12",
+      "Drive_Rollstand_32",
+      "Drive_Rollstand_33",
+      "Drive_Rollstand_34"
+    ]
+  },
+  {
+    "id": "Stock.ConstructorMk1",
+    "job": "Recipe_GasTank_C",
+    "checks": 5302,
+    "visible": [
+      "Drive_Rollstand_9",
+      "Drive_Rollstand_10",
+      "Drive_Rollstand_11",
+      "Drive_Rollstand_13",
+      "Drive_Rollstand_14",
+      "Drive_Rollstand_15",
+      "Drive_Rollstand_16",
+      "Drive_Rollstand_17",
+      "Drive_Rollstand_18",
+      "Drive_Rollstand_19",
+      "Drive_Rollstand_20",
+      "Drive_Rollstand_21",
+      "Drive_Rollstand_22",
+      "Drive_Rollstand_23",
+      "Drive_Rollstand_24",
+      "Drive_Rollstand_25",
+      "Drive_Rollstand_26",
+      "Drive_Rollstand_27",
+      "Drive_Rollstand_28",
+      "Drive_Rollstand_29",
+      "Drive_Rollstand_30",
+      "Drive_Rollstand_31"
+    ]
+  },
+  {
+    "id": "Stock.ConstructorMk1",
+    "job": "Recipe_AluminumCasing_C",
+    "checks": 5302,
+    "visible": [
+      "Drive_Rollstand_9",
+      "Drive_Rollstand_10",
+      "Drive_Rollstand_11",
+      "Drive_Rollstand_13",
+      "Drive_Rollstand_14",
+      "Drive_Rollstand_15",
+      "Drive_Rollstand_16",
+      "Drive_Rollstand_17",
+      "Drive_Rollstand_18",
+      "Drive_Rollstand_19",
+      "Drive_Rollstand_20",
+      "Drive_Rollstand_21",
+      "Drive_Rollstand_22",
+      "Drive_Rollstand_23",
+      "Drive_Rollstand_24",
+      "Drive_Rollstand_25",
+      "Drive_Rollstand_26",
+      "Drive_Rollstand_27",
+      "Drive_Rollstand_28",
+      "Drive_Rollstand_29",
+      "Drive_Rollstand_30",
+      "Drive_Rollstand_31"
+    ]
+  },
+  {
+    "id": "Stock.ConstructorMk1",
+    "job": "Recipe_FluidCanister_C",
+    "checks": 5302,
+    "visible": [
+      "Drive_Rollstand_9",
+      "Drive_Rollstand_10",
+      "Drive_Rollstand_11",
+      "Drive_Rollstand_13",
+      "Drive_Rollstand_14",
+      "Drive_Rollstand_15",
+      "Drive_Rollstand_16",
+      "Drive_Rollstand_17",
+      "Drive_Rollstand_18",
+      "Drive_Rollstand_19",
+      "Drive_Rollstand_20",
+      "Drive_Rollstand_21",
+      "Drive_Rollstand_22",
+      "Drive_Rollstand_23",
+      "Drive_Rollstand_24",
+      "Drive_Rollstand_25",
+      "Drive_Rollstand_26",
+      "Drive_Rollstand_27",
+      "Drive_Rollstand_28",
+      "Drive_Rollstand_29",
+      "Drive_Rollstand_30",
+      "Drive_Rollstand_31"
+    ]
+  },
+  {
+    "id": "Stock.ConstructorMk1",
+    "job": "Recipe_Alternate_Coal_1_C",
+    "checks": 1687,
+    "visible": [
+      "Drive_Rollstand_9",
+      "Drive_Rollstand_10",
+      "Drive_Rollstand_11",
+      "Drive_Rollstand_76",
+      "Drive_Rollstand_77",
+      "Drive_Rollstand_78",
+      "Drive_Rollstand_79"
+    ]
+  },
+  {
+    "id": "Stock.ConstructorMk1",
+    "job": "Recipe_Alternate_Coal_2_C",
+    "checks": 1687,
+    "visible": [
+      "Drive_Rollstand_9",
+      "Drive_Rollstand_10",
+      "Drive_Rollstand_11",
+      "Drive_Rollstand_76",
+      "Drive_Rollstand_77",
+      "Drive_Rollstand_78",
+      "Drive_Rollstand_79"
+    ]
+  },
+  {
+    "id": "Stock.ConstructorMk1",
+    "job": "Recipe_CopperSheet_C",
+    "checks": 1687,
+    "visible": [
+      "Drive_Rollstand_9",
+      "Drive_Rollstand_10",
+      "Drive_Rollstand_11",
+      "Drive_Rollstand_12",
+      "Drive_Rollstand_32",
+      "Drive_Rollstand_33",
+      "Drive_Rollstand_34"
+    ]
+  },
+  {
+    "id": "Stock.ConstructorMk1",
+    "job": "Recipe_Biofuel_C",
+    "checks": 1687,
+    "visible": [
+      "Drive_Rollstand_9",
+      "Drive_Rollstand_10",
+      "Drive_Rollstand_11",
+      "Drive_Rollstand_12",
+      "Drive_Rollstand_32",
+      "Drive_Rollstand_33",
+      "Drive_Rollstand_34"
+    ]
+  },
+  {
+    "id": "Stock.ConstructorMk1",
+    "job": "Recipe_Snowball_C",
+    "checks": 1687,
+    "visible": [
+      "Drive_Rollstand_9",
+      "Drive_Rollstand_10",
+      "Drive_Rollstand_11",
+      "Drive_Rollstand_76",
+      "Drive_Rollstand_77",
+      "Drive_Rollstand_78",
+      "Drive_Rollstand_79"
+    ]
+  },
+  {
+    "id": "Stock.ConstructorMk1",
+    "job": "Recipe_Snow_C",
+    "checks": 1687,
+    "visible": [
+      "Drive_Rollstand_9",
+      "Drive_Rollstand_10",
+      "Drive_Rollstand_11",
+      "Drive_Rollstand_76",
+      "Drive_Rollstand_77",
+      "Drive_Rollstand_78",
+      "Drive_Rollstand_79"
+    ]
+  },
+  {
+    "id": "Stock.ConstructorMk1",
+    "job": "Recipe_XmasBranch_C",
+    "checks": 1687,
+    "visible": [
+      "Drive_Rollstand_9",
+      "Drive_Rollstand_10",
+      "Drive_Rollstand_11",
+      "Drive_Rollstand_76",
+      "Drive_Rollstand_77",
+      "Drive_Rollstand_78",
+      "Drive_Rollstand_79"
+    ]
+  },
+  {
+    "id": "Stock.ConstructorMk1",
+    "job": "Recipe_XmasBow_C",
+    "checks": 1687,
+    "visible": [
+      "Drive_Rollstand_9",
+      "Drive_Rollstand_10",
+      "Drive_Rollstand_11",
+      "Drive_Rollstand_12",
+      "Drive_Rollstand_32",
+      "Drive_Rollstand_33",
+      "Drive_Rollstand_34"
+    ]
+  },
+  {
+    "id": "Stock.ConstructorMk1",
+    "job": "Recipe_CandyCane_C",
+    "checks": 1687,
+    "visible": [
+      "Drive_Rollstand_9",
+      "Drive_Rollstand_10",
+      "Drive_Rollstand_11",
+      "Drive_Rollstand_32",
+      "Drive_Rollstand_35",
+      "Drive_Rollstand_67",
+      "Drive_Rollstand_73"
+    ]
+  },
+  {
+    "id": "Stock.ConstructorMk1",
+    "job": "Recipe_PowerCrystalShard_3_C",
+    "checks": 1687,
+    "visible": [
+      "Drive_Rollstand_9",
+      "Drive_Rollstand_10",
+      "Drive_Rollstand_11",
+      "Drive_Rollstand_76",
+      "Drive_Rollstand_77",
+      "Drive_Rollstand_78",
+      "Drive_Rollstand_79"
+    ]
+  },
+  {
+    "id": "Stock.ConstructorMk1",
+    "job": "Recipe_PowerCrystalShard_2_C",
+    "checks": 1687,
+    "visible": [
+      "Drive_Rollstand_9",
+      "Drive_Rollstand_10",
+      "Drive_Rollstand_11",
+      "Drive_Rollstand_76",
+      "Drive_Rollstand_77",
+      "Drive_Rollstand_78",
+      "Drive_Rollstand_79"
+    ]
+  },
+  {
+    "id": "Stock.ConstructorMk1",
+    "job": "Recipe_PowerCrystalShard_1_C",
+    "checks": 1687,
+    "visible": [
+      "Drive_Rollstand_9",
+      "Drive_Rollstand_10",
+      "Drive_Rollstand_11",
+      "Drive_Rollstand_76",
+      "Drive_Rollstand_77",
+      "Drive_Rollstand_78",
+      "Drive_Rollstand_79"
+    ]
+  },
+  {
+    "id": "Stock.ConstructorMk1",
+    "job": "Recipe_Biomass_Mycelia_C",
+    "checks": 1687,
+    "visible": [
+      "Drive_Rollstand_9",
+      "Drive_Rollstand_10",
+      "Drive_Rollstand_11",
+      "Drive_Rollstand_76",
+      "Drive_Rollstand_77",
+      "Drive_Rollstand_78",
+      "Drive_Rollstand_79"
+    ]
+  },
+  {
+    "id": "Stock.ConstructorMk1",
+    "job": "Recipe_Protein_Stinger_C",
+    "checks": 1687,
+    "visible": [
+      "Drive_Rollstand_9",
+      "Drive_Rollstand_10",
+      "Drive_Rollstand_11",
+      "Drive_Rollstand_76",
+      "Drive_Rollstand_77",
+      "Drive_Rollstand_78",
+      "Drive_Rollstand_79"
+    ]
+  },
+  {
+    "id": "Stock.ConstructorMk1",
+    "job": "Recipe_Protein_Crab_C",
+    "checks": 1687,
+    "visible": [
+      "Drive_Rollstand_9",
+      "Drive_Rollstand_10",
+      "Drive_Rollstand_11",
+      "Drive_Rollstand_76",
+      "Drive_Rollstand_77",
+      "Drive_Rollstand_78",
+      "Drive_Rollstand_79"
+    ]
+  },
+  {
+    "id": "Stock.ConstructorMk1",
+    "job": "Recipe_AlienDNACapsule_C",
+    "checks": 1687,
+    "visible": [
+      "Drive_Rollstand_9",
+      "Drive_Rollstand_10",
+      "Drive_Rollstand_11",
+      "Drive_Rollstand_76",
+      "Drive_Rollstand_77",
+      "Drive_Rollstand_78",
+      "Drive_Rollstand_79"
+    ]
+  },
+  {
+    "id": "Stock.ConstructorMk1",
+    "job": "Recipe_Biomass_AlienProtein_C",
+    "checks": 1687,
+    "visible": [
+      "Drive_Rollstand_9",
+      "Drive_Rollstand_10",
+      "Drive_Rollstand_11",
+      "Drive_Rollstand_76",
+      "Drive_Rollstand_77",
+      "Drive_Rollstand_78",
+      "Drive_Rollstand_79"
+    ]
+  },
+  {
+    "id": "Stock.ConstructorMk1",
+    "job": "Recipe_Protein_Spitter_C",
+    "checks": 1687,
+    "visible": [
+      "Drive_Rollstand_9",
+      "Drive_Rollstand_10",
+      "Drive_Rollstand_11",
+      "Drive_Rollstand_76",
+      "Drive_Rollstand_77",
+      "Drive_Rollstand_78",
+      "Drive_Rollstand_79"
+    ]
+  },
+  {
+    "id": "Stock.ConstructorMk1",
+    "job": "Recipe_Protein_Hog_C",
+    "checks": 1687,
+    "visible": [
+      "Drive_Rollstand_9",
+      "Drive_Rollstand_10",
+      "Drive_Rollstand_11",
+      "Drive_Rollstand_76",
+      "Drive_Rollstand_77",
+      "Drive_Rollstand_78",
+      "Drive_Rollstand_79"
+    ]
+  },
+  {
+    "id": "Stock.ConstructorMk1",
+    "job": "Recipe_Alternate_Wire_2_C",
+    "checks": 1687,
+    "visible": [
+      "Drive_Rollstand_9",
+      "Drive_Rollstand_10",
+      "Drive_Rollstand_11",
+      "Drive_Rollstand_32",
+      "Drive_Rollstand_35",
+      "Drive_Rollstand_67",
+      "Drive_Rollstand_73"
+    ]
+  },
+  {
+    "id": "Stock.ConstructorMk1",
+    "job": "Recipe_Alternate_Wire_1_C",
+    "checks": 1687,
+    "visible": [
+      "Drive_Rollstand_9",
+      "Drive_Rollstand_10",
+      "Drive_Rollstand_11",
+      "Drive_Rollstand_32",
+      "Drive_Rollstand_35",
+      "Drive_Rollstand_67",
+      "Drive_Rollstand_73"
+    ]
+  },
+  {
+    "id": "Stock.ConstructorMk1",
+    "job": "Recipe_Alternate_Screw_2_C",
+    "checks": 1687,
+    "visible": [
+      "Drive_Rollstand_9",
+      "Drive_Rollstand_10",
+      "Drive_Rollstand_11",
+      "Drive_Rollstand_32",
+      "Drive_Rollstand_35",
+      "Drive_Rollstand_67",
+      "Drive_Rollstand_73"
+    ]
+  },
+  {
+    "id": "Stock.ConstructorMk1",
+    "job": "Recipe_Alternate_Screw_C",
+    "checks": 1687,
+    "visible": [
+      "Drive_Rollstand_9",
+      "Drive_Rollstand_10",
+      "Drive_Rollstand_11",
+      "Drive_Rollstand_32",
+      "Drive_Rollstand_35",
+      "Drive_Rollstand_67",
+      "Drive_Rollstand_73"
+    ]
+  },
+  {
+    "id": "Stock.ConstructorMk1",
+    "job": "Recipe_Alternate_SteelPipe_Iron_C",
+    "checks": 9640,
+    "visible": [
+      "Drive_Rollstand_9",
+      "Drive_Rollstand_10",
+      "Drive_Rollstand_11",
+      "Drive_Rollstand_37",
+      "Drive_Rollstand_38",
+      "Drive_Rollstand_39",
+      "Drive_Rollstand_40",
+      "Drive_Rollstand_41",
+      "Drive_Rollstand_42",
+      "Drive_Rollstand_43",
+      "Drive_Rollstand_44",
+      "Drive_Rollstand_45",
+      "Drive_Rollstand_46",
+      "Drive_Rollstand_47",
+      "Drive_Rollstand_48",
+      "Drive_Rollstand_49",
+      "Drive_Rollstand_50",
+      "Drive_Rollstand_51",
+      "Drive_Rollstand_52",
+      "Drive_Rollstand_53",
+      "Drive_Rollstand_54",
+      "Drive_Rollstand_55",
+      "Drive_Rollstand_56",
+      "Drive_Rollstand_57",
+      "Drive_Rollstand_58",
+      "Drive_Rollstand_59",
+      "Drive_Rollstand_60",
+      "Drive_Rollstand_61",
+      "Drive_Rollstand_62",
+      "Drive_Rollstand_63",
+      "Drive_Rollstand_64",
+      "Drive_Rollstand_65",
+      "Drive_Rollstand_66",
+      "Drive_Rollstand_68",
+      "Drive_Rollstand_69",
+      "Drive_Rollstand_70",
+      "Drive_Rollstand_71",
+      "Drive_Rollstand_72",
+      "Drive_Rollstand_74",
+      "Drive_Rollstand_75"
+    ]
+  },
+  {
+    "id": "Stock.ConstructorMk1",
+    "job": "Recipe_Alternate_SteelBeam_Aluminum_C",
+    "checks": 5302,
+    "visible": [
+      "Drive_Rollstand_9",
+      "Drive_Rollstand_10",
+      "Drive_Rollstand_11",
+      "Drive_Rollstand_13",
+      "Drive_Rollstand_14",
+      "Drive_Rollstand_15",
+      "Drive_Rollstand_16",
+      "Drive_Rollstand_17",
+      "Drive_Rollstand_18",
+      "Drive_Rollstand_19",
+      "Drive_Rollstand_20",
+      "Drive_Rollstand_21",
+      "Drive_Rollstand_22",
+      "Drive_Rollstand_23",
+      "Drive_Rollstand_24",
+      "Drive_Rollstand_25",
+      "Drive_Rollstand_26",
+      "Drive_Rollstand_27",
+      "Drive_Rollstand_28",
+      "Drive_Rollstand_29",
+      "Drive_Rollstand_30",
+      "Drive_Rollstand_31"
+    ]
+  },
+  {
+    "id": "Stock.ConstructorMk1",
+    "job": "Recipe_Alternate_AluminumRod_C",
+    "checks": 1687,
+    "visible": [
+      "Drive_Rollstand_9",
+      "Drive_Rollstand_10",
+      "Drive_Rollstand_11",
+      "Drive_Rollstand_32",
+      "Drive_Rollstand_35",
+      "Drive_Rollstand_67",
+      "Drive_Rollstand_73"
+    ]
+  },
+  {
+    "id": "Stock.ConstructorMk1",
+    "job": "Recipe_Alternate_SteelRod_C",
+    "checks": 1687,
+    "visible": [
+      "Drive_Rollstand_9",
+      "Drive_Rollstand_10",
+      "Drive_Rollstand_11",
+      "Drive_Rollstand_32",
+      "Drive_Rollstand_35",
+      "Drive_Rollstand_67",
+      "Drive_Rollstand_73"
+    ]
+  },
+  {
+    "id": "Stock.ConstructorMk1",
+    "job": "Recipe_Alternate_SteelCanister_C",
+    "checks": 5302,
+    "visible": [
+      "Drive_Rollstand_9",
+      "Drive_Rollstand_10",
+      "Drive_Rollstand_11",
+      "Drive_Rollstand_13",
+      "Drive_Rollstand_14",
+      "Drive_Rollstand_15",
+      "Drive_Rollstand_16",
+      "Drive_Rollstand_17",
+      "Drive_Rollstand_18",
+      "Drive_Rollstand_19",
+      "Drive_Rollstand_20",
+      "Drive_Rollstand_21",
+      "Drive_Rollstand_22",
+      "Drive_Rollstand_23",
+      "Drive_Rollstand_24",
+      "Drive_Rollstand_25",
+      "Drive_Rollstand_26",
+      "Drive_Rollstand_27",
+      "Drive_Rollstand_28",
+      "Drive_Rollstand_29",
+      "Drive_Rollstand_30",
+      "Drive_Rollstand_31"
+    ]
+  },
+  {
+    "id": "Stock.AssemblerMk1",
+    "job": "Recipe_IronPlateReinforced_C",
+    "checks": 723,
+    "visible": [
+      "Drive_Toolbench_6",
+      "Drive_Toolbench_40",
+      "Drive_Toolbench_41"
+    ]
+  },
+  {
+    "id": "Stock.AssemblerMk1",
+    "job": "Recipe_SpaceElevatorPart_2_C",
+    "checks": 5061,
+    "visible": [
+      "Drive_Toolbench_6",
+      "Drive_Toolbench_7",
+      "Drive_Toolbench_8",
+      "Drive_Toolbench_9",
+      "Drive_Toolbench_10",
+      "Drive_Toolbench_11",
+      "Drive_Toolbench_12",
+      "Drive_Toolbench_13",
+      "Drive_Toolbench_14",
+      "Drive_Toolbench_15",
+      "Drive_Toolbench_16",
+      "Drive_Toolbench_17",
+      "Drive_Toolbench_18",
+      "Drive_Toolbench_19",
+      "Drive_Toolbench_20",
+      "Drive_Toolbench_21",
+      "Drive_Toolbench_22",
+      "Drive_Toolbench_23",
+      "Drive_Toolbench_24",
+      "Drive_Toolbench_25",
+      "Drive_Toolbench_26"
+    ]
+  },
+  {
+    "id": "Stock.AssemblerMk1",
+    "job": "Recipe_CircuitBoard_C",
+    "checks": 482,
+    "visible": [
+      "Drive_Toolbench_6",
+      "Drive_Toolbench_42"
+    ]
+  },
+  {
+    "id": "Stock.AssemblerMk1",
+    "job": "Recipe_EncasedIndustrialBeam_C",
+    "checks": 723,
+    "visible": [
+      "Drive_Toolbench_6",
+      "Drive_Toolbench_40",
+      "Drive_Toolbench_41"
+    ]
+  },
+  {
+    "id": "Stock.AssemblerMk1",
+    "job": "Recipe_Motor_C",
+    "checks": 5061,
+    "visible": [
+      "Drive_Toolbench_6",
+      "Drive_Toolbench_7",
+      "Drive_Toolbench_8",
+      "Drive_Toolbench_9",
+      "Drive_Toolbench_10",
+      "Drive_Toolbench_11",
+      "Drive_Toolbench_12",
+      "Drive_Toolbench_13",
+      "Drive_Toolbench_14",
+      "Drive_Toolbench_15",
+      "Drive_Toolbench_16",
+      "Drive_Toolbench_17",
+      "Drive_Toolbench_18",
+      "Drive_Toolbench_19",
+      "Drive_Toolbench_20",
+      "Drive_Toolbench_21",
+      "Drive_Toolbench_22",
+      "Drive_Toolbench_23",
+      "Drive_Toolbench_24",
+      "Drive_Toolbench_25",
+      "Drive_Toolbench_26"
+    ]
+  },
+  {
+    "id": "Stock.AssemblerMk1",
+    "job": "Recipe_Stator_C",
+    "checks": 1928,
+    "visible": [
+      "Drive_Toolbench_6",
+      "Drive_Toolbench_32",
+      "Drive_Toolbench_33",
+      "Drive_Toolbench_35",
+      "Drive_Toolbench_36",
+      "Drive_Toolbench_37",
+      "Drive_Toolbench_38",
+      "Drive_Toolbench_39"
+    ]
+  },
+  {
+    "id": "Stock.AssemblerMk1",
+    "job": "Recipe_SpaceElevatorPart_3_C",
+    "checks": 5061,
+    "visible": [
+      "Drive_Toolbench_6",
+      "Drive_Toolbench_7",
+      "Drive_Toolbench_8",
+      "Drive_Toolbench_9",
+      "Drive_Toolbench_10",
+      "Drive_Toolbench_11",
+      "Drive_Toolbench_12",
+      "Drive_Toolbench_13",
+      "Drive_Toolbench_14",
+      "Drive_Toolbench_15",
+      "Drive_Toolbench_16",
+      "Drive_Toolbench_17",
+      "Drive_Toolbench_18",
+      "Drive_Toolbench_19",
+      "Drive_Toolbench_20",
+      "Drive_Toolbench_21",
+      "Drive_Toolbench_22",
+      "Drive_Toolbench_23",
+      "Drive_Toolbench_24",
+      "Drive_Toolbench_25",
+      "Drive_Toolbench_26"
+    ]
+  },
+  {
+    "id": "Stock.AssemblerMk1",
+    "job": "Recipe_Nobelisk_C",
+    "checks": 964,
+    "visible": [
+      "Drive_Toolbench_6",
+      "Drive_Toolbench_27",
+      "Drive_Toolbench_30",
+      "Drive_Toolbench_31"
+    ]
+  },
+  {
+    "id": "Stock.AssemblerMk1",
+    "job": "Recipe_PlutoniumCell_C",
+    "checks": 723,
+    "visible": [
+      "Drive_Toolbench_6",
+      "Drive_Toolbench_28",
+      "Drive_Toolbench_29"
+    ]
+  },
+  {
+    "id": "Stock.AssemblerMk1",
+    "job": "Recipe_PressureConversionCube_C",
+    "checks": 723,
+    "visible": [
+      "Drive_Toolbench_6",
+      "Drive_Toolbench_28",
+      "Drive_Toolbench_29"
+    ]
+  },
+  {
+    "id": "Stock.AssemblerMk1",
+    "job": "Recipe_HeatSink_C",
+    "checks": 723,
+    "visible": [
+      "Drive_Toolbench_6",
+      "Drive_Toolbench_40",
+      "Drive_Toolbench_41"
+    ]
+  },
+  {
+    "id": "Stock.AssemblerMk1",
+    "job": "Recipe_ElectromagneticControlRod_C",
+    "checks": 1928,
+    "visible": [
+      "Drive_Toolbench_6",
+      "Drive_Toolbench_32",
+      "Drive_Toolbench_33",
+      "Drive_Toolbench_35",
+      "Drive_Toolbench_36",
+      "Drive_Toolbench_37",
+      "Drive_Toolbench_38",
+      "Drive_Toolbench_39"
+    ]
+  },
+  {
+    "id": "Stock.AssemblerMk1",
+    "job": "Recipe_SpaceElevatorPart_6_C",
+    "checks": 482,
+    "visible": [
+      "Drive_Toolbench_6",
+      "Drive_Toolbench_42"
+    ]
+  },
+  {
+    "id": "Stock.AssemblerMk1",
+    "job": "Recipe_AluminumSheet_C",
+    "checks": 723,
+    "visible": [
+      "Drive_Toolbench_6",
+      "Drive_Toolbench_40",
+      "Drive_Toolbench_41"
+    ]
+  },
+  {
+    "id": "Stock.AssemblerMk1",
+    "job": "Recipe_Alternate_EnrichedCoal_C",
+    "checks": 723,
+    "visible": [
+      "Drive_Toolbench_6",
+      "Drive_Toolbench_40",
+      "Drive_Toolbench_41"
+    ]
+  },
+  {
+    "id": "Stock.AssemblerMk1",
+    "job": "Recipe_Gunpowder_C",
+    "checks": 723,
+    "visible": [
+      "Drive_Toolbench_6",
+      "Drive_Toolbench_40",
+      "Drive_Toolbench_41"
+    ]
+  },
+  {
+    "id": "Stock.AssemblerMk1",
+    "job": "Recipe_ModularFrame_C",
+    "checks": 723,
+    "visible": [
+      "Drive_Toolbench_6",
+      "Drive_Toolbench_40",
+      "Drive_Toolbench_41"
+    ]
+  },
+  {
+    "id": "Stock.AssemblerMk1",
+    "job": "Recipe_Rotor_C",
+    "checks": 5061,
+    "visible": [
+      "Drive_Toolbench_6",
+      "Drive_Toolbench_7",
+      "Drive_Toolbench_8",
+      "Drive_Toolbench_9",
+      "Drive_Toolbench_10",
+      "Drive_Toolbench_11",
+      "Drive_Toolbench_12",
+      "Drive_Toolbench_13",
+      "Drive_Toolbench_14",
+      "Drive_Toolbench_15",
+      "Drive_Toolbench_16",
+      "Drive_Toolbench_17",
+      "Drive_Toolbench_18",
+      "Drive_Toolbench_19",
+      "Drive_Toolbench_20",
+      "Drive_Toolbench_21",
+      "Drive_Toolbench_22",
+      "Drive_Toolbench_23",
+      "Drive_Toolbench_24",
+      "Drive_Toolbench_25",
+      "Drive_Toolbench_26"
+    ]
+  },
+  {
+    "id": "Stock.AssemblerMk1",
+    "job": "Recipe_SpaceElevatorPart_1_C",
+    "checks": 723,
+    "visible": [
+      "Drive_Toolbench_6",
+      "Drive_Toolbench_40",
+      "Drive_Toolbench_41"
+    ]
+  },
+  {
+    "id": "Stock.AssemblerMk1",
+    "job": "Recipe_Fabric_C",
+    "checks": 482,
+    "visible": [
+      "Drive_Toolbench_6",
+      "Drive_Toolbench_42"
+    ]
+  },
+  {
+    "id": "Stock.AssemblerMk1",
+    "job": "Recipe_AILimiter_C",
+    "checks": 482,
+    "visible": [
+      "Drive_Toolbench_6",
+      "Drive_Toolbench_42"
+    ]
+  },
+  {
+    "id": "Stock.AssemblerMk1",
+    "job": "Recipe_CartridgeSmart_C",
+    "checks": 964,
+    "visible": [
+      "Drive_Toolbench_6",
+      "Drive_Toolbench_27",
+      "Drive_Toolbench_30",
+      "Drive_Toolbench_31"
+    ]
+  },
+  {
+    "id": "Stock.AssemblerMk1",
+    "job": "Recipe_Rebar_Stunshot_C",
+    "checks": 964,
+    "visible": [
+      "Drive_Toolbench_6",
+      "Drive_Toolbench_27",
+      "Drive_Toolbench_30",
+      "Drive_Toolbench_31"
+    ]
+  },
+  {
+    "id": "Stock.AssemblerMk1",
+    "job": "Recipe_Rebar_Spreadshot_C",
+    "checks": 964,
+    "visible": [
+      "Drive_Toolbench_6",
+      "Drive_Toolbench_27",
+      "Drive_Toolbench_30",
+      "Drive_Toolbench_31"
+    ]
+  },
+  {
+    "id": "Stock.AssemblerMk1",
+    "job": "Recipe_NobeliskShockwave_C",
+    "checks": 964,
+    "visible": [
+      "Drive_Toolbench_6",
+      "Drive_Toolbench_27",
+      "Drive_Toolbench_30",
+      "Drive_Toolbench_31"
+    ]
+  },
+  {
+    "id": "Stock.AssemblerMk1",
+    "job": "Recipe_NobeliskGas_C",
+    "checks": 964,
+    "visible": [
+      "Drive_Toolbench_6",
+      "Drive_Toolbench_27",
+      "Drive_Toolbench_30",
+      "Drive_Toolbench_31"
+    ]
+  },
+  {
+    "id": "Stock.AssemblerMk1",
+    "job": "Recipe_NobeliskCluster_C",
+    "checks": 723,
+    "visible": [
+      "Drive_Toolbench_6",
+      "Drive_Toolbench_28",
+      "Drive_Toolbench_29"
+    ]
+  },
+  {
+    "id": "Stock.AssemblerMk1",
+    "job": "Recipe_Cartridge_C",
+    "checks": 964,
+    "visible": [
+      "Drive_Toolbench_6",
+      "Drive_Toolbench_27",
+      "Drive_Toolbench_30",
+      "Drive_Toolbench_31"
+    ]
+  },
+  {
+    "id": "Stock.AssemblerMk1",
+    "job": "Recipe_XmasWreath_C",
+    "checks": 1928,
+    "visible": [
+      "Drive_Toolbench_6",
+      "Drive_Toolbench_32",
+      "Drive_Toolbench_33",
+      "Drive_Toolbench_35",
+      "Drive_Toolbench_36",
+      "Drive_Toolbench_37",
+      "Drive_Toolbench_38",
+      "Drive_Toolbench_39"
+    ]
+  },
+  {
+    "id": "Stock.AssemblerMk1",
+    "job": "Recipe_XmasStar_C",
+    "checks": 723,
+    "visible": [
+      "Drive_Toolbench_6",
+      "Drive_Toolbench_40",
+      "Drive_Toolbench_41"
+    ]
+  },
+  {
+    "id": "Stock.AssemblerMk1",
+    "job": "Recipe_XmasBallCluster_C",
+    "checks": 723,
+    "visible": [
+      "Drive_Toolbench_6",
+      "Drive_Toolbench_28",
+      "Drive_Toolbench_29"
+    ]
+  },
+  {
+    "id": "Stock.AssemblerMk1",
+    "job": "Recipe_SpaceElevatorPart_7_C",
+    "checks": 482,
+    "visible": [
+      "Drive_Toolbench_6",
+      "Drive_Toolbench_42"
+    ]
+  },
+  {
+    "id": "Stock.AssemblerMk1",
+    "job": "Recipe_Alternate_Stator_C",
+    "checks": 1928,
+    "visible": [
+      "Drive_Toolbench_6",
+      "Drive_Toolbench_32",
+      "Drive_Toolbench_33",
+      "Drive_Toolbench_35",
+      "Drive_Toolbench_36",
+      "Drive_Toolbench_37",
+      "Drive_Toolbench_38",
+      "Drive_Toolbench_39"
+    ]
+  },
+  {
+    "id": "Stock.AssemblerMk1",
+    "job": "Recipe_Alternate_Silica_C",
+    "checks": 723,
+    "visible": [
+      "Drive_Toolbench_6",
+      "Drive_Toolbench_40",
+      "Drive_Toolbench_41"
+    ]
+  },
+  {
+    "id": "Stock.AssemblerMk1",
+    "job": "Recipe_Alternate_Rotor_C",
+    "checks": 5061,
+    "visible": [
+      "Drive_Toolbench_6",
+      "Drive_Toolbench_7",
+      "Drive_Toolbench_8",
+      "Drive_Toolbench_9",
+      "Drive_Toolbench_10",
+      "Drive_Toolbench_11",
+      "Drive_Toolbench_12",
+      "Drive_Toolbench_13",
+      "Drive_Toolbench_14",
+      "Drive_Toolbench_15",
+      "Drive_Toolbench_16",
+      "Drive_Toolbench_17",
+      "Drive_Toolbench_18",
+      "Drive_Toolbench_19",
+      "Drive_Toolbench_20",
+      "Drive_Toolbench_21",
+      "Drive_Toolbench_22",
+      "Drive_Toolbench_23",
+      "Drive_Toolbench_24",
+      "Drive_Toolbench_25",
+      "Drive_Toolbench_26"
+    ]
+  },
+  {
+    "id": "Stock.AssemblerMk1",
+    "job": "Recipe_Alternate_EncasedIndustrialBeam_C",
+    "checks": 723,
+    "visible": [
+      "Drive_Toolbench_6",
+      "Drive_Toolbench_40",
+      "Drive_Toolbench_41"
+    ]
+  },
+  {
+    "id": "Stock.AssemblerMk1",
+    "job": "Recipe_Alternate_ReinforcedIronPlate_2_C",
+    "checks": 723,
+    "visible": [
+      "Drive_Toolbench_6",
+      "Drive_Toolbench_40",
+      "Drive_Toolbench_41"
+    ]
+  },
+  {
+    "id": "Stock.AssemblerMk1",
+    "job": "Recipe_Alternate_ReinforcedIronPlate_1_C",
+    "checks": 723,
+    "visible": [
+      "Drive_Toolbench_6",
+      "Drive_Toolbench_40",
+      "Drive_Toolbench_41"
+    ]
+  },
+  {
+    "id": "Stock.AssemblerMk1",
+    "job": "Recipe_Alternate_Quickwire_C",
+    "checks": 1928,
+    "visible": [
+      "Drive_Toolbench_6",
+      "Drive_Toolbench_32",
+      "Drive_Toolbench_33",
+      "Drive_Toolbench_35",
+      "Drive_Toolbench_36",
+      "Drive_Toolbench_37",
+      "Drive_Toolbench_38",
+      "Drive_Toolbench_39"
+    ]
+  },
+  {
+    "id": "Stock.AssemblerMk1",
+    "job": "Recipe_Alternate_ModularFrame_C",
+    "checks": 723,
+    "visible": [
+      "Drive_Toolbench_6",
+      "Drive_Toolbench_40",
+      "Drive_Toolbench_41"
+    ]
+  },
+  {
+    "id": "Stock.AssemblerMk1",
+    "job": "Recipe_Alternate_HeatSink_1_C",
+    "checks": 723,
+    "visible": [
+      "Drive_Toolbench_6",
+      "Drive_Toolbench_40",
+      "Drive_Toolbench_41"
+    ]
+  },
+  {
+    "id": "Stock.AssemblerMk1",
+    "job": "Recipe_Alternate_Gunpowder_1_C",
+    "checks": 723,
+    "visible": [
+      "Drive_Toolbench_6",
+      "Drive_Toolbench_40",
+      "Drive_Toolbench_41"
+    ]
+  },
+  {
+    "id": "Stock.AssemblerMk1",
+    "job": "Recipe_Alternate_ElectromagneticControlRod_1_C",
+    "checks": 1928,
+    "visible": [
+      "Drive_Toolbench_6",
+      "Drive_Toolbench_32",
+      "Drive_Toolbench_33",
+      "Drive_Toolbench_35",
+      "Drive_Toolbench_36",
+      "Drive_Toolbench_37",
+      "Drive_Toolbench_38",
+      "Drive_Toolbench_39"
+    ]
+  },
+  {
+    "id": "Stock.AssemblerMk1",
+    "job": "Recipe_Alternate_Concrete_C",
+    "checks": 723,
+    "visible": [
+      "Drive_Toolbench_6",
+      "Drive_Toolbench_40",
+      "Drive_Toolbench_41"
+    ]
+  },
+  {
+    "id": "Stock.AssemblerMk1",
+    "job": "Recipe_Alternate_Computer_2_C",
+    "checks": 482,
+    "visible": [
+      "Drive_Toolbench_6",
+      "Drive_Toolbench_42"
+    ]
+  },
+  {
+    "id": "Stock.AssemblerMk1",
+    "job": "Recipe_Alternate_CircuitBoard_2_C",
+    "checks": 482,
+    "visible": [
+      "Drive_Toolbench_6",
+      "Drive_Toolbench_42"
+    ]
+  },
+  {
+    "id": "Stock.AssemblerMk1",
+    "job": "Recipe_Alternate_CircuitBoard_1_C",
+    "checks": 482,
+    "visible": [
+      "Drive_Toolbench_6",
+      "Drive_Toolbench_42"
+    ]
+  },
+  {
+    "id": "Stock.AssemblerMk1",
+    "job": "Recipe_Alternate_Cable_2_C",
+    "checks": 1928,
+    "visible": [
+      "Drive_Toolbench_6",
+      "Drive_Toolbench_32",
+      "Drive_Toolbench_33",
+      "Drive_Toolbench_35",
+      "Drive_Toolbench_36",
+      "Drive_Toolbench_37",
+      "Drive_Toolbench_38",
+      "Drive_Toolbench_39"
+    ]
+  },
+  {
+    "id": "Stock.AssemblerMk1",
+    "job": "Recipe_Alternate_Cable_1_C",
+    "checks": 1928,
+    "visible": [
+      "Drive_Toolbench_6",
+      "Drive_Toolbench_32",
+      "Drive_Toolbench_33",
+      "Drive_Toolbench_35",
+      "Drive_Toolbench_36",
+      "Drive_Toolbench_37",
+      "Drive_Toolbench_38",
+      "Drive_Toolbench_39"
+    ]
+  },
+  {
+    "id": "Stock.AssemblerMk1",
+    "job": "Recipe_Alternate_AILimiter_Plastic_C",
+    "checks": 482,
+    "visible": [
+      "Drive_Toolbench_6",
+      "Drive_Toolbench_42"
+    ]
+  },
+  {
+    "id": "Stock.AssemblerMk1",
+    "job": "Recipe_Alternate_PlutoniumFuelUnit_C",
+    "checks": 964,
+    "visible": [
+      "Drive_Toolbench_6",
+      "Drive_Toolbench_27",
+      "Drive_Toolbench_30",
+      "Drive_Toolbench_31"
+    ]
+  },
+  {
+    "id": "Stock.AssemblerMk1",
+    "job": "Recipe_Alternate_OCSupercomputer_C",
+    "checks": 482,
+    "visible": [
+      "Drive_Toolbench_6",
+      "Drive_Toolbench_42"
+    ]
+  },
+  {
+    "id": "Stock.AssemblerMk1",
+    "job": "Recipe_Alternate_ElectricMotor_C",
+    "checks": 5061,
+    "visible": [
+      "Drive_Toolbench_6",
+      "Drive_Toolbench_7",
+      "Drive_Toolbench_8",
+      "Drive_Toolbench_9",
+      "Drive_Toolbench_10",
+      "Drive_Toolbench_11",
+      "Drive_Toolbench_12",
+      "Drive_Toolbench_13",
+      "Drive_Toolbench_14",
+      "Drive_Toolbench_15",
+      "Drive_Toolbench_16",
+      "Drive_Toolbench_17",
+      "Drive_Toolbench_18",
+      "Drive_Toolbench_19",
+      "Drive_Toolbench_20",
+      "Drive_Toolbench_21",
+      "Drive_Toolbench_22",
+      "Drive_Toolbench_23",
+      "Drive_Toolbench_24",
+      "Drive_Toolbench_25",
+      "Drive_Toolbench_26"
+    ]
+  },
+  {
+    "id": "Stock.AssemblerMk1",
+    "job": "Recipe_Alternate_AutomatedMiner_C",
+    "checks": 5061,
+    "visible": [
+      "Drive_Toolbench_6",
+      "Drive_Toolbench_7",
+      "Drive_Toolbench_8",
+      "Drive_Toolbench_9",
+      "Drive_Toolbench_10",
+      "Drive_Toolbench_11",
+      "Drive_Toolbench_12",
+      "Drive_Toolbench_13",
+      "Drive_Toolbench_14",
+      "Drive_Toolbench_15",
+      "Drive_Toolbench_16",
+      "Drive_Toolbench_17",
+      "Drive_Toolbench_18",
+      "Drive_Toolbench_19",
+      "Drive_Toolbench_20",
+      "Drive_Toolbench_21",
+      "Drive_Toolbench_22",
+      "Drive_Toolbench_23",
+      "Drive_Toolbench_24",
+      "Drive_Toolbench_25",
+      "Drive_Toolbench_26"
+    ]
+  },
+  {
+    "id": "Stock.AssemblerMk1",
+    "job": "Recipe_Alternate_AlcladCasing_C",
+    "checks": 723,
+    "visible": [
+      "Drive_Toolbench_6",
+      "Drive_Toolbench_40",
+      "Drive_Toolbench_41"
+    ]
+  },
+  {
+    "id": "Stock.AssemblerMk1",
+    "job": "Recipe_Alternate_RubberConcrete_C",
+    "checks": 723,
+    "visible": [
+      "Drive_Toolbench_6",
+      "Drive_Toolbench_40",
+      "Drive_Toolbench_41"
+    ]
+  },
+  {
+    "id": "Stock.AssemblerMk1",
+    "job": "Recipe_Alternate_FusedWire_C",
+    "checks": 1928,
+    "visible": [
+      "Drive_Toolbench_6",
+      "Drive_Toolbench_32",
+      "Drive_Toolbench_33",
+      "Drive_Toolbench_35",
+      "Drive_Toolbench_36",
+      "Drive_Toolbench_37",
+      "Drive_Toolbench_38",
+      "Drive_Toolbench_39"
+    ]
+  },
+  {
+    "id": "Stock.AssemblerMk1",
+    "job": "Recipe_Alternate_ElectrodeCircuitBoard_C",
+    "checks": 482,
+    "visible": [
+      "Drive_Toolbench_6",
+      "Drive_Toolbench_42"
+    ]
+  },
+  {
+    "id": "Stock.AssemblerMk1",
+    "job": "Recipe_Alternate_CopperRotor_C",
+    "checks": 5061,
+    "visible": [
+      "Drive_Toolbench_6",
+      "Drive_Toolbench_7",
+      "Drive_Toolbench_8",
+      "Drive_Toolbench_9",
+      "Drive_Toolbench_10",
+      "Drive_Toolbench_11",
+      "Drive_Toolbench_12",
+      "Drive_Toolbench_13",
+      "Drive_Toolbench_14",
+      "Drive_Toolbench_15",
+      "Drive_Toolbench_16",
+      "Drive_Toolbench_17",
+      "Drive_Toolbench_18",
+      "Drive_Toolbench_19",
+      "Drive_Toolbench_20",
+      "Drive_Toolbench_21",
+      "Drive_Toolbench_22",
+      "Drive_Toolbench_23",
+      "Drive_Toolbench_24",
+      "Drive_Toolbench_25",
+      "Drive_Toolbench_26"
+    ]
+  },
+  {
+    "id": "Stock.AssemblerMk1",
+    "job": "Recipe_Alternate_CoatedIronPlate_C",
+    "checks": 723,
+    "visible": [
+      "Drive_Toolbench_6",
+      "Drive_Toolbench_40",
+      "Drive_Toolbench_41"
+    ]
+  },
+  {
+    "id": "Stock.AssemblerMk1",
+    "job": "Recipe_Alternate_CoatedIronCanister_C",
+    "checks": 964,
+    "visible": [
+      "Drive_Toolbench_6",
+      "Drive_Toolbench_27",
+      "Drive_Toolbench_30",
+      "Drive_Toolbench_31"
+    ]
+  },
+  {
+    "id": "Stock.AssemblerMk1",
+    "job": "Recipe_Alternate_BoltedFrame_C",
+    "checks": 723,
+    "visible": [
+      "Drive_Toolbench_6",
+      "Drive_Toolbench_40",
+      "Drive_Toolbench_41"
+    ]
+  },
+  {
+    "id": "Stock.AssemblerMk1",
+    "job": "Recipe_Alternate_AdheredIronPlate_C",
+    "checks": 723,
+    "visible": [
+      "Drive_Toolbench_6",
+      "Drive_Toolbench_40",
+      "Drive_Toolbench_41"
+    ]
+  },
+  {
+    "id": "Stock.AssemblerMk1",
+    "job": "Recipe_Fireworks_01_C",
+    "checks": 964,
+    "visible": [
+      "Drive_Toolbench_6",
+      "Drive_Toolbench_27",
+      "Drive_Toolbench_30",
+      "Drive_Toolbench_31"
+    ]
+  },
+  {
+    "id": "Stock.AssemblerMk1",
+    "job": "Recipe_Fireworks_02_C",
+    "checks": 964,
+    "visible": [
+      "Drive_Toolbench_6",
+      "Drive_Toolbench_27",
+      "Drive_Toolbench_30",
+      "Drive_Toolbench_31"
+    ]
+  },
+  {
+    "id": "Stock.AssemblerMk1",
+    "job": "Recipe_Fireworks_03_C",
+    "checks": 964,
+    "visible": [
+      "Drive_Toolbench_6",
+      "Drive_Toolbench_27",
+      "Drive_Toolbench_30",
+      "Drive_Toolbench_31"
+    ]
+  },
+  {
+    "id": "Stock.ManufacturerMk1",
+    "job": "Recipe_CrystalOscillator_C",
+    "checks": 2892,
+    "visible": [
+      "Drive_Fittingtable_11",
+      "Drive_Fittingtable_12",
+      "Drive_Fittingtable_13",
+      "Drive_Fittingtable_14",
+      "Drive_Fittingtable_15",
+      "Drive_Fittingtable_16",
+      "Drive_Fittingtable_17",
+      "Drive_Fittingtable_18",
+      "Drive_Fittingtable_19",
+      "Drive_Fittingtable_20",
+      "Drive_Fittingtable_21",
+      "Drive_Fittingtable_34"
+    ]
+  },
+  {
+    "id": "Stock.ManufacturerMk1",
+    "job": "Recipe_PlutoniumFuelRod_C",
+    "checks": 2892,
+    "visible": [
+      "Drive_Fittingtable_11",
+      "Drive_Fittingtable_12",
+      "Drive_Fittingtable_13",
+      "Drive_Fittingtable_14",
+      "Drive_Fittingtable_15",
+      "Drive_Fittingtable_16",
+      "Drive_Fittingtable_17",
+      "Drive_Fittingtable_30",
+      "Drive_Fittingtable_31",
+      "Drive_Fittingtable_32",
+      "Drive_Fittingtable_33",
+      "Drive_Fittingtable_34"
+    ]
+  },
+  {
+    "id": "Stock.ManufacturerMk1",
+    "job": "Recipe_SAMFluctuator_C",
+    "checks": 2892,
+    "visible": [
+      "Drive_Fittingtable_11",
+      "Drive_Fittingtable_12",
+      "Drive_Fittingtable_13",
+      "Drive_Fittingtable_14",
+      "Drive_Fittingtable_15",
+      "Drive_Fittingtable_16",
+      "Drive_Fittingtable_17",
+      "Drive_Fittingtable_18",
+      "Drive_Fittingtable_19",
+      "Drive_Fittingtable_20",
+      "Drive_Fittingtable_21",
+      "Drive_Fittingtable_34"
+    ]
+  },
+  {
+    "id": "Stock.ManufacturerMk1",
+    "job": "Recipe_NuclearFuelRod_C",
+    "checks": 2892,
+    "visible": [
+      "Drive_Fittingtable_11",
+      "Drive_Fittingtable_12",
+      "Drive_Fittingtable_13",
+      "Drive_Fittingtable_14",
+      "Drive_Fittingtable_15",
+      "Drive_Fittingtable_16",
+      "Drive_Fittingtable_17",
+      "Drive_Fittingtable_30",
+      "Drive_Fittingtable_31",
+      "Drive_Fittingtable_32",
+      "Drive_Fittingtable_33",
+      "Drive_Fittingtable_34"
+    ]
+  },
+  {
+    "id": "Stock.ManufacturerMk1",
+    "job": "Recipe_MotorTurbo_C",
+    "checks": 2892,
+    "visible": [
+      "Drive_Fittingtable_11",
+      "Drive_Fittingtable_12",
+      "Drive_Fittingtable_13",
+      "Drive_Fittingtable_14",
+      "Drive_Fittingtable_15",
+      "Drive_Fittingtable_16",
+      "Drive_Fittingtable_17",
+      "Drive_Fittingtable_18",
+      "Drive_Fittingtable_19",
+      "Drive_Fittingtable_20",
+      "Drive_Fittingtable_21",
+      "Drive_Fittingtable_34"
+    ]
+  },
+  {
+    "id": "Stock.ManufacturerMk1",
+    "job": "Recipe_SpaceElevatorPart_8_C",
+    "checks": 2892,
+    "visible": [
+      "Drive_Fittingtable_11",
+      "Drive_Fittingtable_12",
+      "Drive_Fittingtable_13",
+      "Drive_Fittingtable_14",
+      "Drive_Fittingtable_15",
+      "Drive_Fittingtable_16",
+      "Drive_Fittingtable_17",
+      "Drive_Fittingtable_26",
+      "Drive_Fittingtable_27",
+      "Drive_Fittingtable_28",
+      "Drive_Fittingtable_29",
+      "Drive_Fittingtable_34"
+    ]
+  },
+  {
+    "id": "Stock.ManufacturerMk1",
+    "job": "Recipe_ComputerSuper_C",
+    "checks": 2892,
+    "visible": [
+      "Drive_Fittingtable_11",
+      "Drive_Fittingtable_12",
+      "Drive_Fittingtable_13",
+      "Drive_Fittingtable_14",
+      "Drive_Fittingtable_15",
+      "Drive_Fittingtable_16",
+      "Drive_Fittingtable_17",
+      "Drive_Fittingtable_18",
+      "Drive_Fittingtable_19",
+      "Drive_Fittingtable_20",
+      "Drive_Fittingtable_21",
+      "Drive_Fittingtable_34"
+    ]
+  },
+  {
+    "id": "Stock.ManufacturerMk1",
+    "job": "Recipe_RadioControlUnit_C",
+    "checks": 2892,
+    "visible": [
+      "Drive_Fittingtable_11",
+      "Drive_Fittingtable_12",
+      "Drive_Fittingtable_13",
+      "Drive_Fittingtable_14",
+      "Drive_Fittingtable_15",
+      "Drive_Fittingtable_16",
+      "Drive_Fittingtable_17",
+      "Drive_Fittingtable_26",
+      "Drive_Fittingtable_27",
+      "Drive_Fittingtable_28",
+      "Drive_Fittingtable_29",
+      "Drive_Fittingtable_34"
+    ]
+  },
+  {
+    "id": "Stock.ManufacturerMk1",
+    "job": "Recipe_Computer_C",
+    "checks": 2892,
+    "visible": [
+      "Drive_Fittingtable_11",
+      "Drive_Fittingtable_12",
+      "Drive_Fittingtable_13",
+      "Drive_Fittingtable_14",
+      "Drive_Fittingtable_15",
+      "Drive_Fittingtable_16",
+      "Drive_Fittingtable_17",
+      "Drive_Fittingtable_18",
+      "Drive_Fittingtable_19",
+      "Drive_Fittingtable_20",
+      "Drive_Fittingtable_21",
+      "Drive_Fittingtable_34"
+    ]
+  },
+  {
+    "id": "Stock.ManufacturerMk1",
+    "job": "Recipe_ModularFrameHeavy_C",
+    "checks": 2892,
+    "visible": [
+      "Drive_Fittingtable_11",
+      "Drive_Fittingtable_12",
+      "Drive_Fittingtable_13",
+      "Drive_Fittingtable_14",
+      "Drive_Fittingtable_15",
+      "Drive_Fittingtable_16",
+      "Drive_Fittingtable_17",
+      "Drive_Fittingtable_26",
+      "Drive_Fittingtable_27",
+      "Drive_Fittingtable_28",
+      "Drive_Fittingtable_29",
+      "Drive_Fittingtable_34"
+    ]
+  },
+  {
+    "id": "Stock.ManufacturerMk1",
+    "job": "Recipe_SpaceElevatorPart_4_C",
+    "checks": 2892,
+    "visible": [
+      "Drive_Fittingtable_11",
+      "Drive_Fittingtable_12",
+      "Drive_Fittingtable_13",
+      "Drive_Fittingtable_14",
+      "Drive_Fittingtable_15",
+      "Drive_Fittingtable_16",
+      "Drive_Fittingtable_17",
+      "Drive_Fittingtable_26",
+      "Drive_Fittingtable_27",
+      "Drive_Fittingtable_28",
+      "Drive_Fittingtable_29",
+      "Drive_Fittingtable_34"
+    ]
+  },
+  {
+    "id": "Stock.ManufacturerMk1",
+    "job": "Recipe_SpaceElevatorPart_5_C",
+    "checks": 2892,
+    "visible": [
+      "Drive_Fittingtable_11",
+      "Drive_Fittingtable_12",
+      "Drive_Fittingtable_13",
+      "Drive_Fittingtable_14",
+      "Drive_Fittingtable_15",
+      "Drive_Fittingtable_16",
+      "Drive_Fittingtable_17",
+      "Drive_Fittingtable_26",
+      "Drive_Fittingtable_27",
+      "Drive_Fittingtable_28",
+      "Drive_Fittingtable_29",
+      "Drive_Fittingtable_34"
+    ]
+  },
+  {
+    "id": "Stock.ManufacturerMk1",
+    "job": "Recipe_HighSpeedConnector_C",
+    "checks": 2892,
+    "visible": [
+      "Drive_Fittingtable_11",
+      "Drive_Fittingtable_12",
+      "Drive_Fittingtable_13",
+      "Drive_Fittingtable_14",
+      "Drive_Fittingtable_15",
+      "Drive_Fittingtable_16",
+      "Drive_Fittingtable_17",
+      "Drive_Fittingtable_18",
+      "Drive_Fittingtable_19",
+      "Drive_Fittingtable_20",
+      "Drive_Fittingtable_21",
+      "Drive_Fittingtable_34"
+    ]
+  },
+  {
+    "id": "Stock.ManufacturerMk1",
+    "job": "Recipe_CartridgeChaos_Packaged_C",
+    "checks": 2892,
+    "visible": [
+      "Drive_Fittingtable_11",
+      "Drive_Fittingtable_12",
+      "Drive_Fittingtable_13",
+      "Drive_Fittingtable_14",
+      "Drive_Fittingtable_15",
+      "Drive_Fittingtable_16",
+      "Drive_Fittingtable_17",
+      "Drive_Fittingtable_30",
+      "Drive_Fittingtable_31",
+      "Drive_Fittingtable_32",
+      "Drive_Fittingtable_33",
+      "Drive_Fittingtable_34"
+    ]
+  },
+  {
+    "id": "Stock.ManufacturerMk1",
+    "job": "Recipe_Rebar_Explosive_C",
+    "checks": 2892,
+    "visible": [
+      "Drive_Fittingtable_11",
+      "Drive_Fittingtable_12",
+      "Drive_Fittingtable_13",
+      "Drive_Fittingtable_14",
+      "Drive_Fittingtable_15",
+      "Drive_Fittingtable_16",
+      "Drive_Fittingtable_17",
+      "Drive_Fittingtable_30",
+      "Drive_Fittingtable_31",
+      "Drive_Fittingtable_32",
+      "Drive_Fittingtable_33",
+      "Drive_Fittingtable_34"
+    ]
+  },
+  {
+    "id": "Stock.ManufacturerMk1",
+    "job": "Recipe_FilterHazmat_C",
+    "checks": 2892,
+    "visible": [
+      "Drive_Fittingtable_11",
+      "Drive_Fittingtable_12",
+      "Drive_Fittingtable_13",
+      "Drive_Fittingtable_14",
+      "Drive_Fittingtable_15",
+      "Drive_Fittingtable_16",
+      "Drive_Fittingtable_17",
+      "Drive_Fittingtable_30",
+      "Drive_Fittingtable_31",
+      "Drive_Fittingtable_32",
+      "Drive_Fittingtable_33",
+      "Drive_Fittingtable_34"
+    ]
+  },
+  {
+    "id": "Stock.ManufacturerMk1",
+    "job": "Recipe_FilterGasMask_C",
+    "checks": 2892,
+    "visible": [
+      "Drive_Fittingtable_11",
+      "Drive_Fittingtable_12",
+      "Drive_Fittingtable_13",
+      "Drive_Fittingtable_14",
+      "Drive_Fittingtable_15",
+      "Drive_Fittingtable_16",
+      "Drive_Fittingtable_17",
+      "Drive_Fittingtable_30",
+      "Drive_Fittingtable_31",
+      "Drive_Fittingtable_32",
+      "Drive_Fittingtable_33",
+      "Drive_Fittingtable_34"
+    ]
+  },
+  {
+    "id": "Stock.ManufacturerMk1",
+    "job": "Recipe_NobeliskNuke_C",
+    "checks": 2892,
+    "visible": [
+      "Drive_Fittingtable_11",
+      "Drive_Fittingtable_12",
+      "Drive_Fittingtable_13",
+      "Drive_Fittingtable_14",
+      "Drive_Fittingtable_15",
+      "Drive_Fittingtable_16",
+      "Drive_Fittingtable_17",
+      "Drive_Fittingtable_30",
+      "Drive_Fittingtable_31",
+      "Drive_Fittingtable_32",
+      "Drive_Fittingtable_33",
+      "Drive_Fittingtable_34"
+    ]
+  },
+  {
+    "id": "Stock.ManufacturerMk1",
+    "job": "Recipe_SingularityCell_C",
+    "checks": 2892,
+    "visible": [
+      "Drive_Fittingtable_11",
+      "Drive_Fittingtable_12",
+      "Drive_Fittingtable_13",
+      "Drive_Fittingtable_14",
+      "Drive_Fittingtable_15",
+      "Drive_Fittingtable_16",
+      "Drive_Fittingtable_17",
+      "Drive_Fittingtable_22",
+      "Drive_Fittingtable_23",
+      "Drive_Fittingtable_24",
+      "Drive_Fittingtable_25",
+      "Drive_Fittingtable_34"
+    ]
+  },
+  {
+    "id": "Stock.ManufacturerMk1",
+    "job": "Recipe_SpaceElevatorPart_11_C",
+    "checks": 2892,
+    "visible": [
+      "Drive_Fittingtable_11",
+      "Drive_Fittingtable_12",
+      "Drive_Fittingtable_13",
+      "Drive_Fittingtable_14",
+      "Drive_Fittingtable_15",
+      "Drive_Fittingtable_16",
+      "Drive_Fittingtable_17",
+      "Drive_Fittingtable_26",
+      "Drive_Fittingtable_27",
+      "Drive_Fittingtable_28",
+      "Drive_Fittingtable_29",
+      "Drive_Fittingtable_34"
+    ]
+  },
+  {
+    "id": "Stock.ManufacturerMk1",
+    "job": "Recipe_Alternate_UraniumCell_1_C",
+    "checks": 2892,
+    "visible": [
+      "Drive_Fittingtable_11",
+      "Drive_Fittingtable_12",
+      "Drive_Fittingtable_13",
+      "Drive_Fittingtable_14",
+      "Drive_Fittingtable_15",
+      "Drive_Fittingtable_16",
+      "Drive_Fittingtable_17",
+      "Drive_Fittingtable_30",
+      "Drive_Fittingtable_31",
+      "Drive_Fittingtable_32",
+      "Drive_Fittingtable_33",
+      "Drive_Fittingtable_34"
+    ]
+  },
+  {
+    "id": "Stock.ManufacturerMk1",
+    "job": "Recipe_Alternate_TurboMotor_1_C",
+    "checks": 2892,
+    "visible": [
+      "Drive_Fittingtable_11",
+      "Drive_Fittingtable_12",
+      "Drive_Fittingtable_13",
+      "Drive_Fittingtable_14",
+      "Drive_Fittingtable_15",
+      "Drive_Fittingtable_16",
+      "Drive_Fittingtable_17",
+      "Drive_Fittingtable_18",
+      "Drive_Fittingtable_19",
+      "Drive_Fittingtable_20",
+      "Drive_Fittingtable_21",
+      "Drive_Fittingtable_34"
+    ]
+  },
+  {
+    "id": "Stock.ManufacturerMk1",
+    "job": "Recipe_Alternate_RadioControlUnit_1_C",
+    "checks": 2892,
+    "visible": [
+      "Drive_Fittingtable_11",
+      "Drive_Fittingtable_12",
+      "Drive_Fittingtable_13",
+      "Drive_Fittingtable_14",
+      "Drive_Fittingtable_15",
+      "Drive_Fittingtable_16",
+      "Drive_Fittingtable_17",
+      "Drive_Fittingtable_26",
+      "Drive_Fittingtable_27",
+      "Drive_Fittingtable_28",
+      "Drive_Fittingtable_29",
+      "Drive_Fittingtable_34"
+    ]
+  },
+  {
+    "id": "Stock.ManufacturerMk1",
+    "job": "Recipe_Alternate_NuclearFuelRod_1_C",
+    "checks": 2892,
+    "visible": [
+      "Drive_Fittingtable_11",
+      "Drive_Fittingtable_12",
+      "Drive_Fittingtable_13",
+      "Drive_Fittingtable_14",
+      "Drive_Fittingtable_15",
+      "Drive_Fittingtable_16",
+      "Drive_Fittingtable_17",
+      "Drive_Fittingtable_30",
+      "Drive_Fittingtable_31",
+      "Drive_Fittingtable_32",
+      "Drive_Fittingtable_33",
+      "Drive_Fittingtable_34"
+    ]
+  },
+  {
+    "id": "Stock.ManufacturerMk1",
+    "job": "Recipe_Alternate_Motor_1_C",
+    "checks": 2892,
+    "visible": [
+      "Drive_Fittingtable_11",
+      "Drive_Fittingtable_12",
+      "Drive_Fittingtable_13",
+      "Drive_Fittingtable_14",
+      "Drive_Fittingtable_15",
+      "Drive_Fittingtable_16",
+      "Drive_Fittingtable_17",
+      "Drive_Fittingtable_18",
+      "Drive_Fittingtable_19",
+      "Drive_Fittingtable_20",
+      "Drive_Fittingtable_21",
+      "Drive_Fittingtable_34"
+    ]
+  },
+  {
+    "id": "Stock.ManufacturerMk1",
+    "job": "Recipe_Alternate_HighSpeedConnector_C",
+    "checks": 2892,
+    "visible": [
+      "Drive_Fittingtable_11",
+      "Drive_Fittingtable_12",
+      "Drive_Fittingtable_13",
+      "Drive_Fittingtable_14",
+      "Drive_Fittingtable_15",
+      "Drive_Fittingtable_16",
+      "Drive_Fittingtable_17",
+      "Drive_Fittingtable_18",
+      "Drive_Fittingtable_19",
+      "Drive_Fittingtable_20",
+      "Drive_Fittingtable_21",
+      "Drive_Fittingtable_34"
+    ]
+  },
+  {
+    "id": "Stock.ManufacturerMk1",
+    "job": "Recipe_Alternate_ModularFrameHeavy_C",
+    "checks": 2892,
+    "visible": [
+      "Drive_Fittingtable_11",
+      "Drive_Fittingtable_12",
+      "Drive_Fittingtable_13",
+      "Drive_Fittingtable_14",
+      "Drive_Fittingtable_15",
+      "Drive_Fittingtable_16",
+      "Drive_Fittingtable_17",
+      "Drive_Fittingtable_26",
+      "Drive_Fittingtable_27",
+      "Drive_Fittingtable_28",
+      "Drive_Fittingtable_29",
+      "Drive_Fittingtable_34"
+    ]
+  },
+  {
+    "id": "Stock.ManufacturerMk1",
+    "job": "Recipe_Alternate_CrystalOscillator_C",
+    "checks": 2892,
+    "visible": [
+      "Drive_Fittingtable_11",
+      "Drive_Fittingtable_12",
+      "Drive_Fittingtable_13",
+      "Drive_Fittingtable_14",
+      "Drive_Fittingtable_15",
+      "Drive_Fittingtable_16",
+      "Drive_Fittingtable_17",
+      "Drive_Fittingtable_18",
+      "Drive_Fittingtable_19",
+      "Drive_Fittingtable_20",
+      "Drive_Fittingtable_21",
+      "Drive_Fittingtable_34"
+    ]
+  },
+  {
+    "id": "Stock.ManufacturerMk1",
+    "job": "Recipe_Alternate_Computer_1_C",
+    "checks": 2892,
+    "visible": [
+      "Drive_Fittingtable_11",
+      "Drive_Fittingtable_12",
+      "Drive_Fittingtable_13",
+      "Drive_Fittingtable_14",
+      "Drive_Fittingtable_15",
+      "Drive_Fittingtable_16",
+      "Drive_Fittingtable_17",
+      "Drive_Fittingtable_18",
+      "Drive_Fittingtable_19",
+      "Drive_Fittingtable_20",
+      "Drive_Fittingtable_21",
+      "Drive_Fittingtable_34"
+    ]
+  },
+  {
+    "id": "Stock.ManufacturerMk1",
+    "job": "Recipe_Alternate_TurboPressureMotor_C",
+    "checks": 2892,
+    "visible": [
+      "Drive_Fittingtable_11",
+      "Drive_Fittingtable_12",
+      "Drive_Fittingtable_13",
+      "Drive_Fittingtable_14",
+      "Drive_Fittingtable_15",
+      "Drive_Fittingtable_16",
+      "Drive_Fittingtable_17",
+      "Drive_Fittingtable_18",
+      "Drive_Fittingtable_19",
+      "Drive_Fittingtable_20",
+      "Drive_Fittingtable_21",
+      "Drive_Fittingtable_34"
+    ]
+  },
+  {
+    "id": "Stock.ManufacturerMk1",
+    "job": "Recipe_Alternate_SuperStateComputer_C",
+    "checks": 2892,
+    "visible": [
+      "Drive_Fittingtable_11",
+      "Drive_Fittingtable_12",
+      "Drive_Fittingtable_13",
+      "Drive_Fittingtable_14",
+      "Drive_Fittingtable_15",
+      "Drive_Fittingtable_16",
+      "Drive_Fittingtable_17",
+      "Drive_Fittingtable_18",
+      "Drive_Fittingtable_19",
+      "Drive_Fittingtable_20",
+      "Drive_Fittingtable_21",
+      "Drive_Fittingtable_34"
+    ]
+  },
+  {
+    "id": "Stock.ManufacturerMk1",
+    "job": "Recipe_Alternate_RadioControlSystem_C",
+    "checks": 2892,
+    "visible": [
+      "Drive_Fittingtable_11",
+      "Drive_Fittingtable_12",
+      "Drive_Fittingtable_13",
+      "Drive_Fittingtable_14",
+      "Drive_Fittingtable_15",
+      "Drive_Fittingtable_16",
+      "Drive_Fittingtable_17",
+      "Drive_Fittingtable_26",
+      "Drive_Fittingtable_27",
+      "Drive_Fittingtable_28",
+      "Drive_Fittingtable_29",
+      "Drive_Fittingtable_34"
+    ]
+  },
+  {
+    "id": "Stock.ManufacturerMk1",
+    "job": "Recipe_Alternate_ClassicBattery_C",
+    "checks": 2892,
+    "visible": [
+      "Drive_Fittingtable_11",
+      "Drive_Fittingtable_12",
+      "Drive_Fittingtable_13",
+      "Drive_Fittingtable_14",
+      "Drive_Fittingtable_15",
+      "Drive_Fittingtable_16",
+      "Drive_Fittingtable_17",
+      "Drive_Fittingtable_30",
+      "Drive_Fittingtable_31",
+      "Drive_Fittingtable_32",
+      "Drive_Fittingtable_33",
+      "Drive_Fittingtable_34"
+    ]
+  },
+  {
+    "id": "Stock.ManufacturerMk1",
+    "job": "Recipe_Alternate_PlasticSmartPlating_C",
+    "checks": 2892,
+    "visible": [
+      "Drive_Fittingtable_11",
+      "Drive_Fittingtable_12",
+      "Drive_Fittingtable_13",
+      "Drive_Fittingtable_14",
+      "Drive_Fittingtable_15",
+      "Drive_Fittingtable_16",
+      "Drive_Fittingtable_17",
+      "Drive_Fittingtable_30",
+      "Drive_Fittingtable_31",
+      "Drive_Fittingtable_32",
+      "Drive_Fittingtable_33",
+      "Drive_Fittingtable_34"
+    ]
+  },
+  {
+    "id": "Stock.ManufacturerMk1",
+    "job": "Recipe_Alternate_HighSpeedWiring_C",
+    "checks": 2892,
+    "visible": [
+      "Drive_Fittingtable_11",
+      "Drive_Fittingtable_12",
+      "Drive_Fittingtable_13",
+      "Drive_Fittingtable_14",
+      "Drive_Fittingtable_15",
+      "Drive_Fittingtable_16",
+      "Drive_Fittingtable_17",
+      "Drive_Fittingtable_26",
+      "Drive_Fittingtable_27",
+      "Drive_Fittingtable_28",
+      "Drive_Fittingtable_29",
+      "Drive_Fittingtable_34"
+    ]
+  },
+  {
+    "id": "Stock.ManufacturerMk1",
+    "job": "Recipe_Alternate_HeavyFlexibleFrame_C",
+    "checks": 2892,
+    "visible": [
+      "Drive_Fittingtable_11",
+      "Drive_Fittingtable_12",
+      "Drive_Fittingtable_13",
+      "Drive_Fittingtable_14",
+      "Drive_Fittingtable_15",
+      "Drive_Fittingtable_16",
+      "Drive_Fittingtable_17",
+      "Drive_Fittingtable_26",
+      "Drive_Fittingtable_27",
+      "Drive_Fittingtable_28",
+      "Drive_Fittingtable_29",
+      "Drive_Fittingtable_34"
+    ]
+  },
+  {
+    "id": "Stock.ManufacturerMk1",
+    "job": "Recipe_Alternate_FlexibleFramework_C",
+    "checks": 2892,
+    "visible": [
+      "Drive_Fittingtable_11",
+      "Drive_Fittingtable_12",
+      "Drive_Fittingtable_13",
+      "Drive_Fittingtable_14",
+      "Drive_Fittingtable_15",
+      "Drive_Fittingtable_16",
+      "Drive_Fittingtable_17",
+      "Drive_Fittingtable_30",
+      "Drive_Fittingtable_31",
+      "Drive_Fittingtable_32",
+      "Drive_Fittingtable_33",
+      "Drive_Fittingtable_34"
+    ]
+  },
+  {
+    "id": "Stock.FoundryMk1",
+    "job": "Recipe_IngotSteel_C",
+    "checks": 6748,
+    "visible": [
+      "Drive_Alloypot_2",
+      "Drive_Alloypot_3",
+      "Drive_Alloypot_4",
+      "Drive_Alloypot_5",
+      "Drive_Alloypot_6",
+      "Drive_Alloypot_7",
+      "Drive_Alloypot_8",
+      "Drive_Alloypot_9",
+      "Drive_Alloypot_10",
+      "Drive_Alloypot_11",
+      "Drive_Alloypot_12",
+      "Drive_Alloypot_13",
+      "Drive_Alloypot_14",
+      "Drive_Alloypot_15",
+      "Drive_Alloypot_16",
+      "Drive_Alloypot_17",
+      "Drive_Alloypot_18",
+      "Drive_Alloypot_19",
+      "Drive_Alloypot_20",
+      "Drive_Alloypot_21",
+      "Drive_Alloypot_22",
+      "Drive_Alloypot_23",
+      "Drive_Alloypot_24",
+      "Drive_Alloypot_27",
+      "Drive_Alloypot_30",
+      "Drive_Alloypot_31",
+      "Drive_Alloypot_32",
+      "Drive_Alloypot_33"
+    ]
+  },
+  {
+    "id": "Stock.FoundryMk1",
+    "job": "Recipe_IngotAluminum_C",
+    "checks": 6748,
+    "visible": [
+      "Drive_Alloypot_2",
+      "Drive_Alloypot_3",
+      "Drive_Alloypot_4",
+      "Drive_Alloypot_5",
+      "Drive_Alloypot_6",
+      "Drive_Alloypot_7",
+      "Drive_Alloypot_8",
+      "Drive_Alloypot_9",
+      "Drive_Alloypot_10",
+      "Drive_Alloypot_11",
+      "Drive_Alloypot_12",
+      "Drive_Alloypot_13",
+      "Drive_Alloypot_14",
+      "Drive_Alloypot_15",
+      "Drive_Alloypot_16",
+      "Drive_Alloypot_17",
+      "Drive_Alloypot_18",
+      "Drive_Alloypot_19",
+      "Drive_Alloypot_20",
+      "Drive_Alloypot_21",
+      "Drive_Alloypot_22",
+      "Drive_Alloypot_23",
+      "Drive_Alloypot_24",
+      "Drive_Alloypot_26",
+      "Drive_Alloypot_30",
+      "Drive_Alloypot_31",
+      "Drive_Alloypot_32",
+      "Drive_Alloypot_33"
+    ]
+  },
+  {
+    "id": "Stock.FoundryMk1",
+    "job": "Recipe_XmasBall3_C",
+    "checks": 6748,
+    "visible": [
+      "Drive_Alloypot_2",
+      "Drive_Alloypot_3",
+      "Drive_Alloypot_4",
+      "Drive_Alloypot_5",
+      "Drive_Alloypot_6",
+      "Drive_Alloypot_7",
+      "Drive_Alloypot_8",
+      "Drive_Alloypot_9",
+      "Drive_Alloypot_10",
+      "Drive_Alloypot_11",
+      "Drive_Alloypot_12",
+      "Drive_Alloypot_13",
+      "Drive_Alloypot_14",
+      "Drive_Alloypot_15",
+      "Drive_Alloypot_16",
+      "Drive_Alloypot_17",
+      "Drive_Alloypot_18",
+      "Drive_Alloypot_19",
+      "Drive_Alloypot_20",
+      "Drive_Alloypot_21",
+      "Drive_Alloypot_22",
+      "Drive_Alloypot_23",
+      "Drive_Alloypot_24",
+      "Drive_Alloypot_27",
+      "Drive_Alloypot_30",
+      "Drive_Alloypot_31",
+      "Drive_Alloypot_32",
+      "Drive_Alloypot_33"
+    ]
+  },
+  {
+    "id": "Stock.FoundryMk1",
+    "job": "Recipe_XmasBall4_C",
+    "checks": 6748,
+    "visible": [
+      "Drive_Alloypot_2",
+      "Drive_Alloypot_3",
+      "Drive_Alloypot_4",
+      "Drive_Alloypot_5",
+      "Drive_Alloypot_6",
+      "Drive_Alloypot_7",
+      "Drive_Alloypot_8",
+      "Drive_Alloypot_9",
+      "Drive_Alloypot_10",
+      "Drive_Alloypot_11",
+      "Drive_Alloypot_12",
+      "Drive_Alloypot_13",
+      "Drive_Alloypot_14",
+      "Drive_Alloypot_15",
+      "Drive_Alloypot_16",
+      "Drive_Alloypot_17",
+      "Drive_Alloypot_18",
+      "Drive_Alloypot_19",
+      "Drive_Alloypot_20",
+      "Drive_Alloypot_21",
+      "Drive_Alloypot_22",
+      "Drive_Alloypot_23",
+      "Drive_Alloypot_24",
+      "Drive_Alloypot_27",
+      "Drive_Alloypot_30",
+      "Drive_Alloypot_31",
+      "Drive_Alloypot_32",
+      "Drive_Alloypot_33"
+    ]
+  },
+  {
+    "id": "Stock.FoundryMk1",
+    "job": "Recipe_Alternate_IngotSteel_2_C",
+    "checks": 6748,
+    "visible": [
+      "Drive_Alloypot_2",
+      "Drive_Alloypot_3",
+      "Drive_Alloypot_4",
+      "Drive_Alloypot_5",
+      "Drive_Alloypot_6",
+      "Drive_Alloypot_7",
+      "Drive_Alloypot_8",
+      "Drive_Alloypot_9",
+      "Drive_Alloypot_10",
+      "Drive_Alloypot_11",
+      "Drive_Alloypot_12",
+      "Drive_Alloypot_13",
+      "Drive_Alloypot_14",
+      "Drive_Alloypot_15",
+      "Drive_Alloypot_16",
+      "Drive_Alloypot_17",
+      "Drive_Alloypot_18",
+      "Drive_Alloypot_19",
+      "Drive_Alloypot_20",
+      "Drive_Alloypot_21",
+      "Drive_Alloypot_22",
+      "Drive_Alloypot_23",
+      "Drive_Alloypot_24",
+      "Drive_Alloypot_27",
+      "Drive_Alloypot_30",
+      "Drive_Alloypot_31",
+      "Drive_Alloypot_32",
+      "Drive_Alloypot_33"
+    ]
+  },
+  {
+    "id": "Stock.FoundryMk1",
+    "job": "Recipe_Alternate_IngotSteel_1_C",
+    "checks": 6748,
+    "visible": [
+      "Drive_Alloypot_2",
+      "Drive_Alloypot_3",
+      "Drive_Alloypot_4",
+      "Drive_Alloypot_5",
+      "Drive_Alloypot_6",
+      "Drive_Alloypot_7",
+      "Drive_Alloypot_8",
+      "Drive_Alloypot_9",
+      "Drive_Alloypot_10",
+      "Drive_Alloypot_11",
+      "Drive_Alloypot_12",
+      "Drive_Alloypot_13",
+      "Drive_Alloypot_14",
+      "Drive_Alloypot_15",
+      "Drive_Alloypot_16",
+      "Drive_Alloypot_17",
+      "Drive_Alloypot_18",
+      "Drive_Alloypot_19",
+      "Drive_Alloypot_20",
+      "Drive_Alloypot_21",
+      "Drive_Alloypot_22",
+      "Drive_Alloypot_23",
+      "Drive_Alloypot_24",
+      "Drive_Alloypot_27",
+      "Drive_Alloypot_30",
+      "Drive_Alloypot_31",
+      "Drive_Alloypot_32",
+      "Drive_Alloypot_33"
+    ]
+  },
+  {
+    "id": "Stock.FoundryMk1",
+    "job": "Recipe_Alternate_IngotIron_C",
+    "checks": 6748,
+    "visible": [
+      "Drive_Alloypot_2",
+      "Drive_Alloypot_3",
+      "Drive_Alloypot_4",
+      "Drive_Alloypot_5",
+      "Drive_Alloypot_6",
+      "Drive_Alloypot_7",
+      "Drive_Alloypot_8",
+      "Drive_Alloypot_9",
+      "Drive_Alloypot_10",
+      "Drive_Alloypot_11",
+      "Drive_Alloypot_12",
+      "Drive_Alloypot_13",
+      "Drive_Alloypot_14",
+      "Drive_Alloypot_15",
+      "Drive_Alloypot_16",
+      "Drive_Alloypot_17",
+      "Drive_Alloypot_18",
+      "Drive_Alloypot_19",
+      "Drive_Alloypot_20",
+      "Drive_Alloypot_21",
+      "Drive_Alloypot_22",
+      "Drive_Alloypot_23",
+      "Drive_Alloypot_24",
+      "Drive_Alloypot_27",
+      "Drive_Alloypot_30",
+      "Drive_Alloypot_31",
+      "Drive_Alloypot_32",
+      "Drive_Alloypot_33"
+    ]
+  },
+  {
+    "id": "Stock.FoundryMk1",
+    "job": "Recipe_Alternate_Quartz_Fused_C",
+    "checks": 6748,
+    "visible": [
+      "Drive_Alloypot_2",
+      "Drive_Alloypot_3",
+      "Drive_Alloypot_4",
+      "Drive_Alloypot_5",
+      "Drive_Alloypot_6",
+      "Drive_Alloypot_7",
+      "Drive_Alloypot_8",
+      "Drive_Alloypot_9",
+      "Drive_Alloypot_10",
+      "Drive_Alloypot_11",
+      "Drive_Alloypot_12",
+      "Drive_Alloypot_13",
+      "Drive_Alloypot_14",
+      "Drive_Alloypot_15",
+      "Drive_Alloypot_16",
+      "Drive_Alloypot_17",
+      "Drive_Alloypot_18",
+      "Drive_Alloypot_19",
+      "Drive_Alloypot_20",
+      "Drive_Alloypot_21",
+      "Drive_Alloypot_22",
+      "Drive_Alloypot_23",
+      "Drive_Alloypot_24",
+      "Drive_Alloypot_29",
+      "Drive_Alloypot_30",
+      "Drive_Alloypot_31",
+      "Drive_Alloypot_32",
+      "Drive_Alloypot_33"
+    ]
+  },
+  {
+    "id": "Stock.FoundryMk1",
+    "job": "Recipe_Alternate_IronIngot_Basic_C",
+    "checks": 6748,
+    "visible": [
+      "Drive_Alloypot_2",
+      "Drive_Alloypot_3",
+      "Drive_Alloypot_4",
+      "Drive_Alloypot_5",
+      "Drive_Alloypot_6",
+      "Drive_Alloypot_7",
+      "Drive_Alloypot_8",
+      "Drive_Alloypot_9",
+      "Drive_Alloypot_10",
+      "Drive_Alloypot_11",
+      "Drive_Alloypot_12",
+      "Drive_Alloypot_13",
+      "Drive_Alloypot_14",
+      "Drive_Alloypot_15",
+      "Drive_Alloypot_16",
+      "Drive_Alloypot_17",
+      "Drive_Alloypot_18",
+      "Drive_Alloypot_19",
+      "Drive_Alloypot_20",
+      "Drive_Alloypot_21",
+      "Drive_Alloypot_22",
+      "Drive_Alloypot_23",
+      "Drive_Alloypot_24",
+      "Drive_Alloypot_27",
+      "Drive_Alloypot_30",
+      "Drive_Alloypot_31",
+      "Drive_Alloypot_32",
+      "Drive_Alloypot_33"
+    ]
+  },
+  {
+    "id": "Stock.FoundryMk1",
+    "job": "Recipe_Alternate_CopperIngot_Tempered_C",
+    "checks": 6748,
+    "visible": [
+      "Drive_Alloypot_2",
+      "Drive_Alloypot_3",
+      "Drive_Alloypot_4",
+      "Drive_Alloypot_5",
+      "Drive_Alloypot_6",
+      "Drive_Alloypot_7",
+      "Drive_Alloypot_8",
+      "Drive_Alloypot_9",
+      "Drive_Alloypot_10",
+      "Drive_Alloypot_11",
+      "Drive_Alloypot_12",
+      "Drive_Alloypot_13",
+      "Drive_Alloypot_14",
+      "Drive_Alloypot_15",
+      "Drive_Alloypot_16",
+      "Drive_Alloypot_17",
+      "Drive_Alloypot_18",
+      "Drive_Alloypot_19",
+      "Drive_Alloypot_20",
+      "Drive_Alloypot_21",
+      "Drive_Alloypot_22",
+      "Drive_Alloypot_23",
+      "Drive_Alloypot_24",
+      "Drive_Alloypot_25",
+      "Drive_Alloypot_30",
+      "Drive_Alloypot_31",
+      "Drive_Alloypot_32",
+      "Drive_Alloypot_33"
+    ]
+  },
+  {
+    "id": "Stock.FoundryMk1",
+    "job": "Recipe_Alternate_CateriumIngot_Tempered_C",
+    "checks": 6748,
+    "visible": [
+      "Drive_Alloypot_2",
+      "Drive_Alloypot_3",
+      "Drive_Alloypot_4",
+      "Drive_Alloypot_5",
+      "Drive_Alloypot_6",
+      "Drive_Alloypot_7",
+      "Drive_Alloypot_8",
+      "Drive_Alloypot_9",
+      "Drive_Alloypot_10",
+      "Drive_Alloypot_11",
+      "Drive_Alloypot_12",
+      "Drive_Alloypot_13",
+      "Drive_Alloypot_14",
+      "Drive_Alloypot_15",
+      "Drive_Alloypot_16",
+      "Drive_Alloypot_17",
+      "Drive_Alloypot_18",
+      "Drive_Alloypot_19",
+      "Drive_Alloypot_20",
+      "Drive_Alloypot_21",
+      "Drive_Alloypot_22",
+      "Drive_Alloypot_23",
+      "Drive_Alloypot_24",
+      "Drive_Alloypot_25",
+      "Drive_Alloypot_30",
+      "Drive_Alloypot_31",
+      "Drive_Alloypot_32",
+      "Drive_Alloypot_33"
+    ]
+  },
+  {
+    "id": "Stock.FoundryMk1",
+    "job": "Recipe_Alternate_SteelPipe_Molded_C",
+    "checks": 6748,
+    "visible": [
+      "Drive_Alloypot_2",
+      "Drive_Alloypot_3",
+      "Drive_Alloypot_4",
+      "Drive_Alloypot_5",
+      "Drive_Alloypot_6",
+      "Drive_Alloypot_7",
+      "Drive_Alloypot_8",
+      "Drive_Alloypot_9",
+      "Drive_Alloypot_10",
+      "Drive_Alloypot_11",
+      "Drive_Alloypot_12",
+      "Drive_Alloypot_13",
+      "Drive_Alloypot_14",
+      "Drive_Alloypot_15",
+      "Drive_Alloypot_16",
+      "Drive_Alloypot_17",
+      "Drive_Alloypot_18",
+      "Drive_Alloypot_19",
+      "Drive_Alloypot_20",
+      "Drive_Alloypot_21",
+      "Drive_Alloypot_22",
+      "Drive_Alloypot_23",
+      "Drive_Alloypot_24",
+      "Drive_Alloypot_27",
+      "Drive_Alloypot_30",
+      "Drive_Alloypot_31",
+      "Drive_Alloypot_32",
+      "Drive_Alloypot_33"
+    ]
+  },
+  {
+    "id": "Stock.FoundryMk1",
+    "job": "Recipe_Alternate_SteelCastedPlate_C",
+    "checks": 6748,
+    "visible": [
+      "Drive_Alloypot_2",
+      "Drive_Alloypot_3",
+      "Drive_Alloypot_4",
+      "Drive_Alloypot_5",
+      "Drive_Alloypot_6",
+      "Drive_Alloypot_7",
+      "Drive_Alloypot_8",
+      "Drive_Alloypot_9",
+      "Drive_Alloypot_10",
+      "Drive_Alloypot_11",
+      "Drive_Alloypot_12",
+      "Drive_Alloypot_13",
+      "Drive_Alloypot_14",
+      "Drive_Alloypot_15",
+      "Drive_Alloypot_16",
+      "Drive_Alloypot_17",
+      "Drive_Alloypot_18",
+      "Drive_Alloypot_19",
+      "Drive_Alloypot_20",
+      "Drive_Alloypot_21",
+      "Drive_Alloypot_22",
+      "Drive_Alloypot_23",
+      "Drive_Alloypot_24",
+      "Drive_Alloypot_27",
+      "Drive_Alloypot_30",
+      "Drive_Alloypot_31",
+      "Drive_Alloypot_32",
+      "Drive_Alloypot_33"
+    ]
+  },
+  {
+    "id": "Stock.FoundryMk1",
+    "job": "Recipe_Alternate_SteelBeam_Molded_C",
+    "checks": 6748,
+    "visible": [
+      "Drive_Alloypot_2",
+      "Drive_Alloypot_3",
+      "Drive_Alloypot_4",
+      "Drive_Alloypot_5",
+      "Drive_Alloypot_6",
+      "Drive_Alloypot_7",
+      "Drive_Alloypot_8",
+      "Drive_Alloypot_9",
+      "Drive_Alloypot_10",
+      "Drive_Alloypot_11",
+      "Drive_Alloypot_12",
+      "Drive_Alloypot_13",
+      "Drive_Alloypot_14",
+      "Drive_Alloypot_15",
+      "Drive_Alloypot_16",
+      "Drive_Alloypot_17",
+      "Drive_Alloypot_18",
+      "Drive_Alloypot_19",
+      "Drive_Alloypot_20",
+      "Drive_Alloypot_21",
+      "Drive_Alloypot_22",
+      "Drive_Alloypot_23",
+      "Drive_Alloypot_24",
+      "Drive_Alloypot_27",
+      "Drive_Alloypot_30",
+      "Drive_Alloypot_31",
+      "Drive_Alloypot_32",
+      "Drive_Alloypot_33"
+    ]
+  },
+  {
+    "id": "Stock.FoundryMk1",
+    "job": "Recipe_Alternate_CopperAlloyIngot_C",
+    "checks": 6748,
+    "visible": [
+      "Drive_Alloypot_2",
+      "Drive_Alloypot_3",
+      "Drive_Alloypot_4",
+      "Drive_Alloypot_5",
+      "Drive_Alloypot_6",
+      "Drive_Alloypot_7",
+      "Drive_Alloypot_8",
+      "Drive_Alloypot_9",
+      "Drive_Alloypot_10",
+      "Drive_Alloypot_11",
+      "Drive_Alloypot_12",
+      "Drive_Alloypot_13",
+      "Drive_Alloypot_14",
+      "Drive_Alloypot_15",
+      "Drive_Alloypot_16",
+      "Drive_Alloypot_17",
+      "Drive_Alloypot_18",
+      "Drive_Alloypot_19",
+      "Drive_Alloypot_20",
+      "Drive_Alloypot_21",
+      "Drive_Alloypot_22",
+      "Drive_Alloypot_23",
+      "Drive_Alloypot_24",
+      "Drive_Alloypot_25",
+      "Drive_Alloypot_30",
+      "Drive_Alloypot_31",
+      "Drive_Alloypot_32",
+      "Drive_Alloypot_33"
+    ]
+  },
+  {
+    "id": "Stock.FoundryMk1",
+    "job": "Recipe_Alternate_CokeSteelIngot_C",
+    "checks": 6748,
+    "visible": [
+      "Drive_Alloypot_2",
+      "Drive_Alloypot_3",
+      "Drive_Alloypot_4",
+      "Drive_Alloypot_5",
+      "Drive_Alloypot_6",
+      "Drive_Alloypot_7",
+      "Drive_Alloypot_8",
+      "Drive_Alloypot_9",
+      "Drive_Alloypot_10",
+      "Drive_Alloypot_11",
+      "Drive_Alloypot_12",
+      "Drive_Alloypot_13",
+      "Drive_Alloypot_14",
+      "Drive_Alloypot_15",
+      "Drive_Alloypot_16",
+      "Drive_Alloypot_17",
+      "Drive_Alloypot_18",
+      "Drive_Alloypot_19",
+      "Drive_Alloypot_20",
+      "Drive_Alloypot_21",
+      "Drive_Alloypot_22",
+      "Drive_Alloypot_23",
+      "Drive_Alloypot_24",
+      "Drive_Alloypot_27",
+      "Drive_Alloypot_30",
+      "Drive_Alloypot_31",
+      "Drive_Alloypot_32",
+      "Drive_Alloypot_33"
+    ]
+  },
+  {
+    "id": "Stock.Blender",
+    "job": "Recipe_NitricAcid_C",
+    "checks": 1205,
+    "visible": [
+      "Drive_Reactor_2",
+      "Drive_Reactor_3",
+      "Drive_Reactor_4",
+      "Drive_Reactor_5",
+      "Drive_Reactor_6"
+    ]
+  },
+  {
+    "id": "Stock.Blender",
+    "job": "Recipe_NonFissileUranium_C",
+    "checks": 1205,
+    "visible": [
+      "Drive_Reactor_2",
+      "Drive_Reactor_3",
+      "Drive_Reactor_4",
+      "Drive_Reactor_5",
+      "Drive_Reactor_6"
+    ]
+  },
+  {
+    "id": "Stock.Blender",
+    "job": "Recipe_SpaceElevatorPart_10_C",
+    "checks": 1205,
+    "visible": [
+      "Drive_Reactor_2",
+      "Drive_Reactor_3",
+      "Drive_Reactor_4",
+      "Drive_Reactor_5",
+      "Drive_Reactor_6"
+    ]
+  },
+  {
+    "id": "Stock.Blender",
+    "job": "Recipe_RocketFuel_C",
+    "checks": 1205,
+    "visible": [
+      "Drive_Reactor_2",
+      "Drive_Reactor_3",
+      "Drive_Reactor_4",
+      "Drive_Reactor_5",
+      "Drive_Reactor_6"
+    ]
+  },
+  {
+    "id": "Stock.Blender",
+    "job": "Recipe_CoolingSystem_C",
+    "checks": 1205,
+    "visible": [
+      "Drive_Reactor_2",
+      "Drive_Reactor_3",
+      "Drive_Reactor_4",
+      "Drive_Reactor_5",
+      "Drive_Reactor_6"
+    ]
+  },
+  {
+    "id": "Stock.Blender",
+    "job": "Recipe_FusedModularFrame_C",
+    "checks": 1205,
+    "visible": [
+      "Drive_Reactor_2",
+      "Drive_Reactor_3",
+      "Drive_Reactor_4",
+      "Drive_Reactor_5",
+      "Drive_Reactor_6"
+    ]
+  },
+  {
+    "id": "Stock.Blender",
+    "job": "Recipe_UraniumCell_C",
+    "checks": 1205,
+    "visible": [
+      "Drive_Reactor_2",
+      "Drive_Reactor_3",
+      "Drive_Reactor_4",
+      "Drive_Reactor_5",
+      "Drive_Reactor_6"
+    ]
+  },
+  {
+    "id": "Stock.Blender",
+    "job": "Recipe_CartridgeChaos_C",
+    "checks": 1205,
+    "visible": [
+      "Drive_Reactor_2",
+      "Drive_Reactor_3",
+      "Drive_Reactor_4",
+      "Drive_Reactor_5",
+      "Drive_Reactor_6"
+    ]
+  },
+  {
+    "id": "Stock.Blender",
+    "job": "Recipe_Battery_C",
+    "checks": 1205,
+    "visible": [
+      "Drive_Reactor_2",
+      "Drive_Reactor_3",
+      "Drive_Reactor_4",
+      "Drive_Reactor_5",
+      "Drive_Reactor_6"
+    ]
+  },
+  {
+    "id": "Stock.Blender",
+    "job": "Recipe_Alternate_Silica_Distilled_C",
+    "checks": 1205,
+    "visible": [
+      "Drive_Reactor_2",
+      "Drive_Reactor_3",
+      "Drive_Reactor_4",
+      "Drive_Reactor_5",
+      "Drive_Reactor_6"
+    ]
+  },
+  {
+    "id": "Stock.Blender",
+    "job": "Recipe_Alternate_TurboBlendFuel_C",
+    "checks": 1205,
+    "visible": [
+      "Drive_Reactor_2",
+      "Drive_Reactor_3",
+      "Drive_Reactor_4",
+      "Drive_Reactor_5",
+      "Drive_Reactor_6"
+    ]
+  },
+  {
+    "id": "Stock.Blender",
+    "job": "Recipe_Alternate_InstantScrap_C",
+    "checks": 1205,
+    "visible": [
+      "Drive_Reactor_2",
+      "Drive_Reactor_3",
+      "Drive_Reactor_4",
+      "Drive_Reactor_5",
+      "Drive_Reactor_6"
+    ]
+  },
+  {
+    "id": "Stock.Blender",
+    "job": "Recipe_Alternate_HeatFusedFrame_C",
+    "checks": 1205,
+    "visible": [
+      "Drive_Reactor_2",
+      "Drive_Reactor_3",
+      "Drive_Reactor_4",
+      "Drive_Reactor_5",
+      "Drive_Reactor_6"
+    ]
+  },
+  {
+    "id": "Stock.Blender",
+    "job": "Recipe_Alternate_FertileUranium_C",
+    "checks": 1205,
+    "visible": [
+      "Drive_Reactor_2",
+      "Drive_Reactor_3",
+      "Drive_Reactor_4",
+      "Drive_Reactor_5",
+      "Drive_Reactor_6"
+    ]
+  },
+  {
+    "id": "Stock.Blender",
+    "job": "Recipe_Alternate_DilutedFuel_C",
+    "checks": 1205,
+    "visible": [
+      "Drive_Reactor_2",
+      "Drive_Reactor_3",
+      "Drive_Reactor_4",
+      "Drive_Reactor_5",
+      "Drive_Reactor_6"
+    ]
+  },
+  {
+    "id": "Stock.Blender",
+    "job": "Recipe_Alternate_CoolingDevice_C",
+    "checks": 1205,
+    "visible": [
+      "Drive_Reactor_2",
+      "Drive_Reactor_3",
+      "Drive_Reactor_4",
+      "Drive_Reactor_5",
+      "Drive_Reactor_6"
+    ]
+  },
+  {
+    "id": "Stock.Blender",
+    "job": "Recipe_Alternate_RocketFuel_Nitro_C",
+    "checks": 1205,
+    "visible": [
+      "Drive_Reactor_2",
+      "Drive_Reactor_3",
+      "Drive_Reactor_4",
+      "Drive_Reactor_5",
+      "Drive_Reactor_6"
+    ]
+  },
+  {
+    "id": "Stock.Packager",
+    "job": "Recipe_PackagedNitricAcid_C",
+    "checks": 1205,
+    "visible": [
+      "Drive_Filler_2",
+      "Drive_Filler_3",
+      "Drive_Filler_4",
+      "Drive_Filler_5",
+      "Drive_Filler_6"
+    ]
+  },
+  {
+    "id": "Stock.Packager",
+    "job": "Recipe_UnpackageNitricAcid_C",
+    "checks": 1205,
+    "visible": [
+      "Drive_Filler_2",
+      "Drive_Filler_3",
+      "Drive_Filler_4",
+      "Drive_Filler_5",
+      "Drive_Filler_6"
+    ]
+  },
+  {
+    "id": "Stock.Packager",
+    "job": "Recipe_PackagedRocketFuel_C",
+    "checks": 1205,
+    "visible": [
+      "Drive_Filler_2",
+      "Drive_Filler_3",
+      "Drive_Filler_4",
+      "Drive_Filler_5",
+      "Drive_Filler_6"
+    ]
+  },
+  {
+    "id": "Stock.Packager",
+    "job": "Recipe_UnpackageRocketFuel_C",
+    "checks": 1205,
+    "visible": [
+      "Drive_Filler_2",
+      "Drive_Filler_3",
+      "Drive_Filler_4",
+      "Drive_Filler_5",
+      "Drive_Filler_6"
+    ]
+  },
+  {
+    "id": "Stock.Packager",
+    "job": "Recipe_PackagedIonizedFuel_C",
+    "checks": 1205,
+    "visible": [
+      "Drive_Filler_2",
+      "Drive_Filler_3",
+      "Drive_Filler_4",
+      "Drive_Filler_5",
+      "Drive_Filler_6"
+    ]
+  },
+  {
+    "id": "Stock.Packager",
+    "job": "Recipe_UnpackageIonizedFuel_C",
+    "checks": 1205,
+    "visible": [
+      "Drive_Filler_2",
+      "Drive_Filler_3",
+      "Drive_Filler_4",
+      "Drive_Filler_5",
+      "Drive_Filler_6"
+    ]
+  },
+  {
+    "id": "Stock.Packager",
+    "job": "Recipe_PackagedNitrogen_C",
+    "checks": 1205,
+    "visible": [
+      "Drive_Filler_2",
+      "Drive_Filler_3",
+      "Drive_Filler_4",
+      "Drive_Filler_5",
+      "Drive_Filler_6"
+    ]
+  },
+  {
+    "id": "Stock.Packager",
+    "job": "Recipe_UnpackageNitrogen_C",
+    "checks": 1205,
+    "visible": [
+      "Drive_Filler_2",
+      "Drive_Filler_3",
+      "Drive_Filler_4",
+      "Drive_Filler_5",
+      "Drive_Filler_6"
+    ]
+  },
+  {
+    "id": "Stock.Packager",
+    "job": "Recipe_PackagedAlumina_C",
+    "checks": 1205,
+    "visible": [
+      "Drive_Filler_2",
+      "Drive_Filler_3",
+      "Drive_Filler_4",
+      "Drive_Filler_5",
+      "Drive_Filler_6"
+    ]
+  },
+  {
+    "id": "Stock.Packager",
+    "job": "Recipe_UnpackageAlumina_C",
+    "checks": 1205,
+    "visible": [
+      "Drive_Filler_2",
+      "Drive_Filler_3",
+      "Drive_Filler_4",
+      "Drive_Filler_5",
+      "Drive_Filler_6"
+    ]
+  },
+  {
+    "id": "Stock.Packager",
+    "job": "Recipe_Fuel_C",
+    "checks": 1205,
+    "visible": [
+      "Drive_Filler_2",
+      "Drive_Filler_3",
+      "Drive_Filler_4",
+      "Drive_Filler_5",
+      "Drive_Filler_6"
+    ]
+  },
+  {
+    "id": "Stock.Packager",
+    "job": "Recipe_PackagedTurboFuel_C",
+    "checks": 1205,
+    "visible": [
+      "Drive_Filler_2",
+      "Drive_Filler_3",
+      "Drive_Filler_4",
+      "Drive_Filler_5",
+      "Drive_Filler_6"
+    ]
+  },
+  {
+    "id": "Stock.Packager",
+    "job": "Recipe_UnpackageFuel_C",
+    "checks": 1205,
+    "visible": [
+      "Drive_Filler_2",
+      "Drive_Filler_3",
+      "Drive_Filler_4",
+      "Drive_Filler_5",
+      "Drive_Filler_6"
+    ]
+  },
+  {
+    "id": "Stock.Packager",
+    "job": "Recipe_UnpackageTurboFuel_C",
+    "checks": 1205,
+    "visible": [
+      "Drive_Filler_2",
+      "Drive_Filler_3",
+      "Drive_Filler_4",
+      "Drive_Filler_5",
+      "Drive_Filler_6"
+    ]
+  },
+  {
+    "id": "Stock.Packager",
+    "job": "Recipe_PackagedBiofuel_C",
+    "checks": 1205,
+    "visible": [
+      "Drive_Filler_2",
+      "Drive_Filler_3",
+      "Drive_Filler_4",
+      "Drive_Filler_5",
+      "Drive_Filler_6"
+    ]
+  },
+  {
+    "id": "Stock.Packager",
+    "job": "Recipe_UnpackageBioFuel_C",
+    "checks": 1205,
+    "visible": [
+      "Drive_Filler_2",
+      "Drive_Filler_3",
+      "Drive_Filler_4",
+      "Drive_Filler_5",
+      "Drive_Filler_6"
+    ]
+  },
+  {
+    "id": "Stock.Packager",
+    "job": "Recipe_PackagedCrudeOil_C",
+    "checks": 1205,
+    "visible": [
+      "Drive_Filler_2",
+      "Drive_Filler_3",
+      "Drive_Filler_4",
+      "Drive_Filler_5",
+      "Drive_Filler_6"
+    ]
+  },
+  {
+    "id": "Stock.Packager",
+    "job": "Recipe_UnpackageOil_C",
+    "checks": 1205,
+    "visible": [
+      "Drive_Filler_2",
+      "Drive_Filler_3",
+      "Drive_Filler_4",
+      "Drive_Filler_5",
+      "Drive_Filler_6"
+    ]
+  },
+  {
+    "id": "Stock.Packager",
+    "job": "Recipe_PackagedOilResidue_C",
+    "checks": 1205,
+    "visible": [
+      "Drive_Filler_2",
+      "Drive_Filler_3",
+      "Drive_Filler_4",
+      "Drive_Filler_5",
+      "Drive_Filler_6"
+    ]
+  },
+  {
+    "id": "Stock.Packager",
+    "job": "Recipe_UnpackageOilResidue_C",
+    "checks": 1205,
+    "visible": [
+      "Drive_Filler_2",
+      "Drive_Filler_3",
+      "Drive_Filler_4",
+      "Drive_Filler_5",
+      "Drive_Filler_6"
+    ]
+  },
+  {
+    "id": "Stock.Packager",
+    "job": "Recipe_PackagedWater_C",
+    "checks": 1205,
+    "visible": [
+      "Drive_Filler_2",
+      "Drive_Filler_3",
+      "Drive_Filler_4",
+      "Drive_Filler_5",
+      "Drive_Filler_6"
+    ]
+  },
+  {
+    "id": "Stock.Packager",
+    "job": "Recipe_UnpackageWater_C",
+    "checks": 1205,
+    "visible": [
+      "Drive_Filler_2",
+      "Drive_Filler_3",
+      "Drive_Filler_4",
+      "Drive_Filler_5",
+      "Drive_Filler_6"
+    ]
+  },
+  {
+    "id": "Stock.Packager",
+    "job": "Recipe_PackagedSulfuricAcid_C",
+    "checks": 1205,
+    "visible": [
+      "Drive_Filler_2",
+      "Drive_Filler_3",
+      "Drive_Filler_4",
+      "Drive_Filler_5",
+      "Drive_Filler_6"
+    ]
+  },
+  {
+    "id": "Stock.Packager",
+    "job": "Recipe_UnpackageSulfuricAcid_C",
+    "checks": 1205,
+    "visible": [
+      "Drive_Filler_2",
+      "Drive_Filler_3",
+      "Drive_Filler_4",
+      "Drive_Filler_5",
+      "Drive_Filler_6"
+    ]
+  },
+  {
+    "id": "Stock.HadronCollider",
+    "job": "Recipe_Plutonium_C",
+    "checks": 2169,
+    "visible": [
+      "Drive_Accelerator_2",
+      "Drive_Accelerator_3",
+      "Drive_Accelerator_4",
+      "Drive_Accelerator_5",
+      "Drive_Accelerator_6",
+      "Drive_Accelerator_7",
+      "Drive_Accelerator_8",
+      "Drive_Accelerator_9",
+      "Drive_Accelerator_10"
+    ]
+  },
+  {
+    "id": "Stock.HadronCollider",
+    "job": "Recipe_SpaceElevatorPart_9_C",
+    "checks": 2169,
+    "visible": [
+      "Drive_Accelerator_2",
+      "Drive_Accelerator_3",
+      "Drive_Accelerator_4",
+      "Drive_Accelerator_5",
+      "Drive_Accelerator_6",
+      "Drive_Accelerator_7",
+      "Drive_Accelerator_8",
+      "Drive_Accelerator_9",
+      "Drive_Accelerator_10"
+    ]
+  },
+  {
+    "id": "Stock.HadronCollider",
+    "job": "Recipe_Diamond_C",
+    "checks": 2169,
+    "visible": [
+      "Drive_Accelerator_2",
+      "Drive_Accelerator_3",
+      "Drive_Accelerator_4",
+      "Drive_Accelerator_5",
+      "Drive_Accelerator_6",
+      "Drive_Accelerator_7",
+      "Drive_Accelerator_8",
+      "Drive_Accelerator_9",
+      "Drive_Accelerator_10"
+    ]
+  },
+  {
+    "id": "Stock.HadronCollider",
+    "job": "Recipe_DarkMatter_C",
+    "checks": 2169,
+    "visible": [
+      "Drive_Accelerator_2",
+      "Drive_Accelerator_3",
+      "Drive_Accelerator_4",
+      "Drive_Accelerator_5",
+      "Drive_Accelerator_6",
+      "Drive_Accelerator_7",
+      "Drive_Accelerator_8",
+      "Drive_Accelerator_9",
+      "Drive_Accelerator_10"
+    ]
+  },
+  {
+    "id": "Stock.HadronCollider",
+    "job": "Recipe_Ficsonium_C",
+    "checks": 2169,
+    "visible": [
+      "Drive_Accelerator_2",
+      "Drive_Accelerator_3",
+      "Drive_Accelerator_4",
+      "Drive_Accelerator_5",
+      "Drive_Accelerator_6",
+      "Drive_Accelerator_7",
+      "Drive_Accelerator_8",
+      "Drive_Accelerator_9",
+      "Drive_Accelerator_10"
+    ]
+  },
+  {
+    "id": "Stock.HadronCollider",
+    "job": "Recipe_Alternate_InstantPlutoniumCell_C",
+    "checks": 2169,
+    "visible": [
+      "Drive_Accelerator_2",
+      "Drive_Accelerator_3",
+      "Drive_Accelerator_4",
+      "Drive_Accelerator_5",
+      "Drive_Accelerator_6",
+      "Drive_Accelerator_7",
+      "Drive_Accelerator_8",
+      "Drive_Accelerator_9",
+      "Drive_Accelerator_10"
+    ]
+  },
+  {
+    "id": "Stock.HadronCollider",
+    "job": "Recipe_Alternate_Diamond_Turbo_C",
+    "checks": 2169,
+    "visible": [
+      "Drive_Accelerator_2",
+      "Drive_Accelerator_3",
+      "Drive_Accelerator_4",
+      "Drive_Accelerator_5",
+      "Drive_Accelerator_6",
+      "Drive_Accelerator_7",
+      "Drive_Accelerator_8",
+      "Drive_Accelerator_9",
+      "Drive_Accelerator_10"
+    ]
+  },
+  {
+    "id": "Stock.HadronCollider",
+    "job": "Recipe_Alternate_Diamond_Petroleum_C",
+    "checks": 2169,
+    "visible": [
+      "Drive_Accelerator_2",
+      "Drive_Accelerator_3",
+      "Drive_Accelerator_4",
+      "Drive_Accelerator_5",
+      "Drive_Accelerator_6",
+      "Drive_Accelerator_7",
+      "Drive_Accelerator_8",
+      "Drive_Accelerator_9",
+      "Drive_Accelerator_10"
+    ]
+  },
+  {
+    "id": "Stock.HadronCollider",
+    "job": "Recipe_Alternate_Diamond_OilBased_C",
+    "checks": 2169,
+    "visible": [
+      "Drive_Accelerator_2",
+      "Drive_Accelerator_3",
+      "Drive_Accelerator_4",
+      "Drive_Accelerator_5",
+      "Drive_Accelerator_6",
+      "Drive_Accelerator_7",
+      "Drive_Accelerator_8",
+      "Drive_Accelerator_9",
+      "Drive_Accelerator_10"
+    ]
+  },
+  {
+    "id": "Stock.HadronCollider",
+    "job": "Recipe_Alternate_Diamond_Cloudy_C",
+    "checks": 2169,
+    "visible": [
+      "Drive_Accelerator_2",
+      "Drive_Accelerator_3",
+      "Drive_Accelerator_4",
+      "Drive_Accelerator_5",
+      "Drive_Accelerator_6",
+      "Drive_Accelerator_7",
+      "Drive_Accelerator_8",
+      "Drive_Accelerator_9",
+      "Drive_Accelerator_10"
+    ]
+  },
+  {
+    "id": "Stock.HadronCollider",
+    "job": "Recipe_Alternate_DarkMatter_Trap_C",
+    "checks": 2169,
+    "visible": [
+      "Drive_Accelerator_2",
+      "Drive_Accelerator_3",
+      "Drive_Accelerator_4",
+      "Drive_Accelerator_5",
+      "Drive_Accelerator_6",
+      "Drive_Accelerator_7",
+      "Drive_Accelerator_8",
+      "Drive_Accelerator_9",
+      "Drive_Accelerator_10"
+    ]
+  },
+  {
+    "id": "Stock.HadronCollider",
+    "job": "Recipe_Alternate_DarkMatter_Crystallization_C",
+    "checks": 2169,
+    "visible": [
+      "Drive_Accelerator_2",
+      "Drive_Accelerator_3",
+      "Drive_Accelerator_4",
+      "Drive_Accelerator_5",
+      "Drive_Accelerator_6",
+      "Drive_Accelerator_7",
+      "Drive_Accelerator_8",
+      "Drive_Accelerator_9",
+      "Drive_Accelerator_10"
+    ]
+  },
+  {
+    "id": "Stock.Converter",
+    "job": "Recipe_TimeCrystal_C",
+    "checks": 2410,
+    "visible": [
+      "Drive_Transmuter_2",
+      "Drive_Transmuter_3",
+      "Drive_Transmuter_4",
+      "Drive_Transmuter_5",
+      "Drive_Transmuter_6",
+      "Drive_Transmuter_7",
+      "Drive_Transmuter_8",
+      "Drive_Transmuter_9",
+      "Drive_Transmuter_10",
+      "Drive_Transmuter_11"
+    ]
+  },
+  {
+    "id": "Stock.Converter",
+    "job": "Recipe_Coal_Iron_C",
+    "checks": 2410,
+    "visible": [
+      "Drive_Transmuter_2",
+      "Drive_Transmuter_3",
+      "Drive_Transmuter_4",
+      "Drive_Transmuter_5",
+      "Drive_Transmuter_6",
+      "Drive_Transmuter_7",
+      "Drive_Transmuter_8",
+      "Drive_Transmuter_9",
+      "Drive_Transmuter_10",
+      "Drive_Transmuter_11"
+    ]
+  },
+  {
+    "id": "Stock.Converter",
+    "job": "Recipe_Coal_Limestone_C",
+    "checks": 2410,
+    "visible": [
+      "Drive_Transmuter_2",
+      "Drive_Transmuter_3",
+      "Drive_Transmuter_4",
+      "Drive_Transmuter_5",
+      "Drive_Transmuter_6",
+      "Drive_Transmuter_7",
+      "Drive_Transmuter_8",
+      "Drive_Transmuter_9",
+      "Drive_Transmuter_10",
+      "Drive_Transmuter_11"
+    ]
+  },
+  {
+    "id": "Stock.Converter",
+    "job": "Recipe_Copper_Quartz_C",
+    "checks": 2410,
+    "visible": [
+      "Drive_Transmuter_2",
+      "Drive_Transmuter_3",
+      "Drive_Transmuter_4",
+      "Drive_Transmuter_5",
+      "Drive_Transmuter_6",
+      "Drive_Transmuter_7",
+      "Drive_Transmuter_8",
+      "Drive_Transmuter_9",
+      "Drive_Transmuter_10",
+      "Drive_Transmuter_11"
+    ]
+  },
+  {
+    "id": "Stock.Converter",
+    "job": "Recipe_Iron_Limestone_C",
+    "checks": 2410,
+    "visible": [
+      "Drive_Transmuter_2",
+      "Drive_Transmuter_3",
+      "Drive_Transmuter_4",
+      "Drive_Transmuter_5",
+      "Drive_Transmuter_6",
+      "Drive_Transmuter_7",
+      "Drive_Transmuter_8",
+      "Drive_Transmuter_9",
+      "Drive_Transmuter_10",
+      "Drive_Transmuter_11"
+    ]
+  },
+  {
+    "id": "Stock.Converter",
+    "job": "Recipe_Quartz_Coal_C",
+    "checks": 2410,
+    "visible": [
+      "Drive_Transmuter_2",
+      "Drive_Transmuter_3",
+      "Drive_Transmuter_4",
+      "Drive_Transmuter_5",
+      "Drive_Transmuter_6",
+      "Drive_Transmuter_7",
+      "Drive_Transmuter_8",
+      "Drive_Transmuter_9",
+      "Drive_Transmuter_10",
+      "Drive_Transmuter_11"
+    ]
+  },
+  {
+    "id": "Stock.Converter",
+    "job": "Recipe_FicsiteIngot_Iron_C",
+    "checks": 2410,
+    "visible": [
+      "Drive_Transmuter_2",
+      "Drive_Transmuter_3",
+      "Drive_Transmuter_4",
+      "Drive_Transmuter_5",
+      "Drive_Transmuter_6",
+      "Drive_Transmuter_7",
+      "Drive_Transmuter_8",
+      "Drive_Transmuter_9",
+      "Drive_Transmuter_10",
+      "Drive_Transmuter_11"
+    ]
+  },
+  {
+    "id": "Stock.Converter",
+    "job": "Recipe_FicsiteIngot_AL_C",
+    "checks": 2410,
+    "visible": [
+      "Drive_Transmuter_2",
+      "Drive_Transmuter_3",
+      "Drive_Transmuter_4",
+      "Drive_Transmuter_5",
+      "Drive_Transmuter_6",
+      "Drive_Transmuter_7",
+      "Drive_Transmuter_8",
+      "Drive_Transmuter_9",
+      "Drive_Transmuter_10",
+      "Drive_Transmuter_11"
+    ]
+  },
+  {
+    "id": "Stock.Converter",
+    "job": "Recipe_FicsiteIngot_CAT_C",
+    "checks": 2410,
+    "visible": [
+      "Drive_Transmuter_2",
+      "Drive_Transmuter_3",
+      "Drive_Transmuter_4",
+      "Drive_Transmuter_5",
+      "Drive_Transmuter_6",
+      "Drive_Transmuter_7",
+      "Drive_Transmuter_8",
+      "Drive_Transmuter_9",
+      "Drive_Transmuter_10",
+      "Drive_Transmuter_11"
+    ]
+  },
+  {
+    "id": "Stock.Converter",
+    "job": "Recipe_Bauxite_Copper_C",
+    "checks": 2410,
+    "visible": [
+      "Drive_Transmuter_2",
+      "Drive_Transmuter_3",
+      "Drive_Transmuter_4",
+      "Drive_Transmuter_5",
+      "Drive_Transmuter_6",
+      "Drive_Transmuter_7",
+      "Drive_Transmuter_8",
+      "Drive_Transmuter_9",
+      "Drive_Transmuter_10",
+      "Drive_Transmuter_11"
+    ]
+  },
+  {
+    "id": "Stock.Converter",
+    "job": "Recipe_Nitrogen_Bauxite_C",
+    "checks": 2410,
+    "visible": [
+      "Drive_Transmuter_2",
+      "Drive_Transmuter_3",
+      "Drive_Transmuter_4",
+      "Drive_Transmuter_5",
+      "Drive_Transmuter_6",
+      "Drive_Transmuter_7",
+      "Drive_Transmuter_8",
+      "Drive_Transmuter_9",
+      "Drive_Transmuter_10",
+      "Drive_Transmuter_11"
+    ]
+  },
+  {
+    "id": "Stock.Converter",
+    "job": "Recipe_Quartz_Bauxite_C",
+    "checks": 2410,
+    "visible": [
+      "Drive_Transmuter_2",
+      "Drive_Transmuter_3",
+      "Drive_Transmuter_4",
+      "Drive_Transmuter_5",
+      "Drive_Transmuter_6",
+      "Drive_Transmuter_7",
+      "Drive_Transmuter_8",
+      "Drive_Transmuter_9",
+      "Drive_Transmuter_10",
+      "Drive_Transmuter_11"
+    ]
+  },
+  {
+    "id": "Stock.Converter",
+    "job": "Recipe_Caterium_Copper_C",
+    "checks": 2410,
+    "visible": [
+      "Drive_Transmuter_2",
+      "Drive_Transmuter_3",
+      "Drive_Transmuter_4",
+      "Drive_Transmuter_5",
+      "Drive_Transmuter_6",
+      "Drive_Transmuter_7",
+      "Drive_Transmuter_8",
+      "Drive_Transmuter_9",
+      "Drive_Transmuter_10",
+      "Drive_Transmuter_11"
+    ]
+  },
+  {
+    "id": "Stock.Converter",
+    "job": "Recipe_Caterium_Quartz_C",
+    "checks": 2410,
+    "visible": [
+      "Drive_Transmuter_2",
+      "Drive_Transmuter_3",
+      "Drive_Transmuter_4",
+      "Drive_Transmuter_5",
+      "Drive_Transmuter_6",
+      "Drive_Transmuter_7",
+      "Drive_Transmuter_8",
+      "Drive_Transmuter_9",
+      "Drive_Transmuter_10",
+      "Drive_Transmuter_11"
+    ]
+  },
+  {
+    "id": "Stock.Converter",
+    "job": "Recipe_Nitrogen_Caterium_C",
+    "checks": 2410,
+    "visible": [
+      "Drive_Transmuter_2",
+      "Drive_Transmuter_3",
+      "Drive_Transmuter_4",
+      "Drive_Transmuter_5",
+      "Drive_Transmuter_6",
+      "Drive_Transmuter_7",
+      "Drive_Transmuter_8",
+      "Drive_Transmuter_9",
+      "Drive_Transmuter_10",
+      "Drive_Transmuter_11"
+    ]
+  },
+  {
+    "id": "Stock.Converter",
+    "job": "Recipe_Bauxite_Caterium_C",
+    "checks": 2410,
+    "visible": [
+      "Drive_Transmuter_2",
+      "Drive_Transmuter_3",
+      "Drive_Transmuter_4",
+      "Drive_Transmuter_5",
+      "Drive_Transmuter_6",
+      "Drive_Transmuter_7",
+      "Drive_Transmuter_8",
+      "Drive_Transmuter_9",
+      "Drive_Transmuter_10",
+      "Drive_Transmuter_11"
+    ]
+  },
+  {
+    "id": "Stock.Converter",
+    "job": "Recipe_Copper_Sulfur_C",
+    "checks": 2410,
+    "visible": [
+      "Drive_Transmuter_2",
+      "Drive_Transmuter_3",
+      "Drive_Transmuter_4",
+      "Drive_Transmuter_5",
+      "Drive_Transmuter_6",
+      "Drive_Transmuter_7",
+      "Drive_Transmuter_8",
+      "Drive_Transmuter_9",
+      "Drive_Transmuter_10",
+      "Drive_Transmuter_11"
+    ]
+  },
+  {
+    "id": "Stock.Converter",
+    "job": "Recipe_Limestone_Sulfur_C",
+    "checks": 2410,
+    "visible": [
+      "Drive_Transmuter_2",
+      "Drive_Transmuter_3",
+      "Drive_Transmuter_4",
+      "Drive_Transmuter_5",
+      "Drive_Transmuter_6",
+      "Drive_Transmuter_7",
+      "Drive_Transmuter_8",
+      "Drive_Transmuter_9",
+      "Drive_Transmuter_10",
+      "Drive_Transmuter_11"
+    ]
+  },
+  {
+    "id": "Stock.Converter",
+    "job": "Recipe_Sulfur_Coal_C",
+    "checks": 2410,
+    "visible": [
+      "Drive_Transmuter_2",
+      "Drive_Transmuter_3",
+      "Drive_Transmuter_4",
+      "Drive_Transmuter_5",
+      "Drive_Transmuter_6",
+      "Drive_Transmuter_7",
+      "Drive_Transmuter_8",
+      "Drive_Transmuter_9",
+      "Drive_Transmuter_10",
+      "Drive_Transmuter_11"
+    ]
+  },
+  {
+    "id": "Stock.Converter",
+    "job": "Recipe_Sulfur_Iron_C",
+    "checks": 2410,
+    "visible": [
+      "Drive_Transmuter_2",
+      "Drive_Transmuter_3",
+      "Drive_Transmuter_4",
+      "Drive_Transmuter_5",
+      "Drive_Transmuter_6",
+      "Drive_Transmuter_7",
+      "Drive_Transmuter_8",
+      "Drive_Transmuter_9",
+      "Drive_Transmuter_10",
+      "Drive_Transmuter_11"
+    ]
+  },
+  {
+    "id": "Stock.Converter",
+    "job": "Recipe_Uranium_Bauxite_C",
+    "checks": 2410,
+    "visible": [
+      "Drive_Transmuter_2",
+      "Drive_Transmuter_3",
+      "Drive_Transmuter_4",
+      "Drive_Transmuter_5",
+      "Drive_Transmuter_6",
+      "Drive_Transmuter_7",
+      "Drive_Transmuter_8",
+      "Drive_Transmuter_9",
+      "Drive_Transmuter_10",
+      "Drive_Transmuter_11"
+    ]
+  },
+  {
+    "id": "Stock.Converter",
+    "job": "Recipe_DarkEnergy_C",
+    "checks": 2410,
+    "visible": [
+      "Drive_Transmuter_2",
+      "Drive_Transmuter_3",
+      "Drive_Transmuter_4",
+      "Drive_Transmuter_5",
+      "Drive_Transmuter_6",
+      "Drive_Transmuter_7",
+      "Drive_Transmuter_8",
+      "Drive_Transmuter_9",
+      "Drive_Transmuter_10",
+      "Drive_Transmuter_11"
+    ]
+  },
+  {
+    "id": "Stock.Converter",
+    "job": "Recipe_QuantumEnergy_C",
+    "checks": 2410,
+    "visible": [
+      "Drive_Transmuter_2",
+      "Drive_Transmuter_3",
+      "Drive_Transmuter_4",
+      "Drive_Transmuter_5",
+      "Drive_Transmuter_6",
+      "Drive_Transmuter_7",
+      "Drive_Transmuter_8",
+      "Drive_Transmuter_9",
+      "Drive_Transmuter_10",
+      "Drive_Transmuter_11"
+    ]
+  },
+  {
+    "id": "Stock.Converter",
+    "job": "Recipe_Alternate_IonizedFuel_Dark_C",
+    "checks": 2410,
+    "visible": [
+      "Drive_Transmuter_2",
+      "Drive_Transmuter_3",
+      "Drive_Transmuter_4",
+      "Drive_Transmuter_5",
+      "Drive_Transmuter_6",
+      "Drive_Transmuter_7",
+      "Drive_Transmuter_8",
+      "Drive_Transmuter_9",
+      "Drive_Transmuter_10",
+      "Drive_Transmuter_11"
+    ]
+  },
+  {
+    "id": "Stock.Converter",
+    "job": "Recipe_Alternate_Diamond_Pink_C",
+    "checks": 2410,
+    "visible": [
+      "Drive_Transmuter_2",
+      "Drive_Transmuter_3",
+      "Drive_Transmuter_4",
+      "Drive_Transmuter_5",
+      "Drive_Transmuter_6",
+      "Drive_Transmuter_7",
+      "Drive_Transmuter_8",
+      "Drive_Transmuter_9",
+      "Drive_Transmuter_10",
+      "Drive_Transmuter_11"
+    ]
+  },
+  {
+    "id": "Stock.QuantumEncoder",
+    "job": "Recipe_SyntheticPowerShard_C",
+    "checks": 3856,
+    "visible": [
+      "Drive_Imprinter_2",
+      "Drive_Imprinter_3",
+      "Drive_Imprinter_4",
+      "Drive_Imprinter_5",
+      "Drive_Imprinter_6",
+      "Drive_Imprinter_7",
+      "Drive_Imprinter_8",
+      "Drive_Imprinter_9",
+      "Drive_Imprinter_10",
+      "Drive_Imprinter_11",
+      "Drive_Imprinter_12",
+      "Drive_Imprinter_13",
+      "Drive_Imprinter_14",
+      "Drive_Imprinter_15",
+      "Drive_Imprinter_16",
+      "Drive_Imprinter_17"
+    ]
+  },
+  {
+    "id": "Stock.QuantumEncoder",
+    "job": "Recipe_SuperpositionOscillator_C",
+    "checks": 3856,
+    "visible": [
+      "Drive_Imprinter_2",
+      "Drive_Imprinter_3",
+      "Drive_Imprinter_4",
+      "Drive_Imprinter_5",
+      "Drive_Imprinter_6",
+      "Drive_Imprinter_7",
+      "Drive_Imprinter_8",
+      "Drive_Imprinter_9",
+      "Drive_Imprinter_10",
+      "Drive_Imprinter_11",
+      "Drive_Imprinter_12",
+      "Drive_Imprinter_13",
+      "Drive_Imprinter_14",
+      "Drive_Imprinter_15",
+      "Drive_Imprinter_16",
+      "Drive_Imprinter_17"
+    ]
+  },
+  {
+    "id": "Stock.QuantumEncoder",
+    "job": "Recipe_TemporalProcessor_C",
+    "checks": 3856,
+    "visible": [
+      "Drive_Imprinter_2",
+      "Drive_Imprinter_3",
+      "Drive_Imprinter_4",
+      "Drive_Imprinter_5",
+      "Drive_Imprinter_6",
+      "Drive_Imprinter_7",
+      "Drive_Imprinter_8",
+      "Drive_Imprinter_9",
+      "Drive_Imprinter_10",
+      "Drive_Imprinter_11",
+      "Drive_Imprinter_12",
+      "Drive_Imprinter_13",
+      "Drive_Imprinter_14",
+      "Drive_Imprinter_15",
+      "Drive_Imprinter_16",
+      "Drive_Imprinter_17"
+    ]
+  },
+  {
+    "id": "Stock.QuantumEncoder",
+    "job": "Recipe_SpaceElevatorPart_12_C",
+    "checks": 3856,
+    "visible": [
+      "Drive_Imprinter_2",
+      "Drive_Imprinter_3",
+      "Drive_Imprinter_4",
+      "Drive_Imprinter_5",
+      "Drive_Imprinter_6",
+      "Drive_Imprinter_7",
+      "Drive_Imprinter_8",
+      "Drive_Imprinter_9",
+      "Drive_Imprinter_10",
+      "Drive_Imprinter_11",
+      "Drive_Imprinter_12",
+      "Drive_Imprinter_13",
+      "Drive_Imprinter_14",
+      "Drive_Imprinter_15",
+      "Drive_Imprinter_16",
+      "Drive_Imprinter_17"
+    ]
+  },
+  {
+    "id": "Stock.QuantumEncoder",
+    "job": "Recipe_AlienPowerFuel_C",
+    "checks": 3856,
+    "visible": [
+      "Drive_Imprinter_2",
+      "Drive_Imprinter_3",
+      "Drive_Imprinter_4",
+      "Drive_Imprinter_5",
+      "Drive_Imprinter_6",
+      "Drive_Imprinter_7",
+      "Drive_Imprinter_8",
+      "Drive_Imprinter_9",
+      "Drive_Imprinter_10",
+      "Drive_Imprinter_11",
+      "Drive_Imprinter_12",
+      "Drive_Imprinter_13",
+      "Drive_Imprinter_14",
+      "Drive_Imprinter_15",
+      "Drive_Imprinter_16",
+      "Drive_Imprinter_17"
+    ]
+  },
+  {
+    "id": "Stock.QuantumEncoder",
+    "job": "Recipe_FicsoniumFuelRod_C",
+    "checks": 3856,
+    "visible": [
+      "Drive_Imprinter_2",
+      "Drive_Imprinter_3",
+      "Drive_Imprinter_4",
+      "Drive_Imprinter_5",
+      "Drive_Imprinter_6",
+      "Drive_Imprinter_7",
+      "Drive_Imprinter_8",
+      "Drive_Imprinter_9",
+      "Drive_Imprinter_10",
+      "Drive_Imprinter_11",
+      "Drive_Imprinter_12",
+      "Drive_Imprinter_13",
+      "Drive_Imprinter_14",
+      "Drive_Imprinter_15",
+      "Drive_Imprinter_16",
+      "Drive_Imprinter_17"
+    ]
+  },
+  {
+    "id": "Stock.OilRefinery",
+    "job": "Recipe_ResidualFuel_C",
+    "checks": 2410,
+    "visible": [
+      "Feed0_DPSlagGranulator_2",
+      "Goods0_DPSlagGranulator_3",
+      "Sight0_DPSlagGranulator_4",
+      "Sight1_DPSlagGranulator_5",
+      "Drive_DPSlagGranulator_6",
+      "Sight0_DPSlagGranulator_7",
+      "Sight1_DPSlagGranulator_8",
+      "Drive_DPSlagGranulator_9",
+      "Drive_DPSlagGranulator_10",
+      "Drive_DPSlagGranulator_11"
+    ]
+  },
+  {
+    "id": "Stock.OilRefinery",
+    "job": "Recipe_Plastic_C",
+    "checks": 2410,
+    "visible": [
+      "Feed0_DPSlagGranulator_2",
+      "Goods0_DPSlagGranulator_3",
+      "Sight0_DPSlagGranulator_4",
+      "Sight1_DPSlagGranulator_5",
+      "Drive_DPSlagGranulator_6",
+      "Sight0_DPSlagGranulator_7",
+      "Sight1_DPSlagGranulator_8",
+      "Drive_DPSlagGranulator_9",
+      "Drive_DPSlagGranulator_10",
+      "Drive_DPSlagGranulator_11"
+    ]
+  },
+  {
+    "id": "Stock.OilRefinery",
+    "job": "Recipe_Rubber_C",
+    "checks": 2410,
+    "visible": [
+      "Feed0_DPSlagGranulator_2",
+      "Goods0_DPSlagGranulator_3",
+      "Sight0_DPSlagGranulator_4",
+      "Sight1_DPSlagGranulator_5",
+      "Drive_DPSlagGranulator_6",
+      "Sight0_DPSlagGranulator_7",
+      "Sight1_DPSlagGranulator_8",
+      "Drive_DPSlagGranulator_9",
+      "Drive_DPSlagGranulator_10",
+      "Drive_DPSlagGranulator_11"
+    ]
+  },
+  {
+    "id": "Stock.OilRefinery",
+    "job": "Recipe_ResidualRubber_C",
+    "checks": 2410,
+    "visible": [
+      "Feed0_DPSlagGranulator_2",
+      "Goods0_DPSlagGranulator_3",
+      "Sight0_DPSlagGranulator_4",
+      "Sight1_DPSlagGranulator_5",
+      "Drive_DPSlagGranulator_6",
+      "Sight0_DPSlagGranulator_7",
+      "Sight1_DPSlagGranulator_8",
+      "Drive_DPSlagGranulator_9",
+      "Drive_DPSlagGranulator_10",
+      "Drive_DPSlagGranulator_11"
+    ]
+  },
+  {
+    "id": "Stock.OilRefinery",
+    "job": "Recipe_LiquidFuel_C",
+    "checks": 2410,
+    "visible": [
+      "Feed0_DPSlagGranulator_2",
+      "Goods0_DPSlagGranulator_3",
+      "Sight0_DPSlagGranulator_4",
+      "Sight1_DPSlagGranulator_5",
+      "Drive_DPSlagGranulator_6",
+      "Sight0_DPSlagGranulator_7",
+      "Sight1_DPSlagGranulator_8",
+      "Drive_DPSlagGranulator_9",
+      "Drive_DPSlagGranulator_10",
+      "Drive_DPSlagGranulator_11"
+    ]
+  },
+  {
+    "id": "Stock.OilRefinery",
+    "job": "Recipe_ResidualPlastic_C",
+    "checks": 2410,
+    "visible": [
+      "Feed0_DPSlagGranulator_2",
+      "Goods0_DPSlagGranulator_3",
+      "Sight0_DPSlagGranulator_4",
+      "Sight1_DPSlagGranulator_5",
+      "Drive_DPSlagGranulator_6",
+      "Sight0_DPSlagGranulator_7",
+      "Sight1_DPSlagGranulator_8",
+      "Drive_DPSlagGranulator_9",
+      "Drive_DPSlagGranulator_10",
+      "Drive_DPSlagGranulator_11"
+    ]
+  },
+  {
+    "id": "Stock.OilRefinery",
+    "job": "Recipe_PetroleumCoke_C",
+    "checks": 2410,
+    "visible": [
+      "Feed0_DPSlagGranulator_2",
+      "Goods0_DPSlagGranulator_3",
+      "Sight0_DPSlagGranulator_4",
+      "Sight1_DPSlagGranulator_5",
+      "Drive_DPSlagGranulator_6",
+      "Sight0_DPSlagGranulator_7",
+      "Sight1_DPSlagGranulator_8",
+      "Drive_DPSlagGranulator_9",
+      "Drive_DPSlagGranulator_10",
+      "Drive_DPSlagGranulator_11"
+    ]
+  },
+  {
+    "id": "Stock.OilRefinery",
+    "job": "Recipe_IonizedFuel_C",
+    "checks": 2410,
+    "visible": [
+      "Feed0_DPSlagGranulator_2",
+      "Goods0_DPSlagGranulator_3",
+      "Sight0_DPSlagGranulator_4",
+      "Sight1_DPSlagGranulator_5",
+      "Drive_DPSlagGranulator_6",
+      "Sight0_DPSlagGranulator_7",
+      "Sight1_DPSlagGranulator_8",
+      "Drive_DPSlagGranulator_9",
+      "Drive_DPSlagGranulator_10",
+      "Drive_DPSlagGranulator_11"
+    ]
+  },
+  {
+    "id": "Stock.OilRefinery",
+    "job": "Recipe_AluminaSolution_C",
+    "checks": 2410,
+    "visible": [
+      "Feed0_DPSlagGranulator_2",
+      "Goods0_DPSlagGranulator_3",
+      "Sight0_DPSlagGranulator_4",
+      "Sight1_DPSlagGranulator_5",
+      "Drive_DPSlagGranulator_6",
+      "Sight0_DPSlagGranulator_7",
+      "Sight1_DPSlagGranulator_8",
+      "Drive_DPSlagGranulator_9",
+      "Drive_DPSlagGranulator_10",
+      "Drive_DPSlagGranulator_11"
+    ]
+  },
+  {
+    "id": "Stock.OilRefinery",
+    "job": "Recipe_AluminumScrap_C",
+    "checks": 2410,
+    "visible": [
+      "Feed0_DPSlagGranulator_2",
+      "Goods0_DPSlagGranulator_3",
+      "Sight0_DPSlagGranulator_4",
+      "Sight1_DPSlagGranulator_5",
+      "Drive_DPSlagGranulator_6",
+      "Sight0_DPSlagGranulator_7",
+      "Sight1_DPSlagGranulator_8",
+      "Drive_DPSlagGranulator_9",
+      "Drive_DPSlagGranulator_10",
+      "Drive_DPSlagGranulator_11"
+    ]
+  },
+  {
+    "id": "Stock.OilRefinery",
+    "job": "Recipe_Alternate_Turbofuel_C",
+    "checks": 2410,
+    "visible": [
+      "Feed0_DPSlagGranulator_2",
+      "Goods0_DPSlagGranulator_3",
+      "Sight0_DPSlagGranulator_4",
+      "Sight1_DPSlagGranulator_5",
+      "Drive_DPSlagGranulator_6",
+      "Sight0_DPSlagGranulator_7",
+      "Sight1_DPSlagGranulator_8",
+      "Drive_DPSlagGranulator_9",
+      "Drive_DPSlagGranulator_10",
+      "Drive_DPSlagGranulator_11"
+    ]
+  },
+  {
+    "id": "Stock.OilRefinery",
+    "job": "Recipe_LiquidBiofuel_C",
+    "checks": 2410,
+    "visible": [
+      "Feed0_DPSlagGranulator_2",
+      "Goods0_DPSlagGranulator_3",
+      "Sight0_DPSlagGranulator_4",
+      "Sight1_DPSlagGranulator_5",
+      "Drive_DPSlagGranulator_6",
+      "Sight0_DPSlagGranulator_7",
+      "Sight1_DPSlagGranulator_8",
+      "Drive_DPSlagGranulator_9",
+      "Drive_DPSlagGranulator_10",
+      "Drive_DPSlagGranulator_11"
+    ]
+  },
+  {
+    "id": "Stock.OilRefinery",
+    "job": "Recipe_GunpowderMK2_C",
+    "checks": 2410,
+    "visible": [
+      "Feed0_DPSlagGranulator_2",
+      "Goods0_DPSlagGranulator_3",
+      "Sight0_DPSlagGranulator_4",
+      "Sight1_DPSlagGranulator_5",
+      "Drive_DPSlagGranulator_6",
+      "Sight0_DPSlagGranulator_7",
+      "Sight1_DPSlagGranulator_8",
+      "Drive_DPSlagGranulator_9",
+      "Drive_DPSlagGranulator_10",
+      "Drive_DPSlagGranulator_11"
+    ]
+  },
+  {
+    "id": "Stock.OilRefinery",
+    "job": "Recipe_Alternate_PolyesterFabric_C",
+    "checks": 2410,
+    "visible": [
+      "Feed0_DPSlagGranulator_2",
+      "Goods0_DPSlagGranulator_3",
+      "Sight0_DPSlagGranulator_4",
+      "Sight1_DPSlagGranulator_5",
+      "Drive_DPSlagGranulator_6",
+      "Sight0_DPSlagGranulator_7",
+      "Sight1_DPSlagGranulator_8",
+      "Drive_DPSlagGranulator_9",
+      "Drive_DPSlagGranulator_10",
+      "Drive_DPSlagGranulator_11"
+    ]
+  },
+  {
+    "id": "Stock.OilRefinery",
+    "job": "Recipe_SulfuricAcid_C",
+    "checks": 2410,
+    "visible": [
+      "Feed0_DPSlagGranulator_2",
+      "Goods0_DPSlagGranulator_3",
+      "Sight0_DPSlagGranulator_4",
+      "Sight1_DPSlagGranulator_5",
+      "Drive_DPSlagGranulator_6",
+      "Sight0_DPSlagGranulator_7",
+      "Sight1_DPSlagGranulator_8",
+      "Drive_DPSlagGranulator_9",
+      "Drive_DPSlagGranulator_10",
+      "Drive_DPSlagGranulator_11"
+    ]
+  },
+  {
+    "id": "Stock.OilRefinery",
+    "job": "Recipe_Alternate_Plastic_1_C",
+    "checks": 2410,
+    "visible": [
+      "Feed0_DPSlagGranulator_2",
+      "Goods0_DPSlagGranulator_3",
+      "Sight0_DPSlagGranulator_4",
+      "Sight1_DPSlagGranulator_5",
+      "Drive_DPSlagGranulator_6",
+      "Sight0_DPSlagGranulator_7",
+      "Sight1_DPSlagGranulator_8",
+      "Drive_DPSlagGranulator_9",
+      "Drive_DPSlagGranulator_10",
+      "Drive_DPSlagGranulator_11"
+    ]
+  },
+  {
+    "id": "Stock.OilRefinery",
+    "job": "Recipe_Alternate_Quartz_Purified_C",
+    "checks": 2410,
+    "visible": [
+      "Feed0_DPSlagGranulator_2",
+      "Goods0_DPSlagGranulator_3",
+      "Sight0_DPSlagGranulator_4",
+      "Sight1_DPSlagGranulator_5",
+      "Drive_DPSlagGranulator_6",
+      "Sight0_DPSlagGranulator_7",
+      "Sight1_DPSlagGranulator_8",
+      "Drive_DPSlagGranulator_9",
+      "Drive_DPSlagGranulator_10",
+      "Drive_DPSlagGranulator_11"
+    ]
+  },
+  {
+    "id": "Stock.OilRefinery",
+    "job": "Recipe_Alternate_IronIngot_Leached_C",
+    "checks": 2410,
+    "visible": [
+      "Feed0_DPSlagGranulator_2",
+      "Goods0_DPSlagGranulator_3",
+      "Sight0_DPSlagGranulator_4",
+      "Sight1_DPSlagGranulator_5",
+      "Drive_DPSlagGranulator_6",
+      "Sight0_DPSlagGranulator_7",
+      "Sight1_DPSlagGranulator_8",
+      "Drive_DPSlagGranulator_9",
+      "Drive_DPSlagGranulator_10",
+      "Drive_DPSlagGranulator_11"
+    ]
+  },
+  {
+    "id": "Stock.OilRefinery",
+    "job": "Recipe_Alternate_CopperIngot_Leached_C",
+    "checks": 2410,
+    "visible": [
+      "Feed0_DPSlagGranulator_2",
+      "Goods0_DPSlagGranulator_3",
+      "Sight0_DPSlagGranulator_4",
+      "Sight1_DPSlagGranulator_5",
+      "Drive_DPSlagGranulator_6",
+      "Sight0_DPSlagGranulator_7",
+      "Sight1_DPSlagGranulator_8",
+      "Drive_DPSlagGranulator_9",
+      "Drive_DPSlagGranulator_10",
+      "Drive_DPSlagGranulator_11"
+    ]
+  },
+  {
+    "id": "Stock.OilRefinery",
+    "job": "Recipe_Alternate_CateriumIngot_Leached_C",
+    "checks": 2410,
+    "visible": [
+      "Feed0_DPSlagGranulator_2",
+      "Goods0_DPSlagGranulator_3",
+      "Sight0_DPSlagGranulator_4",
+      "Sight1_DPSlagGranulator_5",
+      "Drive_DPSlagGranulator_6",
+      "Sight0_DPSlagGranulator_7",
+      "Sight1_DPSlagGranulator_8",
+      "Drive_DPSlagGranulator_9",
+      "Drive_DPSlagGranulator_10",
+      "Drive_DPSlagGranulator_11"
+    ]
+  },
+  {
+    "id": "Stock.OilRefinery",
+    "job": "Recipe_Alternate_SloppyAlumina_C",
+    "checks": 2410,
+    "visible": [
+      "Feed0_DPSlagGranulator_2",
+      "Goods0_DPSlagGranulator_3",
+      "Sight0_DPSlagGranulator_4",
+      "Sight1_DPSlagGranulator_5",
+      "Drive_DPSlagGranulator_6",
+      "Sight0_DPSlagGranulator_7",
+      "Sight1_DPSlagGranulator_8",
+      "Drive_DPSlagGranulator_9",
+      "Drive_DPSlagGranulator_10",
+      "Drive_DPSlagGranulator_11"
+    ]
+  },
+  {
+    "id": "Stock.OilRefinery",
+    "job": "Recipe_Alternate_WetConcrete_C",
+    "checks": 2410,
+    "visible": [
+      "Feed0_DPSlagGranulator_2",
+      "Goods0_DPSlagGranulator_3",
+      "Sight0_DPSlagGranulator_4",
+      "Sight1_DPSlagGranulator_5",
+      "Drive_DPSlagGranulator_6",
+      "Sight0_DPSlagGranulator_7",
+      "Sight1_DPSlagGranulator_8",
+      "Drive_DPSlagGranulator_9",
+      "Drive_DPSlagGranulator_10",
+      "Drive_DPSlagGranulator_11"
+    ]
+  },
+  {
+    "id": "Stock.OilRefinery",
+    "job": "Recipe_Alternate_TurboHeavyFuel_C",
+    "checks": 2410,
+    "visible": [
+      "Feed0_DPSlagGranulator_2",
+      "Goods0_DPSlagGranulator_3",
+      "Sight0_DPSlagGranulator_4",
+      "Sight1_DPSlagGranulator_5",
+      "Drive_DPSlagGranulator_6",
+      "Sight0_DPSlagGranulator_7",
+      "Sight1_DPSlagGranulator_8",
+      "Drive_DPSlagGranulator_9",
+      "Drive_DPSlagGranulator_10",
+      "Drive_DPSlagGranulator_11"
+    ]
+  },
+  {
+    "id": "Stock.OilRefinery",
+    "job": "Recipe_Alternate_SteamedCopperSheet_C",
+    "checks": 2410,
+    "visible": [
+      "Feed0_DPSlagGranulator_2",
+      "Goods0_DPSlagGranulator_3",
+      "Sight0_DPSlagGranulator_4",
+      "Sight1_DPSlagGranulator_5",
+      "Drive_DPSlagGranulator_6",
+      "Sight0_DPSlagGranulator_7",
+      "Sight1_DPSlagGranulator_8",
+      "Drive_DPSlagGranulator_9",
+      "Drive_DPSlagGranulator_10",
+      "Drive_DPSlagGranulator_11"
+    ]
+  },
+  {
+    "id": "Stock.OilRefinery",
+    "job": "Recipe_Alternate_RecycledRubber_C",
+    "checks": 2410,
+    "visible": [
+      "Feed0_DPSlagGranulator_2",
+      "Goods0_DPSlagGranulator_3",
+      "Sight0_DPSlagGranulator_4",
+      "Sight1_DPSlagGranulator_5",
+      "Drive_DPSlagGranulator_6",
+      "Sight0_DPSlagGranulator_7",
+      "Sight1_DPSlagGranulator_8",
+      "Drive_DPSlagGranulator_9",
+      "Drive_DPSlagGranulator_10",
+      "Drive_DPSlagGranulator_11"
+    ]
+  },
+  {
+    "id": "Stock.OilRefinery",
+    "job": "Recipe_Alternate_PureQuartzCrystal_C",
+    "checks": 2410,
+    "visible": [
+      "Feed0_DPSlagGranulator_2",
+      "Goods0_DPSlagGranulator_3",
+      "Sight0_DPSlagGranulator_4",
+      "Sight1_DPSlagGranulator_5",
+      "Drive_DPSlagGranulator_6",
+      "Sight0_DPSlagGranulator_7",
+      "Sight1_DPSlagGranulator_8",
+      "Drive_DPSlagGranulator_9",
+      "Drive_DPSlagGranulator_10",
+      "Drive_DPSlagGranulator_11"
+    ]
+  },
+  {
+    "id": "Stock.OilRefinery",
+    "job": "Recipe_Alternate_PureIronIngot_C",
+    "checks": 2410,
+    "visible": [
+      "Feed0_DPSlagGranulator_2",
+      "Goods0_DPSlagGranulator_3",
+      "Sight0_DPSlagGranulator_4",
+      "Sight1_DPSlagGranulator_5",
+      "Drive_DPSlagGranulator_6",
+      "Sight0_DPSlagGranulator_7",
+      "Sight1_DPSlagGranulator_8",
+      "Drive_DPSlagGranulator_9",
+      "Drive_DPSlagGranulator_10",
+      "Drive_DPSlagGranulator_11"
+    ]
+  },
+  {
+    "id": "Stock.OilRefinery",
+    "job": "Recipe_Alternate_PureCopperIngot_C",
+    "checks": 2410,
+    "visible": [
+      "Feed0_DPSlagGranulator_2",
+      "Goods0_DPSlagGranulator_3",
+      "Sight0_DPSlagGranulator_4",
+      "Sight1_DPSlagGranulator_5",
+      "Drive_DPSlagGranulator_6",
+      "Sight0_DPSlagGranulator_7",
+      "Sight1_DPSlagGranulator_8",
+      "Drive_DPSlagGranulator_9",
+      "Drive_DPSlagGranulator_10",
+      "Drive_DPSlagGranulator_11"
+    ]
+  },
+  {
+    "id": "Stock.OilRefinery",
+    "job": "Recipe_Alternate_PureCateriumIngot_C",
+    "checks": 2410,
+    "visible": [
+      "Feed0_DPSlagGranulator_2",
+      "Goods0_DPSlagGranulator_3",
+      "Sight0_DPSlagGranulator_4",
+      "Sight1_DPSlagGranulator_5",
+      "Drive_DPSlagGranulator_6",
+      "Sight0_DPSlagGranulator_7",
+      "Sight1_DPSlagGranulator_8",
+      "Drive_DPSlagGranulator_9",
+      "Drive_DPSlagGranulator_10",
+      "Drive_DPSlagGranulator_11"
+    ]
+  },
+  {
+    "id": "Stock.OilRefinery",
+    "job": "Recipe_Alternate_PolymerResin_C",
+    "checks": 2410,
+    "visible": [
+      "Feed0_DPSlagGranulator_2",
+      "Goods0_DPSlagGranulator_3",
+      "Sight0_DPSlagGranulator_4",
+      "Sight1_DPSlagGranulator_5",
+      "Drive_DPSlagGranulator_6",
+      "Sight0_DPSlagGranulator_7",
+      "Sight1_DPSlagGranulator_8",
+      "Drive_DPSlagGranulator_9",
+      "Drive_DPSlagGranulator_10",
+      "Drive_DPSlagGranulator_11"
+    ]
+  },
+  {
+    "id": "Stock.OilRefinery",
+    "job": "Recipe_Alternate_HeavyOilResidue_C",
+    "checks": 2410,
+    "visible": [
+      "Feed0_DPSlagGranulator_2",
+      "Goods0_DPSlagGranulator_3",
+      "Sight0_DPSlagGranulator_4",
+      "Sight1_DPSlagGranulator_5",
+      "Drive_DPSlagGranulator_6",
+      "Sight0_DPSlagGranulator_7",
+      "Sight1_DPSlagGranulator_8",
+      "Drive_DPSlagGranulator_9",
+      "Drive_DPSlagGranulator_10",
+      "Drive_DPSlagGranulator_11"
+    ]
+  },
+  {
+    "id": "Stock.OilRefinery",
+    "job": "Recipe_Alternate_ElectroAluminumScrap_C",
+    "checks": 2410,
+    "visible": [
+      "Feed0_DPSlagGranulator_2",
+      "Goods0_DPSlagGranulator_3",
+      "Sight0_DPSlagGranulator_4",
+      "Sight1_DPSlagGranulator_5",
+      "Drive_DPSlagGranulator_6",
+      "Sight0_DPSlagGranulator_7",
+      "Sight1_DPSlagGranulator_8",
+      "Drive_DPSlagGranulator_9",
+      "Drive_DPSlagGranulator_10",
+      "Drive_DPSlagGranulator_11"
+    ]
+  },
+  {
+    "id": "Stock.OilRefinery",
+    "job": "Recipe_Alternate_DilutedPackagedFuel_C",
+    "checks": 2410,
+    "visible": [
+      "Feed0_DPSlagGranulator_2",
+      "Goods0_DPSlagGranulator_3",
+      "Sight0_DPSlagGranulator_4",
+      "Sight1_DPSlagGranulator_5",
+      "Drive_DPSlagGranulator_6",
+      "Sight0_DPSlagGranulator_7",
+      "Sight1_DPSlagGranulator_8",
+      "Drive_DPSlagGranulator_9",
+      "Drive_DPSlagGranulator_10",
+      "Drive_DPSlagGranulator_11"
+    ]
+  },
+  {
+    "id": "Stock.OilRefinery",
+    "job": "Recipe_Alternate_CoatedCable_C",
+    "checks": 2410,
+    "visible": [
+      "Feed0_DPSlagGranulator_2",
+      "Goods0_DPSlagGranulator_3",
+      "Sight0_DPSlagGranulator_4",
+      "Sight1_DPSlagGranulator_5",
+      "Drive_DPSlagGranulator_6",
+      "Sight0_DPSlagGranulator_7",
+      "Sight1_DPSlagGranulator_8",
+      "Drive_DPSlagGranulator_9",
+      "Drive_DPSlagGranulator_10",
+      "Drive_DPSlagGranulator_11"
+    ]
+  }
+]

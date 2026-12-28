@@ -1,0 +1,106 @@
+"""Desktop isolation diagnostic only. Game launch disabled after Steam redirected
+the offline process to another desktop on build 588266. An isolated desktop
+does not constrain a separate Steam client. Preserve the failed setup for review.
+"""
+from ctypes import (get_last_error, Structure, WinDLL, WinError, byref, c_void_p, create_unicode_buffer,
+                    sizeof, wintypes as w)
+from pathlib import Path
+from subprocess import CREATE_NO_WINDOW, list2cmdline
+import os
+import sys
+import time
+import uuid
+
+module = Path(__file__).resolve().parents[1]
+run = module / '.qa/Runtime'
+game = run / 'game'
+exe = game / 'Engine/Binaries/Win64/FactoryGameSteam-Win64-Shipping.exe'
+if module.name != 'FactoryIndustry' or exe.resolve() != exe or not exe.is_file():
+    raise FileNotFoundError('Missing private game copy')
+mods = game / 'FactoryGame/Mods'
+if sys.argv[1:] != ['desktop'] and {d.name for d in mods.iterdir() if d.is_dir()} != {
+        'SML', 'FactoryParts', 'FactoryIndustry', 'GameFeatures', 'LivestreamIntegration'}:
+    raise ValueError('Unexpected mod set')
+class Startup(Structure):
+    _fields_ = [('cb', w.DWORD), ('lpReserved', w.LPWSTR), ('lpDesktop', w.LPWSTR), ('lpTitle', w.LPWSTR)] + [
+        (k, w.DWORD) for k in 'dwX dwY dwXSize dwYSize dwXCountChars dwYCountChars dwFillAttribute dwFlags'.split()
+    ] + [('wShowWindow', w.WORD), ('cbReserved2', w.WORD), ('lpReserved2', c_void_p),
+         ('hStdInput', w.HANDLE), ('hStdOutput', w.HANDLE), ('hStdError', w.HANDLE)]
+
+class Process(Structure):
+    _fields_ = [('process', w.HANDLE), ('thread', w.HANDLE), ('pid', w.DWORD), ('tid', w.DWORD)]
+
+user = WinDLL('user32', use_last_error=True)
+kernel = WinDLL('kernel32', use_last_error=True)
+def api(lib, name, result, *args):
+    fn = getattr(lib, name)
+    fn.argtypes = args
+    fn.restype = result
+    return fn
+create = api(user, 'CreateDesktopW', w.HANDLE, w.LPCWSTR, w.LPCWSTR, c_void_p, w.DWORD, w.DWORD, c_void_p)
+close = api(user, 'CloseDesktop', w.BOOL, w.HANDLE)
+launch = api(kernel, 'CreateProcessW', w.BOOL, w.LPCWSTR, w.LPWSTR, c_void_p, c_void_p, w.BOOL,
+             w.DWORD, c_void_p, w.LPCWSTR, c_void_p, c_void_p)
+wait = api(kernel, 'WaitForSingleObject', w.DWORD, w.HANDLE, w.DWORD)
+terminate = api(kernel, 'TerminateProcess', w.BOOL, w.HANDLE, w.UINT)
+exitcode = api(kernel, 'GetExitCodeProcess', w.BOOL, w.HANDLE, c_void_p)
+release = api(kernel, 'CloseHandle', w.BOOL, w.HANDLE)
+
+def test(mode):
+    if mode != 'desktop':
+        raise RuntimeError('No game launches. The Steam build can restart outside the muted private desktop.')
+    desktop = 'FI_' + uuid.uuid4().hex
+    handle = create(desktop, None, None, 0, 0x000f01ff, None)
+    if not handle:
+        raise WinError(get_last_error())
+    info = Process()
+    try:
+        if mode == 'desktop':
+            print('Isolated desktop creation passed. Game not started.')
+            return
+        folder = run / (mode + '-' + str(time.time_ns()))
+        profile = folder / 'user'
+        profile.mkdir(parents=True)
+        world = '/Game/FactoryGame/Map/GameLevel01/Persistent_Level?sessionName=IndustryPrivate?startloc=GrassFields?skipOnboarding=1'
+        args = [str(exe), 'FactoryGame', '-NoSteam', '-NoEOS', '-NoMCP', '-Offline', '-NoAnalytics',
+                '-NoSound', '-NoAudio', '-NoSplash', '-Unattended', '-NoCrashDialog', '-NoCrashReports',
+                '-NoMovie', '-NoStartupMovies', '-NoLoadingScreen', '-Windowed', '-RenderOffscreen',
+                '-ResX=1536', '-ResY=864', '-d3d12', '-SavesUseProjectSavedDir',
+                '-UserDir=' + str(profile), '-AbsLog=' + str(folder / 'game.log'),
+                '-ExecCmds=t.MaxFPS 30,open ' + world]
+        if mode != 'smoke':
+            args.extend(['-IndustryPrivateReview=' + mode, '-IndustryEvidence=' + folder.name])
+        start = Startup()
+        start.cb = sizeof(start)
+        start.lpDesktop = desktop
+        start.dwFlags = 1
+        start.wShowWindow = 0
+        cmd = create_unicode_buffer(list2cmdline(args))
+        if not launch(str(exe), cmd, None, None, False, CREATE_NO_WINDOW, None, str(game),
+                      byref(start), byref(info)):
+            raise WinError(get_last_error())
+        print(folder.name, info.pid, flush=True)
+        timeout = 165 if mode == 'smoke' else 480
+        for _ in range(timeout):
+            result = wait(info.process, 1000)
+            if result == 0:
+                code = w.DWORD()
+                if not exitcode(info.process, byref(code)):
+                    raise WinError(get_last_error())
+                print('Returned', code.value)
+                if code.value:
+                    raise SystemExit(1)
+                return
+            if result != 258:
+                raise WinError(get_last_error())
+        terminate(info.process, 2)
+        wait(info.process, 10000)
+        raise TimeoutError('Private QA timer expired')
+    finally:
+        for h in [info.thread, info.process]:
+            if h:
+                release(h)
+        close(handle)
+if __name__ == '__main__':
+    mode, = sys.argv[1:]
+    test(mode)

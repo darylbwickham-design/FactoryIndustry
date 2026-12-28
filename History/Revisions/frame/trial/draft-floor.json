@@ -1,0 +1,12 @@
+[
+  {
+    "id": "DPRailServiceDepot",
+    "grateTriangles": 261,
+    "grateM2": 38.174974030298365,
+    "warped": 0,
+    "degenerate": 0,
+    "dock": 56,
+    "ladder": 0,
+    "connected": false
+  }
+]

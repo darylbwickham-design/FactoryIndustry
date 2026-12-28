@@ -1,0 +1,752 @@
+[
+  {
+    "id": "Shaker",
+    "grateTriangles": 198,
+    "grateM2": 27.2718344918491,
+    "warped": 0,
+    "degenerate": 0,
+    "dock": 56,
+    "ladder": 13,
+    "connected": true
+  },
+  {
+    "id": "Kiln",
+    "grateTriangles": 243,
+    "grateM2": 32.49258999784,
+    "warped": 0,
+    "degenerate": 0,
+    "dock": 56,
+    "ladder": 13,
+    "connected": true
+  },
+  {
+    "id": "Gantry",
+    "grateTriangles": 322,
+    "grateM2": 45.26052222737866,
+    "warped": 0,
+    "degenerate": 0,
+    "dock": 56,
+    "ladder": 13,
+    "connected": true
+  },
+  {
+    "id": "Cleanbench",
+    "grateTriangles": 198,
+    "grateM2": 27.403834117850568,
+    "warped": 0,
+    "degenerate": 0,
+    "dock": 56,
+    "ladder": 13,
+    "connected": true
+  },
+  {
+    "id": "Ropeway",
+    "grateTriangles": 194,
+    "grateM2": 24.972088456378096,
+    "warped": 0,
+    "degenerate": 0,
+    "dock": 56,
+    "ladder": 13,
+    "connected": true
+  },
+  {
+    "id": "DPMechanicalAssembler",
+    "grateTriangles": 212,
+    "grateM2": 29.596949235024187,
+    "warped": 0,
+    "degenerate": 0,
+    "dock": 56,
+    "ladder": 13,
+    "connected": true
+  },
+  {
+    "id": "DPForgingHammer",
+    "grateTriangles": 198,
+    "grateM2": 27.594879321011813,
+    "warped": 0,
+    "degenerate": 0,
+    "dock": 56,
+    "ladder": 13,
+    "connected": true
+  },
+  {
+    "id": "DPTunnelKiln",
+    "grateTriangles": 194,
+    "grateM2": 25.595298172976154,
+    "warped": 0,
+    "degenerate": 0,
+    "dock": 56,
+    "ladder": 13,
+    "connected": true
+  },
+  {
+    "id": "DPGlassFurnace",
+    "grateTriangles": 140,
+    "grateM2": 18.987986803008848,
+    "warped": 0,
+    "degenerate": 0,
+    "dock": 56,
+    "ladder": 16,
+    "connected": true
+  },
+  {
+    "id": "DPTimberSplitter",
+    "grateTriangles": 135,
+    "grateM2": 23.542794843745828,
+    "warped": 0,
+    "degenerate": 0,
+    "dock": 56,
+    "ladder": 13,
+    "connected": true
+  },
+  {
+    "id": "DPSettlingTank",
+    "grateTriangles": 284,
+    "grateM2": 31.60441340915662,
+    "warped": 0,
+    "degenerate": 0,
+    "dock": 56,
+    "ladder": 13,
+    "connected": true
+  },
+  {
+    "id": "DPCokeOvenBattery",
+    "grateTriangles": 200,
+    "grateM2": 31.35109055375583,
+    "warped": 0,
+    "degenerate": 0,
+    "dock": 56,
+    "ladder": 13,
+    "connected": true
+  },
+  {
+    "id": "DPGasScrubber",
+    "grateTriangles": 264,
+    "grateM2": 27.099849402281293,
+    "warped": 0,
+    "degenerate": 0,
+    "dock": 56,
+    "ladder": 16,
+    "connected": true
+  },
+  {
+    "id": "DPRecoveryBoiler",
+    "grateTriangles": 234,
+    "grateM2": 23.133732581848786,
+    "warped": 0,
+    "degenerate": 0,
+    "dock": 56,
+    "ladder": 16,
+    "connected": true
+  },
+  {
+    "id": "Fittingtable",
+    "grateTriangles": 200,
+    "grateM2": 28.31512044063016,
+    "warped": 0,
+    "degenerate": 0,
+    "dock": 56,
+    "ladder": 13,
+    "connected": true
+  },
+  {
+    "id": "Alloypot",
+    "grateTriangles": 237,
+    "grateM2": 32.06311061231319,
+    "warped": 0,
+    "degenerate": 0,
+    "dock": 56,
+    "ladder": 13,
+    "connected": true
+  },
+  {
+    "id": "Mixer",
+    "grateTriangles": 375,
+    "grateM2": 54.640226109937394,
+    "warped": 0,
+    "degenerate": 0,
+    "dock": 56,
+    "ladder": 13,
+    "connected": true
+  },
+  {
+    "id": "Wetassembly",
+    "grateTriangles": 232,
+    "grateM2": 32.28767746437909,
+    "warped": 0,
+    "degenerate": 0,
+    "dock": 56,
+    "ladder": 13,
+    "connected": true
+  },
+  {
+    "id": "Settler",
+    "grateTriangles": 254,
+    "grateM2": 33.37359721091254,
+    "warped": 0,
+    "degenerate": 0,
+    "dock": 56,
+    "ladder": 13,
+    "connected": true
+  },
+  {
+    "id": "Preheater",
+    "grateTriangles": 274,
+    "grateM2": 37.91187235995959,
+    "warped": 0,
+    "degenerate": 0,
+    "dock": 56,
+    "ladder": 13,
+    "connected": true
+  },
+  {
+    "id": "Fractionator",
+    "grateTriangles": 387,
+    "grateM2": 66.1515234676089,
+    "warped": 0,
+    "degenerate": 0,
+    "dock": 56,
+    "ladder": 13,
+    "connected": true
+  },
+  {
+    "id": "Reactor",
+    "grateTriangles": 294,
+    "grateM2": 35.330384428679714,
+    "warped": 0,
+    "degenerate": 0,
+    "dock": 56,
+    "ladder": 13,
+    "connected": true
+  },
+  {
+    "id": "OilMill",
+    "grateTriangles": 261,
+    "grateM2": 39.924390438871775,
+    "warped": 0,
+    "degenerate": 0,
+    "dock": 56,
+    "ladder": 13,
+    "connected": true
+  },
+  {
+    "id": "Imprinter",
+    "grateTriangles": 248,
+    "grateM2": 40.245020534503716,
+    "warped": 0,
+    "degenerate": 0,
+    "dock": 56,
+    "ladder": 13,
+    "connected": true
+  },
+  {
+    "id": "Boiler",
+    "grateTriangles": 248,
+    "grateM2": 40.118663380055956,
+    "warped": 0,
+    "degenerate": 0,
+    "dock": 56,
+    "ladder": 13,
+    "connected": true
+  },
+  {
+    "id": "SteamTurbine",
+    "grateTriangles": 265,
+    "grateM2": 38.74702521922924,
+    "warped": 0,
+    "degenerate": 0,
+    "dock": 56,
+    "ladder": 13,
+    "connected": true
+  },
+  {
+    "id": "DPBlastFurnace",
+    "grateTriangles": 214,
+    "grateM2": 23.67851671794603,
+    "warped": 0,
+    "degenerate": 0,
+    "dock": 56,
+    "ladder": 16,
+    "connected": true
+  },
+  {
+    "id": "DPSteelConverter",
+    "grateTriangles": 210,
+    "grateM2": 23.99538988573946,
+    "warped": 0,
+    "degenerate": 0,
+    "dock": 56,
+    "ladder": 13,
+    "connected": true
+  },
+  {
+    "id": "DPWheelLathe",
+    "grateTriangles": 144,
+    "grateM2": 22.38837132463443,
+    "warped": 0,
+    "degenerate": 0,
+    "dock": 56,
+    "ladder": 16,
+    "connected": true
+  },
+  {
+    "id": "DPMatteSmelter",
+    "grateTriangles": 218,
+    "grateM2": 23.453607732562663,
+    "warped": 0,
+    "degenerate": 0,
+    "dock": 56,
+    "ladder": 16,
+    "connected": true
+  },
+  {
+    "id": "DPCopperConverter",
+    "grateTriangles": 203,
+    "grateM2": 23.61257060054203,
+    "warped": 0,
+    "degenerate": 0,
+    "dock": 56,
+    "ladder": 13,
+    "connected": true
+  },
+  {
+    "id": "DPContinuousCaster",
+    "grateTriangles": 162,
+    "grateM2": 24.53021613389111,
+    "warped": 0,
+    "degenerate": 0,
+    "dock": 56,
+    "ladder": 13,
+    "connected": true
+  },
+  {
+    "id": "DPClinkerCooler",
+    "grateTriangles": 163,
+    "grateM2": 24.441288651118956,
+    "warped": 0,
+    "degenerate": 0,
+    "dock": 56,
+    "ladder": 13,
+    "connected": true
+  },
+  {
+    "id": "DPFibreBushing",
+    "grateTriangles": 156,
+    "grateM2": 20.09022539287503,
+    "warped": 0,
+    "degenerate": 0,
+    "dock": 56,
+    "ladder": 16,
+    "connected": true
+  },
+  {
+    "id": "DPPropagationNursery",
+    "grateTriangles": 122,
+    "grateM2": 20.873056693960184,
+    "warped": 0,
+    "degenerate": 0,
+    "dock": 56,
+    "ladder": 16,
+    "connected": true
+  },
+  {
+    "id": "DPPaperMill",
+    "grateTriangles": 159,
+    "grateM2": 23.636643393465235,
+    "warped": 0,
+    "degenerate": 0,
+    "dock": 56,
+    "ladder": 16,
+    "connected": true
+  },
+  {
+    "id": "DPPulpDigester",
+    "grateTriangles": 242,
+    "grateM2": 24.0762118314118,
+    "warped": 0,
+    "degenerate": 0,
+    "dock": 56,
+    "ladder": 16,
+    "connected": true
+  },
+  {
+    "id": "DPRubberCalender",
+    "grateTriangles": 167,
+    "grateM2": 23.90801245684688,
+    "warped": 0,
+    "degenerate": 0,
+    "dock": 56,
+    "ladder": 16,
+    "connected": true
+  },
+  {
+    "id": "DPEtchingLine",
+    "grateTriangles": 142,
+    "grateM2": 20.489065379362398,
+    "warped": 0,
+    "degenerate": 0,
+    "dock": 56,
+    "ladder": 16,
+    "connected": true
+  },
+  {
+    "id": "DPAirCompressor",
+    "grateTriangles": 144,
+    "grateM2": 20.40257720818345,
+    "warped": 0,
+    "degenerate": 0,
+    "dock": 56,
+    "ladder": 13,
+    "connected": true
+  },
+  {
+    "id": "Melttower",
+    "grateTriangles": 161,
+    "grateM2": 19.245151066667965,
+    "warped": 0,
+    "degenerate": 0,
+    "dock": 56,
+    "ladder": 13,
+    "connected": true
+  },
+  {
+    "id": "Castingwheel",
+    "grateTriangles": 227,
+    "grateM2": 31.48383855916428,
+    "warped": 0,
+    "degenerate": 0,
+    "dock": 56,
+    "ladder": 13,
+    "connected": true
+  },
+  {
+    "id": "Still",
+    "grateTriangles": 339,
+    "grateM2": 57.613202865777446,
+    "warped": 0,
+    "degenerate": 0,
+    "dock": 56,
+    "ladder": 13,
+    "connected": true
+  },
+  {
+    "id": "Washdeck",
+    "grateTriangles": 477,
+    "grateM2": 89.35455095727198,
+    "warped": 0,
+    "degenerate": 0,
+    "dock": 56,
+    "ladder": 13,
+    "connected": true
+  },
+  {
+    "id": "Cylindermill",
+    "grateTriangles": 295,
+    "grateM2": 41.16905167448941,
+    "warped": 0,
+    "degenerate": 0,
+    "dock": 56,
+    "ladder": 13,
+    "connected": true
+  },
+  {
+    "id": "HighMast",
+    "grateTriangles": 233,
+    "grateM2": 28.824575580477646,
+    "warped": 0,
+    "degenerate": 0,
+    "dock": 56,
+    "ladder": 13,
+    "connected": true
+  },
+  {
+    "id": "Filler",
+    "grateTriangles": 195,
+    "grateM2": 28.335057464234264,
+    "warped": 0,
+    "degenerate": 0,
+    "dock": 56,
+    "ladder": 13,
+    "connected": true
+  },
+  {
+    "id": "Accelerator",
+    "grateTriangles": 396,
+    "grateM2": 59.886980742392154,
+    "warped": 0,
+    "degenerate": 0,
+    "dock": 56,
+    "ladder": 13,
+    "connected": true
+  },
+  {
+    "id": "Transmuter",
+    "grateTriangles": 240,
+    "grateM2": 37.58238107671315,
+    "warped": 0,
+    "degenerate": 0,
+    "dock": 56,
+    "ladder": 13,
+    "connected": true
+  },
+  {
+    "id": "MineHead",
+    "grateTriangles": 285,
+    "grateM2": 48.282126766584916,
+    "warped": 0,
+    "degenerate": 0,
+    "dock": 56,
+    "ladder": 13,
+    "connected": true
+  },
+  {
+    "id": "DPLimeSlaker",
+    "grateTriangles": 225,
+    "grateM2": 26.26156220738335,
+    "warped": 0,
+    "degenerate": 0,
+    "dock": 56,
+    "ladder": 16,
+    "connected": true
+  },
+  {
+    "id": "DPCementMill",
+    "grateTriangles": 150,
+    "grateM2": 18.9074529318214,
+    "warped": 0,
+    "degenerate": 0,
+    "dock": 56,
+    "ladder": 16,
+    "connected": true
+  },
+  {
+    "id": "DPPrecastBed",
+    "grateTriangles": 179,
+    "grateM2": 27.199690367580246,
+    "warped": 0,
+    "degenerate": 0,
+    "dock": 56,
+    "ladder": 13,
+    "connected": true
+  },
+  {
+    "id": "DPSlagGranulator",
+    "grateTriangles": 249,
+    "grateM2": 25.41273653748181,
+    "warped": 0,
+    "degenerate": 0,
+    "dock": 56,
+    "ladder": 13,
+    "connected": true
+  },
+  {
+    "id": "DPFloatBath",
+    "grateTriangles": 150,
+    "grateM2": 19.926000612429384,
+    "warped": 0,
+    "degenerate": 0,
+    "dock": 56,
+    "ladder": 16,
+    "connected": true
+  },
+  {
+    "id": "DPAnnealingLehr",
+    "grateTriangles": 164,
+    "grateM2": 22.016597778835695,
+    "warped": 0,
+    "degenerate": 0,
+    "dock": 56,
+    "ladder": 16,
+    "connected": true
+  },
+  {
+    "id": "DPFilterPress",
+    "grateTriangles": 147,
+    "grateM2": 20.18561047138988,
+    "warped": 0,
+    "degenerate": 0,
+    "dock": 56,
+    "ladder": 13,
+    "connected": true
+  },
+  {
+    "id": "DPTarStill",
+    "grateTriangles": 339,
+    "grateM2": 40.90213071451885,
+    "warped": 0,
+    "degenerate": 0,
+    "dock": 56,
+    "ladder": 16,
+    "connected": true
+  },
+  {
+    "id": "DPProcessReactor",
+    "grateTriangles": 395,
+    "grateM2": 45.82670116719535,
+    "warped": 0,
+    "degenerate": 0,
+    "dock": 56,
+    "ladder": 16,
+    "connected": true
+  },
+  {
+    "id": "DPAcidPlant",
+    "grateTriangles": 246,
+    "grateM2": 24.200182988932635,
+    "warped": 0,
+    "degenerate": 0,
+    "dock": 56,
+    "ladder": 16,
+    "connected": true
+  },
+  {
+    "id": "DPSolventStill",
+    "grateTriangles": 218,
+    "grateM2": 24.204787340807087,
+    "warped": 0,
+    "degenerate": 0,
+    "dock": 56,
+    "ladder": 16,
+    "connected": true
+  },
+  {
+    "id": "DPFibreGrader",
+    "grateTriangles": 152,
+    "grateM2": 22.297912011797116,
+    "warped": 0,
+    "degenerate": 0,
+    "dock": 56,
+    "ladder": 16,
+    "connected": true
+  },
+  {
+    "id": "DPFeedHeater",
+    "grateTriangles": 153,
+    "grateM2": 19.291482026544823,
+    "warped": 0,
+    "degenerate": 0,
+    "dock": 56,
+    "ladder": 16,
+    "connected": true
+  },
+  {
+    "id": "DPFractionatingColumn",
+    "grateTriangles": 251,
+    "grateM2": 26.76042008202153,
+    "warped": 0,
+    "degenerate": 0,
+    "dock": 56,
+    "ladder": 16,
+    "connected": true
+  },
+  {
+    "id": "DPCoilWinder",
+    "grateTriangles": 173,
+    "grateM2": 22.956928839616122,
+    "warped": 0,
+    "degenerate": 0,
+    "dock": 56,
+    "ladder": 13,
+    "connected": true
+  },
+  {
+    "id": "DPPrecisionAssembler",
+    "grateTriangles": 166,
+    "grateM2": 18.932488913127656,
+    "warped": 0,
+    "degenerate": 0,
+    "dock": 56,
+    "ladder": 13,
+    "connected": true
+  },
+  {
+    "id": "DPCalibrationBench",
+    "grateTriangles": 136,
+    "grateM2": 17.931369569300823,
+    "warped": 0,
+    "degenerate": 0,
+    "dock": 56,
+    "ladder": 13,
+    "connected": true
+  },
+  {
+    "id": "DPElectrolyticRecoveryCell",
+    "grateTriangles": 151,
+    "grateM2": 20.92407484588628,
+    "warped": 0,
+    "degenerate": 0,
+    "dock": 56,
+    "ladder": 13,
+    "connected": true
+  },
+  {
+    "id": "DPAirCondenser",
+    "grateTriangles": 165,
+    "grateM2": 21.549280418589166,
+    "warped": 0,
+    "degenerate": 0,
+    "dock": 56,
+    "ladder": 13,
+    "connected": true
+  },
+  {
+    "id": "DPSurfaceCondenser",
+    "grateTriangles": 139,
+    "grateM2": 17.94145788398178,
+    "warped": 0,
+    "degenerate": 0,
+    "dock": 56,
+    "ladder": 16,
+    "connected": true
+  },
+  {
+    "id": "DPCoolingTower",
+    "grateTriangles": 194,
+    "grateM2": 19.068623389251396,
+    "warped": 0,
+    "degenerate": 0,
+    "dock": 56,
+    "ladder": 16,
+    "connected": true
+  },
+  {
+    "id": "DPPressureSwingSeparator",
+    "grateTriangles": 197,
+    "grateM2": 19.920174217033594,
+    "warped": 0,
+    "degenerate": 0,
+    "dock": 56,
+    "ladder": 16,
+    "connected": true
+  },
+  {
+    "id": "DPWorkshopBench",
+    "grateTriangles": 128,
+    "grateM2": 16.78073316983035,
+    "warped": 0,
+    "degenerate": 0,
+    "dock": 56,
+    "ladder": 13,
+    "connected": true
+  },
+  {
+    "id": "DPTransportWorkshop",
+    "grateTriangles": 219,
+    "grateM2": 33.888022786561734,
+    "warped": 0,
+    "degenerate": 0,
+    "dock": 56,
+    "ladder": 13,
+    "connected": true
+  },
+  {
+    "id": "DPRailServiceDepot",
+    "grateTriangles": 264,
+    "grateM2": 38.25152494948283,
+    "warped": 0,
+    "degenerate": 0,
+    "dock": 56,
+    "ladder": 15,
+    "connected": true
+  }
+]

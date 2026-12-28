@@ -1,0 +1,1436 @@
+[
+  {
+    "name": "M_FI_Pour",
+    "asset": "81c50b814e73968e2c0446b4f5340d5ee5e3cce4b875ce02d59df6fac4d941e2",
+    "material": "/FactoryIndustry/Works/M_FI_Pour.M_FI_Pour"
+  },
+  {
+    "name": "M_FI_Beam",
+    "asset": "51b4185f89babb9141e7bb59e32bcd2d0453b6afd1b50ddf16174a005f41792a",
+    "material": "/FactoryIndustry/Works/M_FI_Beam.M_FI_Beam"
+  },
+  {
+    "name": "SM_Drive_Hearth_3",
+    "triangles": 6764,
+    "lods": 3,
+    "source": "3f7450fe46ee820c46446448551d1f60ffc450ad46d3fe96980711b9a534bfa6",
+    "asset": "d399886b1676bfc5f8e7952a519c1b37bd0299c463acde2b18b466a813d9edff",
+    "material": "/FactoryParts/Works/MI_EarlyPaint.MI_EarlyPaint"
+  },
+  {
+    "name": "SM_Drive_Hearth_6",
+    "triangles": 2796,
+    "lods": 3,
+    "source": "2997cb01aa01bde1ecdfdeb58d3a900f9eafaa737980d69e73821f9fa88be0a1",
+    "asset": "b81ca5955ea72e82786121ff35dd38f72a48284ef776a20f8bff334936ba1cf2",
+    "material": "/FactoryIndustry/Works/M_FI_Pour.M_FI_Pour"
+  },
+  {
+    "name": "SM_Drive_Hearth_7",
+    "triangles": 508,
+    "lods": 3,
+    "source": "5d2b4b3d2fd6363ba2c3f5089de57cad0fca4f7c5d2a07694d5a260c9a97f24d",
+    "asset": "2c0cb9d2e5a3bd96a85343666a3cc747449a05c83fdba2313a589bd6031a47ed",
+    "material": "/FactoryIndustry/Works/M_FI_Pour.M_FI_Pour"
+  },
+  {
+    "name": "SM_Drive_Hearth_8",
+    "triangles": 556,
+    "lods": 1,
+    "source": "3ba86b47b7e5b69dcbd07634c057d3fd8319591ef20b586e666733322bd04f9c",
+    "asset": "c311b295b0f7c21fe064c6b03833e9f1f3a583dffa0f914a3c4b022b177b20c1",
+    "material": "/FactoryIndustry/Works/M_FI_Pour.M_FI_Pour"
+  },
+  {
+    "name": "SM_FI_GeneratorCoal",
+    "triangles": 76394,
+    "lods": 4,
+    "source": "70ab778b2a696898e78c7ea4006d8e71082b637c05e5266671ed8f2826d49eb4",
+    "asset": "952c1bdb243acc12df5bf24a2e7e00c7a6237e84f2f152753531d3c2e568f5a5",
+    "material": "/FactoryParts/Works/MI_EarlyPaint.MI_EarlyPaint"
+  },
+  {
+    "name": "SM_FI_GeneratorCoal_Drive",
+    "triangles": 3492,
+    "lods": 3,
+    "source": "43cab34926b5279c9998e322393c98c3893ff74aa4a20fffc14eaeb5e40d5579",
+    "asset": "513e9410751005367224d97c2a30643ff7c6f9556594d571baeea37e4e302e5d",
+    "material": "/FactoryParts/Works/MI_EarlyPaint.MI_EarlyPaint"
+  },
+  {
+    "name": "SM_FI_GeneratorFuel",
+    "triangles": 65572,
+    "lods": 4,
+    "source": "9c610898fb33d9a5aac12bfacf33d42480f65ef4e6f380b45c05d7cbbfae7ad6",
+    "asset": "a44c4872e2b685f3e40210553a4bf953fba2973ab2421b45526ee340f9ae4acd",
+    "material": "/FactoryParts/Works/MI_EarlyPaint.MI_EarlyPaint"
+  },
+  {
+    "name": "SM_FI_GeneratorFuel_Drive",
+    "triangles": 21788,
+    "lods": 3,
+    "source": "3d893a6a6a87d0981bd836659c4b660c816e411cce0f0014c6b0a8b9125c337c",
+    "asset": "ea8d890d4b7379b6bbae160233577e3294f718a9deccedf577b9545f55a231cc",
+    "material": "/FactoryParts/Works/MI_EarlyPaint.MI_EarlyPaint"
+  },
+  {
+    "name": "SM_FI_GeneratorNuclear",
+    "triangles": 169478,
+    "lods": 4,
+    "source": "eaad1e202b6e777fb57a921fb9c787a4da61ee4e791189d2df9e7edf64cf7d6b",
+    "asset": "23e734c3ed1f18031fc681c01b84bdc4b08eea3c99571b9a43f9e7e1532d4ad4",
+    "material": "/FactoryParts/Works/MI_EarlyPaint.MI_EarlyPaint"
+  },
+  {
+    "name": "SM_FI_GeneratorNuclear_Drive",
+    "triangles": 5516,
+    "lods": 3,
+    "source": "019b69500054db544dd2a60a5fadc61c37e5c4d3d93b6d5da02cd480e3ee1f96",
+    "asset": "c7c2cc2634864b9ceb16f7babcb443d7dbc34499734ffd80c7834d7c54cfd1df",
+    "material": "/FactoryParts/Works/MI_EarlyPaint.MI_EarlyPaint"
+  },
+  {
+    "name": "SM_FI_WaterPump",
+    "triangles": 70092,
+    "lods": 4,
+    "source": "3f205d7d912d8fab5bf2799cb5cbab19201c743663ddd62431897eeac33481a2",
+    "asset": "7048b0c90b3a44a19dd707cee214c7c7d27dc1afc293dac929e8f74fcc7b6876",
+    "material": "/FactoryParts/Works/MI_EarlyPaint.MI_EarlyPaint"
+  },
+  {
+    "name": "SM_FI_WaterPump_Drive",
+    "triangles": 6864,
+    "lods": 3,
+    "source": "455fd755991b19878a20702a425280642ec29c4e86e916d4bf5b257974eac4b3",
+    "asset": "424c0e7a18fc4043e1c54cfb3f8065ff3496d64a40aaaf24dc2ab62e22306f2a",
+    "material": "/FactoryParts/Works/MI_EarlyPaint.MI_EarlyPaint"
+  },
+  {
+    "name": "SM_FI_OilPump",
+    "triangles": 56216,
+    "lods": 4,
+    "source": "2cb3dadc4b49cf7c1b07d02cd5a04008a716e7129d80ab8a6f3f2fef8c2b3e4c",
+    "asset": "14dfd28867e97841e86755f687ec642146695a068353ed78776ab30aec854740",
+    "material": "/FactoryParts/Works/MI_EarlyPaint.MI_EarlyPaint"
+  },
+  {
+    "name": "SM_FI_OilPump_Drive",
+    "triangles": 3620,
+    "lods": 3,
+    "source": "f4adb0cd966b536d64bc4d9b872c229ea1ab0e9d02f9e0f606e798013f6e501a",
+    "asset": "0b2b639cf056b38f417fed5374d384d7b83e3459ea8bac9c8789d80ecbd081cf",
+    "material": "/FactoryParts/Works/MI_EarlyPaint.MI_EarlyPaint"
+  },
+  {
+    "name": "SM_FI_FrackingSmasher",
+    "triangles": 83832,
+    "lods": 4,
+    "source": "cd5caac1d655491a7c6bd44482641f7700f0d16bda77c0f03b441b4210b12b2d",
+    "asset": "72583a23f43b9b957a9f09633164642abc95a9eb7b18b86915f727d3f7f2d493",
+    "material": "/FactoryParts/Works/MI_EarlyPaint.MI_EarlyPaint"
+  },
+  {
+    "name": "SM_FI_FrackingSmasher_Drive",
+    "triangles": 4536,
+    "lods": 3,
+    "source": "40f5f8bf8db1d851ae8ba39082b4a129ea0f34114e55c5f9a4edd6c1591a9cfd",
+    "asset": "eee5f5b4ea4879dc0d912e63a77132c3aca0d0028b7a763f7658f9996298fd80",
+    "material": "/FactoryParts/Works/MI_EarlyPaint.MI_EarlyPaint"
+  },
+  {
+    "name": "SM_FI_FrackingExtractor",
+    "triangles": 23412,
+    "lods": 4,
+    "source": "8ca6f97ca6615f4eb930193edfe6340fcdc36ac5ddc31a436ba38f73cc3a3e4a",
+    "asset": "4aa6ef8c0aca7ffe0a2c9bc10396687ea11b3b21286f2923d8364c808d6ca729",
+    "material": "/FactoryParts/Works/MI_EarlyPaint.MI_EarlyPaint"
+  },
+  {
+    "name": "SM_FI_FrackingExtractor_Drive",
+    "triangles": 1444,
+    "lods": 3,
+    "source": "9948bbd0d44ddc3a37855306a4cc4c07d44181196885f722bf84dedf72f3203f",
+    "asset": "33e48206293402c464e478c23d76a9f1b477f406102d8c5606532886064b3cdf",
+    "material": "/FactoryParts/Works/MI_EarlyPaint.MI_EarlyPaint"
+  },
+  {
+    "name": "SM_FI_GeneratorGeoThermal",
+    "triangles": 56256,
+    "lods": 4,
+    "source": "f884db1682ea57fb8139bb95f7f41f38069c30af23e6006aa850e7fd3ed1ca3c",
+    "asset": "e43007e4b1f6ab3588ecdb12af50f69c6996721ca7704fed191c1235070ec0ff",
+    "material": "/FactoryParts/Works/MI_EarlyPaint.MI_EarlyPaint"
+  },
+  {
+    "name": "SM_FI_GeneratorGeoThermal_Drive",
+    "triangles": 30952,
+    "lods": 3,
+    "source": "562fd8f5e1d39ddb9e0080ee2fd97ca34f4f388c41e8edebc8461c0c53d3f93a",
+    "asset": "fbe5e8fce437ccc86b23ede960fa94d6deb9eb6cfaa7c3adea6e0ee354966741",
+    "material": "/FactoryParts/Works/MI_EarlyPaint.MI_EarlyPaint"
+  },
+  {
+    "name": "SM_FI_AlienPowerBuilding",
+    "triangles": 93440,
+    "lods": 4,
+    "source": "d467395f402bc39635feede289b092e0dbf4b8308d10e238516b55926eaaa47d",
+    "asset": "23bd54468bdd539f589a507bad3054990817ae2f797f14243a7712283aa06f1f",
+    "material": "/FactoryParts/Works/MI_EarlyPaint.MI_EarlyPaint"
+  },
+  {
+    "name": "SM_FI_AlienPowerBuilding_Drive",
+    "triangles": 21744,
+    "lods": 3,
+    "source": "cc61cc958c2f200d7ebd796cdfb681fcbf08797cb249f5fc551b03a580509bf3",
+    "asset": "2bce48056a602d0ccbf0b970fec319adb0e779b2c4dcb56b6ed757ccf1e647be",
+    "material": "/FactoryParts/Works/MI_EarlyPaint.MI_EarlyPaint"
+  },
+  {
+    "name": "SM_Drive_DPClinkerCooler_5",
+    "triangles": 6764,
+    "lods": 1,
+    "source": "73568138420999f46de4204e0c988524f9c4c63c0afcf108a526ad4a43147deb",
+    "asset": "0f9d28f944b0b9ed3ecbba30d95439431fbfc620254b1c1bf371964208d07a30",
+    "material": "/FactoryParts/Works/MI_EarlyPaint.MI_EarlyPaint"
+  },
+  {
+    "name": "SM_Drive_DPClinkerCooler_6",
+    "triangles": 6764,
+    "lods": 1,
+    "source": "73568138420999f46de4204e0c988524f9c4c63c0afcf108a526ad4a43147deb",
+    "asset": "9a15a87903be6d9ff2c919bba54f1f6cf45e09a2025829629c38238a9efb6f50",
+    "material": "/FactoryParts/Works/MI_EarlyPaint.MI_EarlyPaint"
+  },
+  {
+    "name": "SM_Drive_DPAnnealingLehr_7",
+    "triangles": 6320,
+    "lods": 1,
+    "source": "1573c2b4fbb328d76f7753885b455fb99ed0b7e86ef742fe7b9af379272e3686",
+    "asset": "d3824baf1cb2f61ecdba35ebb8049ce0a02abb0322696cbebd40ce3e7c96db46",
+    "material": "/FactoryParts/Works/MI_EarlyPaint.MI_EarlyPaint"
+  },
+  {
+    "name": "SM_Drive_DPAirCondenser_4",
+    "triangles": 6708,
+    "lods": 3,
+    "source": "6a739624ef3f728a73cebb8eada80c08506c1843501cb4d74b6953da58deeb4e",
+    "asset": "740d913824248649b5ef6583ba3a203e5b72c03232b7b7b840df2a0e79ffc626",
+    "material": "/FactoryParts/Works/MI_EarlyPaint.MI_EarlyPaint"
+  },
+  {
+    "name": "SM_Drive_DPAirCondenser_5",
+    "triangles": 6708,
+    "lods": 3,
+    "source": "6a739624ef3f728a73cebb8eada80c08506c1843501cb4d74b6953da58deeb4e",
+    "asset": "baaee27d463862502b97cee80ac66d547ba6e15c8ca5982862da59b2245b91db",
+    "material": "/FactoryParts/Works/MI_EarlyPaint.MI_EarlyPaint"
+  },
+  {
+    "name": "SM_Drive_DPAirCondenser_6",
+    "triangles": 6708,
+    "lods": 3,
+    "source": "6a739624ef3f728a73cebb8eada80c08506c1843501cb4d74b6953da58deeb4e",
+    "asset": "35146d2b44ce09f5e2e59564d1f60e721d92dd86d3afe193d29fe4ee9e1f3e03",
+    "material": "/FactoryParts/Works/MI_EarlyPaint.MI_EarlyPaint"
+  },
+  {
+    "name": "SM_Drive_DPAirCondenser_7",
+    "triangles": 6708,
+    "lods": 3,
+    "source": "6a739624ef3f728a73cebb8eada80c08506c1843501cb4d74b6953da58deeb4e",
+    "asset": "11f92f97986fd6d3968f29a01f5976dcfba784475049cca63d7a1e12428942b5",
+    "material": "/FactoryParts/Works/MI_EarlyPaint.MI_EarlyPaint"
+  },
+  {
+    "name": "SM_Drive_DPAirCompressor_5",
+    "triangles": 3656,
+    "lods": 1,
+    "source": "721f52d40b260d99a358d464afd5da98606a29978900a38d23625d0dadaf5f04",
+    "asset": "6d8458b7f2369563aabea6ae3ce9818b9f34151f3822c733b44b03649f302605",
+    "material": "/FactoryParts/Works/MI_EarlyPaint.MI_EarlyPaint"
+  },
+  {
+    "name": "SM_Drive_DPAirCompressor_6",
+    "triangles": 3656,
+    "lods": 1,
+    "source": "721f52d40b260d99a358d464afd5da98606a29978900a38d23625d0dadaf5f04",
+    "asset": "e115dea2edc02553ca896188d20e308c2a14ec793a049b22dc3584cba348d2dc",
+    "material": "/FactoryParts/Works/MI_EarlyPaint.MI_EarlyPaint"
+  },
+  {
+    "name": "SM_Drive_DPAirCompressor_7",
+    "triangles": 3656,
+    "lods": 1,
+    "source": "721f52d40b260d99a358d464afd5da98606a29978900a38d23625d0dadaf5f04",
+    "asset": "dbdfc8c38c1a552d3ad26269eeb3cfd92b253bc2ecafea5e6ab04c71f973afb5",
+    "material": "/FactoryParts/Works/MI_EarlyPaint.MI_EarlyPaint"
+  },
+  {
+    "name": "SM_Drive_DPMechanicalAssembler_8",
+    "triangles": 3040,
+    "lods": 1,
+    "source": "9fc504204f5162d4cfa88a8ae289a570342a31088261c18e7f427adf523c051b",
+    "asset": "a9b6d354893a1316fc886c698696beb087c35df20a98c7f2265b942c847f674b",
+    "material": "/FactoryParts/Works/MI_EarlyPaint.MI_EarlyPaint"
+  },
+  {
+    "name": "SM_Drive_DPPrecisionAssembler_9",
+    "triangles": 3336,
+    "lods": 1,
+    "source": "60ea9f38bd7d2c13ecf0ba47ba9f5b9a6bea1b8cc9385c8d75377bb491e7f9cd",
+    "asset": "e8cc2eccaf0d81274d9ac411ef964d3818225219b2a0a097f69157c969ce7d19",
+    "material": "/FactoryParts/Works/MI_EarlyPaint.MI_EarlyPaint"
+  },
+  {
+    "name": "SM_Drive_DPCalibrationBench_9",
+    "triangles": 3340,
+    "lods": 1,
+    "source": "8cafa43d62505c960ec0c6dc7392be88846d344bcd428ef977eb2954a4fd7ab1",
+    "asset": "bf6b05a22883b9b706617c0a42f85346d1caf0bfa2d5498030e9b58552d963b4",
+    "material": "/FactoryParts/Works/MI_EarlyPaint.MI_EarlyPaint"
+  },
+  {
+    "name": "SM_Drive_DPWorkshopBench_8",
+    "triangles": 2996,
+    "lods": 1,
+    "source": "88c8ef0902e992b6148908ed94a8b24257ee26be80f1d4b412f00a020bbaffc4",
+    "asset": "bd0a9b5d8ce7ab6f36dee04663f83a8aab9159fc18cb4386623b6257b47ebc1a",
+    "material": "/FactoryParts/Works/MI_EarlyPaint.MI_EarlyPaint"
+  },
+  {
+    "name": "SM_FI_Service_DPMechanicalAssembler",
+    "triangles": 6936,
+    "lods": 4,
+    "source": "2a58d6428d699d6f4fecbe647151748ba73bce22ec972d5289ea92c3f524c818",
+    "asset": "bb9d1c0b8001c2dfc68d303243f46403b16e3cee4688b537503ba988ee0b4bdf",
+    "material": "/FactoryParts/Works/MI_EarlyPaint.MI_EarlyPaint"
+  },
+  {
+    "name": "SM_FI_Service_DPPrecisionAssembler",
+    "triangles": 7308,
+    "lods": 4,
+    "source": "29fca31869bd74d2bd6c82f82c1a9b55b4cbad96712d513e3010e9ab008fff9c",
+    "asset": "e71f5f6d043958124e2224c3a1bc8c9350eabc3b5fc6f015dd114db91e679314",
+    "material": "/FactoryParts/Works/MI_EarlyPaint.MI_EarlyPaint"
+  },
+  {
+    "name": "SM_FI_Service_DPCalibrationBench",
+    "triangles": 6052,
+    "lods": 4,
+    "source": "a95df1191b1b120a94116eaddb41169f5eb5272b057129f9f553117769f615aa",
+    "asset": "993e0307209a84e9e964ace831da4a20ae43577d58777941be297458036ba7a2",
+    "material": "/FactoryParts/Works/MI_EarlyPaint.MI_EarlyPaint"
+  },
+  {
+    "name": "SM_FI_Service_DPWorkshopBench",
+    "triangles": 3448,
+    "lods": 4,
+    "source": "45bd0abd1c0f837ea97fcf2112485d0a84b253c12d327c5f37200171eea36335",
+    "asset": "9bd945e851f0e022300b80f126201e02b7211a22203f98ff2ea3b717eda3bedc",
+    "material": "/FactoryParts/Works/MI_EarlyPaint.MI_EarlyPaint"
+  },
+  {
+    "name": "SM_FI_Service_DPRailServiceDepot",
+    "triangles": 8536,
+    "lods": 4,
+    "source": "cd223528874214b059e3a1cfc9a9a0b847dabeb75e230bd52ce8017fbc3a93db",
+    "asset": "fe851d24dd4110ebc5740a6445973f1d51f2fba31f086cdf9e31f324d4fd2524",
+    "material": "/FactoryParts/Works/MI_EarlyPaint.MI_EarlyPaint"
+  },
+  {
+    "name": "SM_FI_Service_DPTransportWorkshop",
+    "triangles": 3044,
+    "lods": 4,
+    "source": "9d82d2c5926cd641df6b3eff4bb20d660f80488b069f7c3ab47010a90d4bbef5",
+    "asset": "824a8f0a3a743a1e02ac2722c13feb2e9d2c1c17679cca28909b18bcbfeb96fe",
+    "material": "/FactoryParts/Works/MI_EarlyPaint.MI_EarlyPaint"
+  },
+  {
+    "name": "SM_FI_Service_DPRubberCalender",
+    "triangles": 28408,
+    "lods": 4,
+    "source": "e63f8e6c82e0b75420e5c88ae17ecd52bce202aa8314864306eb61d965fce2ac",
+    "asset": "1bac5e941a9f24e5b65b6b4323ae43df179f1b00bf1fe9c886077012fa29f666",
+    "material": "/FactoryParts/Works/MI_EarlyPaint.MI_EarlyPaint"
+  },
+  {
+    "name": "SM_FI_Service_DPPaperMill",
+    "triangles": 19128,
+    "lods": 4,
+    "source": "247da6125f1e2a2041fda7443a64de86b5729274b6c32b3c64ab86219857aa05",
+    "asset": "860939431959e67fb2b987f82db5771c5b3833ac5bb042a1b64bcfc609f994c9",
+    "material": "/FactoryParts/Works/MI_EarlyPaint.MI_EarlyPaint"
+  },
+  {
+    "name": "SM_FI_Service_DPFloatBath",
+    "triangles": 3900,
+    "lods": 4,
+    "source": "0aff1df31b41aa8d293d1bac0a03dc4a93a62aa01b5095598ba9d997fc38430a",
+    "asset": "68583e6b44d459e1aaa3b5d4d48f281191c8980e468d172c842a818a7dec2b70",
+    "material": "/FactoryParts/Works/MI_EarlyPaint.MI_EarlyPaint"
+  },
+  {
+    "name": "SM_FI_Service_DPAnnealingLehr",
+    "triangles": 8704,
+    "lods": 4,
+    "source": "741b002285005eedc955b83eb5ae1b832c5148fe2cf0339beb8bfd5aaf80fe24",
+    "asset": "a1d7fe2a05092fa6150f87b4597a6695bb6c5f0ef329a94b58644cd702231dd5",
+    "material": "/FactoryParts/Works/MI_EarlyPaint.MI_EarlyPaint"
+  },
+  {
+    "name": "SM_FI_Service_DPEtchingLine",
+    "triangles": 6780,
+    "lods": 4,
+    "source": "9305969d84033f24141e563244dd29e958d1fb39208aa9b99b0a39d00eba6d88",
+    "asset": "1f68a1bfd495187535ea63ec67c3b901c1fe90a1eb230dea11fa92672895e7de",
+    "material": "/FactoryParts/Works/MI_EarlyPaint.MI_EarlyPaint"
+  },
+  {
+    "name": "SM_FI_Service_DPElectrolyticRecoveryCell",
+    "triangles": 6232,
+    "lods": 4,
+    "source": "8a392413593d5bff752e54398a0cdd8f2380b2156f53acaa147f436ffd02f9d7",
+    "asset": "938eb58b1aee19f7bf649fb16a1b82a6f243fb2ad564df4e8dc14eac38e00ad4",
+    "material": "/FactoryParts/Works/MI_EarlyPaint.MI_EarlyPaint"
+  },
+  {
+    "name": "SM_FI_Service_DPPrecastBed",
+    "triangles": 9680,
+    "lods": 4,
+    "source": "c5af19310b20ce1b254c1d815e9f39d38452b2d75ce3075e8e0ab3b35b77cee8",
+    "asset": "6c8aaf84a4135e8505213292ab91a2271733eb84fea679864fdfdf2a771a99b5",
+    "material": "/FactoryParts/Works/MI_EarlyPaint.MI_EarlyPaint"
+  },
+  {
+    "name": "SM_FI_Service_DPCokeOvenBattery",
+    "triangles": 4508,
+    "lods": 4,
+    "source": "1a3bee2695fea569335d0cfd6aabc4086729d5d5997807fde2e976f9ca311c72",
+    "asset": "0556c8a0ae440b3996637a057ef5b40eec864ba2ef0743cbbea348654a8e9952",
+    "material": "/FactoryParts/Works/MI_EarlyPaint.MI_EarlyPaint"
+  },
+  {
+    "name": "SM_FI_Service_DPFeedHeater",
+    "triangles": 21896,
+    "lods": 4,
+    "source": "14380fbdc16d2ddfa69c542569664c0bd46920814338c26e48bd85ee0e7c381e",
+    "asset": "8e4294b8633b5bdfa58b8ab88eb11326240f9473f42de2d5c7b90a8c7c79fbf2",
+    "material": "/FactoryParts/Works/MI_EarlyPaint.MI_EarlyPaint"
+  },
+  {
+    "name": "SM_FI_Service_DPAirCondenser",
+    "triangles": 5216,
+    "lods": 4,
+    "source": "c9bd5f948619f4f200c93cdd1d2d706de07b22858d207ae000b1cceb09a32051",
+    "asset": "81ea7c72acfb9df2520ea59d783e31b96ff3f1dfff6b269d43b195309a697140",
+    "material": "/FactoryParts/Works/MI_EarlyPaint.MI_EarlyPaint"
+  },
+  {
+    "name": "SM_FI_Service_DPFibreBushing",
+    "triangles": 10308,
+    "lods": 4,
+    "source": "4b136798410db4e4920e8e8f7a67c4629ad194f0c41a3e3c9504c7987f1ef082",
+    "asset": "6bef56ef8ab33fd29ef99491302208c84a8759d7abc01a5ef82db32e890c4d16",
+    "material": "/FactoryParts/Works/MI_EarlyPaint.MI_EarlyPaint"
+  },
+  {
+    "name": "SM_FI_Service_DPFibreGrader",
+    "triangles": 10312,
+    "lods": 4,
+    "source": "1e60f8f8b71506c2d2243c5f46e4ac869207d6f975bfd86af74e38e93d703641",
+    "asset": "45bd3d9892d23da7b8901716f19b6f1353af27962e6fcb2e8a6bf4e3cb32f412",
+    "material": "/FactoryParts/Works/MI_EarlyPaint.MI_EarlyPaint"
+  },
+  {
+    "name": "SM_FI_Service_DPCoolingTower",
+    "triangles": 5784,
+    "lods": 4,
+    "source": "1294b0d6380ffb5db76fa9f3723ac8a70581b8c0bd0343d94d605623d4d5488c",
+    "asset": "53ba5e0eca6461f10f049db7f99f563b00bc717630dc5e83201413fd085fd638",
+    "material": "/FactoryParts/Works/MI_EarlyPaint.MI_EarlyPaint"
+  },
+  {
+    "name": "SM_FI_Service_DPBlastFurnace",
+    "triangles": 29544,
+    "lods": 4,
+    "source": "b5b73021c8413a73de38bb7711159ed0287a3c3c7e09c6a2e0f634bc974ad4c3",
+    "asset": "777f9b9cdbc5b8d8891b1c25519769e4221a12e2ccc57b8bd2305b78dcb72d8b",
+    "material": "/FactoryParts/Works/MI_EarlyPaint.MI_EarlyPaint"
+  },
+  {
+    "name": "SM_FI_Service_DPSteelConverter",
+    "triangles": 6372,
+    "lods": 4,
+    "source": "6c96e49a55e458e97cf0045837969e75ea25367dbeeb1b4db39d13f2cf923073",
+    "asset": "90774737bbc5d025f50c845e5dff3686dc3585b6ef4369afca83dc0b3bb22c9f",
+    "material": "/FactoryParts/Works/MI_EarlyPaint.MI_EarlyPaint"
+  },
+  {
+    "name": "SM_FI_Service_DPForgingHammer",
+    "triangles": 18140,
+    "lods": 4,
+    "source": "6d411268072b1b4efb044a845665a636abef950ed7c3ff398212a47034cb04c3",
+    "asset": "fa4481a95b0258f62b16c63bfbe8ad18fc3283ce68d806d5ec246f21eee6c6a2",
+    "material": "/FactoryParts/Works/MI_EarlyPaint.MI_EarlyPaint"
+  },
+  {
+    "name": "SM_FI_Service_DPWheelLathe",
+    "triangles": 19156,
+    "lods": 4,
+    "source": "e02bbcad018c2ff5fb6b8a7b3f819b92fb151a65a30353ea64aa8883c5324508",
+    "asset": "29319947f7acfcbe3fa02a282e294a0f85fba2719c167cc700587bae7a02b201",
+    "material": "/FactoryParts/Works/MI_EarlyPaint.MI_EarlyPaint"
+  },
+  {
+    "name": "SM_FI_Service_DPMatteSmelter",
+    "triangles": 3176,
+    "lods": 4,
+    "source": "510cb1397f0b9f696cb317ee786d5834f4ef9b19bd3f8e960167d34ef9c3e378",
+    "asset": "2a70fd791b0c5e35e76fde5824cc4649831e9c8317f89edfc35ce9414bec8be3",
+    "material": "/FactoryParts/Works/MI_EarlyPaint.MI_EarlyPaint"
+  },
+  {
+    "name": "SM_FI_Service_DPCopperConverter",
+    "triangles": 10796,
+    "lods": 4,
+    "source": "fa21c08ba413e7405e4ba323673c96b6ce2861e98885b87cacf91e65a3c946e3",
+    "asset": "0840ce68a07235a01961632d6de984e8d1029777dc760ec3c81bb8284cdbbdda",
+    "material": "/FactoryParts/Works/MI_EarlyPaint.MI_EarlyPaint"
+  },
+  {
+    "name": "SM_FI_Service_DPContinuousCaster",
+    "triangles": 13140,
+    "lods": 4,
+    "source": "051b50fdd27c3b78e7138c0ab0c1178aebc22a74fdb457ab292123e760f9a537",
+    "asset": "be9218199bc663e4d36d0f084ff5177402c9b416681690314f37ae23ec47f516",
+    "material": "/FactoryParts/Works/MI_EarlyPaint.MI_EarlyPaint"
+  },
+  {
+    "name": "SM_FI_Service_DPLimeSlaker",
+    "triangles": 5676,
+    "lods": 4,
+    "source": "7489b2362e912d6ec29704b69ec2f9932c6eef03cd0d2e3a15b459a7658ee619",
+    "asset": "00a3382330994e8d689d4839b1e89999cb308b25feaae58111cfea4a0f2117cb",
+    "material": "/FactoryParts/Works/MI_EarlyPaint.MI_EarlyPaint"
+  },
+  {
+    "name": "SM_FI_Service_DPCementMill",
+    "triangles": 9328,
+    "lods": 4,
+    "source": "d7241913bdc130459ca87657afecd40ad97116d042358a22b0bb7b92371fc3c7",
+    "asset": "4335ad3599f0ba7527292b664795721596db7ec900b114b57cc24fb9e9c21f1a",
+    "material": "/FactoryParts/Works/MI_EarlyPaint.MI_EarlyPaint"
+  },
+  {
+    "name": "SM_FI_Service_DPSlagGranulator",
+    "triangles": 14468,
+    "lods": 4,
+    "source": "d92cd7402b4d6627168ae962f4652e3bbee6d8f4e1fa9f5de3f99f16ec9d5154",
+    "asset": "e90796dee46160605da5da77ea95ef3d7d6f27c3327de9c5198a223bbbeb5348",
+    "material": "/FactoryParts/Works/MI_EarlyPaint.MI_EarlyPaint"
+  },
+  {
+    "name": "SM_FI_Service_DPTunnelKiln",
+    "triangles": 18584,
+    "lods": 4,
+    "source": "e703826312ef803b7708ff855b87aac73d9869509023383c21227e050c54efe5",
+    "asset": "0e3b768edfe8c69a21abcb3a727bdc51be641aa7797484b6abb31e080a8d5d49",
+    "material": "/FactoryParts/Works/MI_EarlyPaint.MI_EarlyPaint"
+  },
+  {
+    "name": "SM_FI_Service_DPGlassFurnace",
+    "triangles": 13828,
+    "lods": 4,
+    "source": "9f4040b4ed70f17801abe6a3becfaf015e91ce13b51c5a412a987ec4febe4c08",
+    "asset": "033097a7effb0540b43c04baf4ed41cff8304470a4657cd9f4ba4edeaa95e627",
+    "material": "/FactoryParts/Works/MI_EarlyPaint.MI_EarlyPaint"
+  },
+  {
+    "name": "SM_FI_Service_DPPropagationNursery",
+    "triangles": 8376,
+    "lods": 4,
+    "source": "601a49368f8d0c0a27d4f25f8f517187db565083ddc8e043f54e084b2ba0f9a0",
+    "asset": "f565486e995bba55f2016fb6385bba7c27f511c65770de9183a3d16016d6bb53",
+    "material": "/FactoryParts/Works/MI_EarlyPaint.MI_EarlyPaint"
+  },
+  {
+    "name": "SM_FI_Service_DPFilterPress",
+    "triangles": 11264,
+    "lods": 4,
+    "source": "0ce44b9d7d769daf42f7397aaab68f4c8123a117227b8dc69e78add61716cad6",
+    "asset": "66fed40003edd99cab86f2c88035572f58472338617315bffd3e47be930d9831",
+    "material": "/FactoryParts/Works/MI_EarlyPaint.MI_EarlyPaint"
+  },
+  {
+    "name": "SM_FI_Service_DPSettlingTank",
+    "triangles": 6860,
+    "lods": 4,
+    "source": "335a6a5bff1a136faa523aef73342a68355bf2e22163b7c1fe9194e6590a206a",
+    "asset": "9a13d4395a85cdfb29f5bf876abb83794511843aeb634aa9ce11e5837d8ca3ec",
+    "material": "/FactoryParts/Works/MI_EarlyPaint.MI_EarlyPaint"
+  },
+  {
+    "name": "SM_FI_Service_DPGasScrubber",
+    "triangles": 10752,
+    "lods": 4,
+    "source": "d6c887a02e46b0504d413d89f01352b7b786e673894de91c1b1065ed71e69336",
+    "asset": "b84fc29468a41b166fdc291ec8b7b83c4fc4c2eae60877eedf79457689e07bfb",
+    "material": "/FactoryParts/Works/MI_EarlyPaint.MI_EarlyPaint"
+  },
+  {
+    "name": "SM_FI_Service_DPTarStill",
+    "triangles": 16296,
+    "lods": 4,
+    "source": "2b2bf2247c2c32319f09081d1fe59d9c24a32575bfdc0aa32603fde7b253f610",
+    "asset": "914d405736d84f0753a0f478982d35175a140f1531275afb27d238a96777beb6",
+    "material": "/FactoryParts/Works/MI_EarlyPaint.MI_EarlyPaint"
+  },
+  {
+    "name": "SM_FI_Service_DPRecoveryBoiler",
+    "triangles": 20696,
+    "lods": 4,
+    "source": "7571b67c958566d7697bc0d3d2d8003b1163dac8729208db264346ab6b937811",
+    "asset": "c3f8aa58fc819b61e1c700874e2597a9169769b917c45aa87dae8949c50d15c3",
+    "material": "/FactoryParts/Works/MI_EarlyPaint.MI_EarlyPaint"
+  },
+  {
+    "name": "SM_FI_Service_DPProcessReactor",
+    "triangles": 37184,
+    "lods": 4,
+    "source": "e0f21ff14f8b5c90b89de53136bf5d7a2a6e3d6b9b6245620ea6b9ab7d1c36ae",
+    "asset": "25ce16caf0e12a3080e24c9eab46fb0e0a89342098e756de020fee43bba9502d",
+    "material": "/FactoryParts/Works/MI_EarlyPaint.MI_EarlyPaint"
+  },
+  {
+    "name": "SM_FI_Service_DPAcidPlant",
+    "triangles": 15736,
+    "lods": 4,
+    "source": "f77b2af99e97c546f9bf7634158cc2c7ed0281680ea6f28db17c3a37c1a7c4e9",
+    "asset": "67daae25e44705c9994479ca51557bd405b2c793148388bc4697530ce6edab11",
+    "material": "/FactoryParts/Works/MI_EarlyPaint.MI_EarlyPaint"
+  },
+  {
+    "name": "SM_FI_Service_DPSolventStill",
+    "triangles": 10492,
+    "lods": 4,
+    "source": "43db5a6c3ab0589ce16c5d61b8bc8d395d46f9062a546b221c95e3f55ac7459a",
+    "asset": "d7e5d54e93d0acfd5db8a02feab087d47d7fbdbf42b64ff57703ded4c2a3894a",
+    "material": "/FactoryParts/Works/MI_EarlyPaint.MI_EarlyPaint"
+  },
+  {
+    "name": "SM_FI_Service_DPPulpDigester",
+    "triangles": 7256,
+    "lods": 4,
+    "source": "b519afa63026b3ea1f8943626d31667abe93fa4d41380e184c07488d8fb3cfa7",
+    "asset": "0c6892260430300ff7466bc6fab751aef4f460f72aef7cc4e47157496dd06367",
+    "material": "/FactoryParts/Works/MI_EarlyPaint.MI_EarlyPaint"
+  },
+  {
+    "name": "SM_FI_Service_DPFractionatingColumn",
+    "triangles": 18192,
+    "lods": 4,
+    "source": "829ad15ce72a4ab65ee0f1e2e94774112668323a4872b826ddd9b0b77c4cba84",
+    "asset": "299233ccfca961738acf3b9f4918dd4fd1407e0b3138396a721dc01070569b08",
+    "material": "/FactoryParts/Works/MI_EarlyPaint.MI_EarlyPaint"
+  },
+  {
+    "name": "SM_FI_Service_DPCoilWinder",
+    "triangles": 8836,
+    "lods": 4,
+    "source": "d790cbd995ded36687ff484a92ba59d771becd87b144e21f380ca2564cde8165",
+    "asset": "3fd306114c5d9f2bec9e1149b9d955ed782b0c1660caa3c4546158135fd51aef",
+    "material": "/FactoryParts/Works/MI_EarlyPaint.MI_EarlyPaint"
+  },
+  {
+    "name": "SM_FI_Service_DPAirCompressor",
+    "triangles": 10676,
+    "lods": 4,
+    "source": "376832a46ae537fbf16e0787af4097231393e5b95e300e89c31f7fbf577d5345",
+    "asset": "23d20ad7eeab3790a28eeee19f86994b1abec89a8a266abe48f8389b841578db",
+    "material": "/FactoryParts/Works/MI_EarlyPaint.MI_EarlyPaint"
+  },
+  {
+    "name": "SM_FI_Service_DPSurfaceCondenser",
+    "triangles": 18380,
+    "lods": 4,
+    "source": "9b65eb4288a1ff730561eb544df51fc645fa7fe6eaa7b779af239e47d1570272",
+    "asset": "71f26ac5a6d6d9bbf88311c8f9c82ef67236e88cd4843bc9081a68b0cf355f02",
+    "material": "/FactoryParts/Works/MI_EarlyPaint.MI_EarlyPaint"
+  },
+  {
+    "name": "SM_FI_Service_DPPressureSwingSeparator",
+    "triangles": 16628,
+    "lods": 4,
+    "source": "394830f3a01718f0b9cb52c681006d5dec3eea7a30d5986288d24e3ba293e1cd",
+    "asset": "18e18bbea9b6c0a68e1ca39d85478a999e92a94d397bd19ce04b331adf690f22",
+    "material": "/FactoryParts/Works/MI_EarlyPaint.MI_EarlyPaint"
+  },
+  {
+    "name": "SM_FI_BlankBelt",
+    "triangles": 816,
+    "lods": 4,
+    "source": "a8b3ac9f95e5b1170e9eaab1ed78d00f5ee01c7926a51fb463962ea849cd35fb",
+    "asset": "66653b6e1a6a323666cc6205091d87366734bf5b5665e8d0fa4977d19c7cbb7c",
+    "material": "/FactoryParts/Works/MI_EarlyPaint.MI_EarlyPaint"
+  },
+  {
+    "name": "SM_FI_BlankPipe",
+    "triangles": 1480,
+    "lods": 4,
+    "source": "1e847b1e238970f3728c581070df9a275cc754f1ca8397b9bb2eb0ad781d3e94",
+    "asset": "e89c8d61692e41184a065bfaf61dfbf07365ae4a4fa2908fecca3449ba6f83c9",
+    "material": "/FactoryParts/Works/MI_EarlyPaint.MI_EarlyPaint"
+  },
+  {
+    "name": "SM_DPRefitToolbench",
+    "triangles": 58628,
+    "lods": 4,
+    "source": "6730e7185a0cc7ec095832c26bc13a759b79dab34cadbe180152a5288518bc7f",
+    "asset": "358f9df792c7c497e4b286aab42a3510a0b96a13e16a88bf80b267a737bcc7c3",
+    "material": "/FactoryParts/Works/MI_EarlyPaint.MI_EarlyPaint"
+  },
+  {
+    "name": "SM_Grid9_Fittingtable",
+    "triangles": 86366,
+    "lods": 4,
+    "source": "2dd742443120195453645723c1b45f1f1fa10c8b47c9cf15626074573d20cc81",
+    "asset": "141ac4cd68591c504e5269be3aff808668cc697ce47152cafe6ace6eb2cfe66d",
+    "material": "/FactoryParts/Works/MI_EarlyPaint.MI_EarlyPaint"
+  },
+  {
+    "name": "SM_DPRefitShaker",
+    "triangles": 95206,
+    "lods": 4,
+    "source": "6c6311b10b13cc99332d4847f9d4c1676ffb395667416cab21de12ca9f3bfd49",
+    "asset": "1b6ed9a1f36a8ef57154fcd19fbfbdd8a33038ad5c119cf64bffb73b99b5c0ee",
+    "material": "/FactoryParts/Works/MI_EarlyPaint.MI_EarlyPaint"
+  },
+  {
+    "name": "SM_DPRefitAlloypot",
+    "triangles": 124230,
+    "lods": 4,
+    "source": "af2df6ae0a721769348f9ea7c7bc9654e83d441a016397d0cfb6fdf01da61cbd",
+    "asset": "c8d262dc913c08e9e4fc173a3e813486aadae83d23ecc7ffa0ac25054c40bbb3",
+    "material": "/FactoryParts/Works/MI_EarlyPaint.MI_EarlyPaint"
+  },
+  {
+    "name": "SM_DPRefitKiln",
+    "triangles": 144438,
+    "lods": 4,
+    "source": "1c8630da86b611def064c64e699cb57690ab77037ffdbc845c36e0bf21c5f4f3",
+    "asset": "2d403d2648a56206bb184d421bcdbd89ae6a0a20c1d8bf6448ed07bfa4ed2e31",
+    "material": "/FactoryParts/Works/MI_EarlyPaint.MI_EarlyPaint"
+  },
+  {
+    "name": "SM_Grid9_Gantry",
+    "triangles": 104170,
+    "lods": 4,
+    "source": "3953a9b7d99150d0fd05a15cdc83a908860fc96ed0746df302bb782264ded1e9",
+    "asset": "88341d927196cf4351cbe66aa6b36f9a03b61a0dd73397f41105fc2d27cd9cd3",
+    "material": "/FactoryParts/Works/MI_EarlyPaint.MI_EarlyPaint"
+  },
+  {
+    "name": "SM_Grid9_Melttower",
+    "triangles": 121050,
+    "lods": 4,
+    "source": "c601c207a1d40506ff26b53d41ac7be3d707176234b9c90eecc2b52829bee27f",
+    "asset": "7c12b4b614d5bb447f633bb595a4e3e0a842070b0b884124d331aa43143d7199",
+    "material": "/FactoryParts/Works/MI_EarlyPaint.MI_EarlyPaint"
+  },
+  {
+    "name": "SM_Grid9_Castingwheel",
+    "triangles": 88330,
+    "lods": 4,
+    "source": "db716cd0ba591728a245b8519208011a503da4536c79c76cb5978fc04ecf3b70",
+    "asset": "fa0859d397666c8fd35d04c30d68bb07e91f2913b35d0a0c3b3a323694b8d7ea",
+    "material": "/FactoryParts/Works/MI_EarlyPaint.MI_EarlyPaint"
+  },
+  {
+    "name": "SM_Grid9_Still",
+    "triangles": 184528,
+    "lods": 4,
+    "source": "2669ae8e983236e594ddaf34beeef9916d92ce1acb19bce8bafc552104d160b3",
+    "asset": "5b75db8ff8cc9c4dd765bb65859a1f9f7efae4a129d8c5f48f604e31b7c7ac65",
+    "material": "/FactoryParts/Works/MI_EarlyPaint.MI_EarlyPaint"
+  },
+  {
+    "name": "SM_DPRefitMixer",
+    "triangles": 229508,
+    "lods": 4,
+    "source": "4a14bccd009af3407ab27ae9b06090e1e86049a4aab40ecee6da4cfc5fadf6d6",
+    "asset": "cda6ea9cd26332c3e9e3c7f2f93c936dc6a519dd1b11fb0bd6e69d762248d729",
+    "material": "/FactoryParts/Works/MI_EarlyPaint.MI_EarlyPaint"
+  },
+  {
+    "name": "SM_Grid9_Cleanbench",
+    "triangles": 95982,
+    "lods": 4,
+    "source": "d7dc99c7fabe82aee056d6f94c060f64b340bb671f918c1ef8f274e91916c2e8",
+    "asset": "39d5ca3bde9402d547ee8678032738afc577c8bc73938347fd73f63e91da3f13",
+    "material": "/FactoryParts/Works/MI_EarlyPaint.MI_EarlyPaint"
+  },
+  {
+    "name": "SM_DPRefitWetassembly",
+    "triangles": 141086,
+    "lods": 4,
+    "source": "12c1a67153e13954556df005f22dc3936e3896e1099a0622902adf703338e9c0",
+    "asset": "be251a6ade5a9f533e6cb18c697fb9cbbd0f07decd5d6b1cc79a69bbf2c6df2b",
+    "material": "/FactoryParts/Works/MI_EarlyPaint.MI_EarlyPaint"
+  },
+  {
+    "name": "SM_DPRefitWashdeck",
+    "triangles": 204262,
+    "lods": 4,
+    "source": "6d35a73fa4433cf95b8aac5e02afcda919a0427140ecdbf106093c4f17ff949b",
+    "asset": "ce697f53be913c639ed59a39e397285c1665de33f2ce7251dbdc16df7a2e8fcf",
+    "material": "/FactoryParts/Works/MI_EarlyPaint.MI_EarlyPaint"
+  },
+  {
+    "name": "SM_Grid9_Cylindermill",
+    "triangles": 154366,
+    "lods": 4,
+    "source": "5b78d7045952dc5e0e0ac414623026a303e888e061805aa5d974a37ab35fdc8f",
+    "asset": "fcdfcdcc3045069b605b36470081e31e6ca4d869ad3c184e89db033fc0ac910e",
+    "material": "/FactoryParts/Works/MI_EarlyPaint.MI_EarlyPaint"
+  },
+  {
+    "name": "SM_Grid9_Settler",
+    "triangles": 122756,
+    "lods": 4,
+    "source": "0e555672fb98e5490860c8f559cf241ea7ff57c60b2868469f1bdfa9049b3cb6",
+    "asset": "21dd06be7298152282a1750ae85643946d21ae0ddc063d2ac55b9295a8ceba01",
+    "material": "/FactoryParts/Works/MI_EarlyPaint.MI_EarlyPaint"
+  },
+  {
+    "name": "SM_Grid9_Preheater",
+    "triangles": 196066,
+    "lods": 4,
+    "source": "e86c8859de8056de08c58c7427be4438dcbb658c12cb7cf281d33514e39bbd3c",
+    "asset": "b2719e8d4f508bda012826de7b80c673ee32e24c27b0da7b511253837bb6e414",
+    "material": "/FactoryParts/Works/MI_EarlyPaint.MI_EarlyPaint"
+  },
+  {
+    "name": "SM_Grid9_Fractionator",
+    "triangles": 170354,
+    "lods": 4,
+    "source": "c19007c2ae97e9e7e2f124c864b91d9264a37c71f408952598c63a300c158ee0",
+    "asset": "f173d96fc39ed1b30630d8825cbde754f9c4af7a8e951cd29ef3a74b109c9be6",
+    "material": "/FactoryParts/Works/MI_EarlyPaint.MI_EarlyPaint"
+  },
+  {
+    "name": "SM_Grid9_Reactor",
+    "triangles": 137290,
+    "lods": 4,
+    "source": "0c568c3d93afc68ecdbd59f008666be018e5bdbe3dee8b655a2e3e7b3dd92725",
+    "asset": "86b38054dff75236208630ea40891c94e3532d7b1b13650de653784dfde71f44",
+    "material": "/FactoryParts/Works/MI_EarlyPaint.MI_EarlyPaint"
+  },
+  {
+    "name": "SM_Grid9_Filler",
+    "triangles": 82838,
+    "lods": 4,
+    "source": "6d0d0ef7e7ecf9d86b16783c659f7b5abd179b70e977480a07aac8bf3a7599a7",
+    "asset": "184d9542c3197fcb5dfe8ed0080da8cd7d1c43981123392b4550e270a30c4c70",
+    "material": "/FactoryParts/Works/MI_EarlyPaint.MI_EarlyPaint"
+  },
+  {
+    "name": "SM_Grid9_OilMill",
+    "triangles": 123754,
+    "lods": 4,
+    "source": "70f382be9dea5bbbf39328817d8627130ab77b6d8a2cb8b6f9121f3cb32085f8",
+    "asset": "cfea27b04d4c08eb0d6cfd244187ccff11dd9df611a02a03867f29d737465d38",
+    "material": "/FactoryParts/Works/MI_EarlyPaint.MI_EarlyPaint"
+  },
+  {
+    "name": "SM_Grid9_Accelerator",
+    "triangles": 259136,
+    "lods": 4,
+    "source": "b518e809ed85b76cdc2f03e8273d16a9f082c3da227ce05334fe2e7ca5df048a",
+    "asset": "4024b258861bddc758ad2bd9fab30e6c2f43331e7de46161b3cc99b4e5462404",
+    "material": "/FactoryParts/Works/MI_EarlyPaint.MI_EarlyPaint"
+  },
+  {
+    "name": "SM_Grid9_Transmuter",
+    "triangles": 172810,
+    "lods": 4,
+    "source": "89220428a50dbbf5581bf6d537e58f2aef0dfa8a1e581530cc54852d0725ae20",
+    "asset": "ca9fd5b38ffc6028b61c79f08c839f8a1d4a420ac389458a11d8b022a7dd679a",
+    "material": "/FactoryParts/Works/MI_EarlyPaint.MI_EarlyPaint"
+  },
+  {
+    "name": "SM_Grid9_Imprinter",
+    "triangles": 145792,
+    "lods": 4,
+    "source": "25ab2baeed44d79e35e1860c820259d454be9ef0bca418adfd9efee2aa221649",
+    "asset": "2e9d7ac94241681fa1af7af1fb2592503eefd83379e76f7562d96da850afaa5f",
+    "material": "/FactoryParts/Works/MI_EarlyPaint.MI_EarlyPaint"
+  },
+  {
+    "name": "SM_Grid9_MineHead",
+    "triangles": 217738,
+    "lods": 4,
+    "source": "03c1cfac0e6c4bf8933f9cdb4afeace4920596953d6740bd8fb0687862455cd4",
+    "asset": "c4c5d3d84ad9f77c248c542c344586b8a01832b92969e23ed830720bc671593b",
+    "material": "/FactoryParts/Works/MI_EarlyPaint.MI_EarlyPaint"
+  },
+  {
+    "name": "SM_DPRefitBoiler",
+    "triangles": 185434,
+    "lods": 4,
+    "source": "7ae581e7a022def83f29330920eac633582b55ee7ca7635292cc7ddb48b2aea8",
+    "asset": "e553a0a49a851ca8709a9a06ece7bc04012aad50eeefaf2cb7ee7a9dd25960db",
+    "material": "/FactoryParts/Works/MI_EarlyPaint.MI_EarlyPaint"
+  },
+  {
+    "name": "SM_Grid9_SteamTurbine",
+    "triangles": 174502,
+    "lods": 4,
+    "source": "8348798bcaefc2dbfc82c1d0a5263917ff840308cda289fb35c72e25fa6ec77e",
+    "asset": "57400d4cc20d5b0c1b9136e5fadb6a9ad6c66ccf58078dbc0fd12efd00042670",
+    "material": "/FactoryParts/Works/MI_EarlyPaint.MI_EarlyPaint"
+  },
+  {
+    "name": "SM_Grid9_Ropeway",
+    "triangles": 68196,
+    "lods": 4,
+    "source": "927fd7854eb481ad583fbe951bc83c6a5ee8f4fb1c3f431f832535c62114ef18",
+    "asset": "b4a38b1ef4f8ba1437c15b6b858e1fc367a7fd5c66ab061c0048a9d5b6abe58d",
+    "material": "/FactoryParts/Works/MI_EarlyPaint.MI_EarlyPaint"
+  },
+  {
+    "name": "SM_DPMechanicalAssembler",
+    "triangles": 75768,
+    "lods": 4,
+    "source": "c64c4a63df4657ec0f80e67fed449607af8df87f2582f011771d6c758a71c52d",
+    "asset": "2ea0d1fd273d32f2d88fdbbab9346726adc015d2a89cdb0b7b6cb1bab91a87a4",
+    "material": "/FactoryParts/Works/MI_EarlyPaint.MI_EarlyPaint"
+  },
+  {
+    "name": "SM_DPBlastFurnace",
+    "triangles": 93474,
+    "lods": 4,
+    "source": "e199d89a6359291408871d379e08289ca298f19c98d751ba855d72d2abc39802",
+    "asset": "36fb853eed078b6ae66011ec12796febf050de66271db49e992689f59aa2d771",
+    "material": "/FactoryParts/Works/MI_EarlyPaint.MI_EarlyPaint"
+  },
+  {
+    "name": "SM_DPSteelConverter",
+    "triangles": 75734,
+    "lods": 4,
+    "source": "2f068bd218694cdabf07aceffe8426ad02902ebcd80e48567fa9780934166593",
+    "asset": "f19a5fb0cd16f407f0e2c81690915490b71e92229d52772370cae162543a5a0c",
+    "material": "/FactoryParts/Works/MI_EarlyPaint.MI_EarlyPaint"
+  },
+  {
+    "name": "SM_DPForgingHammer",
+    "triangles": 73022,
+    "lods": 4,
+    "source": "26d00e0d458d9f6849fc9eb152bb466229fec1ccc1925abfd4ab20f86ee51a57",
+    "asset": "ef1a05488b477ca49bab57427d4f86c283e52238232d566239c4760a6d23b40e",
+    "material": "/FactoryParts/Works/MI_EarlyPaint.MI_EarlyPaint"
+  },
+  {
+    "name": "SM_DPWheelLathe",
+    "triangles": 59460,
+    "lods": 4,
+    "source": "ceddf2f9d58fb771e44ae7aed1429873e0cb49f6177f1851b459ed6b6ab55e22",
+    "asset": "ea959d0d02349a437ecda2b90a6f2756d5b319f09f74fa6bb5115859d7ebbf37",
+    "material": "/FactoryParts/Works/MI_EarlyPaint.MI_EarlyPaint"
+  },
+  {
+    "name": "SM_DPMatteSmelter",
+    "triangles": 88090,
+    "lods": 4,
+    "source": "a7020cb7efe15787fb465bdcadfa7c708bf18c590d6ea6c8809624552f4c9f82",
+    "asset": "2c2a9632594f89d09ae64315af05a21170197448646b7f54651f37a535fbc8b4",
+    "material": "/FactoryParts/Works/MI_EarlyPaint.MI_EarlyPaint"
+  },
+  {
+    "name": "SM_DPCopperConverter",
+    "triangles": 70482,
+    "lods": 4,
+    "source": "3170da8b61bb099e193b4a481ab059de9f96ebbe121457ff2fd0fdb7ec6652b1",
+    "asset": "9ce9a80d2ec53d13ef1ef31d8f9ebef09c744ae69f3a3d43b17460c669b19e44",
+    "material": "/FactoryParts/Works/MI_EarlyPaint.MI_EarlyPaint"
+  },
+  {
+    "name": "SM_DPContinuousCaster",
+    "triangles": 72054,
+    "lods": 4,
+    "source": "1b42362f498d7eea36e61c8abebc340c300f031dc470571072a50f584c97be41",
+    "asset": "2a399676e2cc977812ca41da555bffff2c1916b445dfb4c8d7b0f26d1585c807",
+    "material": "/FactoryParts/Works/MI_EarlyPaint.MI_EarlyPaint"
+  },
+  {
+    "name": "SM_DPLimeSlaker",
+    "triangles": 71582,
+    "lods": 4,
+    "source": "10186ddb8838d554e783a10cc0fb791d5942dbf8e1f2ecb8f0711815cf9b5404",
+    "asset": "6afc66232769729d38b687566c82cdc407335f59d56ee228a99a0e96e9ac0847",
+    "material": "/FactoryParts/Works/MI_EarlyPaint.MI_EarlyPaint"
+  },
+  {
+    "name": "SM_DPClinkerCooler",
+    "triangles": 74194,
+    "lods": 4,
+    "source": "03c73723180c22237001b534a0ab558cc64218a912942dd0f7329fcb22fcdb30",
+    "asset": "699e5551ca9cd76638b6cbdef822722b108a65304d30b528ff7f5f9ae24e168b",
+    "material": "/FactoryParts/Works/MI_EarlyPaint.MI_EarlyPaint"
+  },
+  {
+    "name": "SM_DPCementMill",
+    "triangles": 57510,
+    "lods": 4,
+    "source": "bc60398bfd138e424a66d59a6e098a3d8dfc402c31ebdbe41ede0f68f711ff31",
+    "asset": "dd42a6946b57239b05831cf3234446c6cfb14df2b5a79ca2e645a0bf94d8877e",
+    "material": "/FactoryParts/Works/MI_EarlyPaint.MI_EarlyPaint"
+  },
+  {
+    "name": "SM_DPPrecastBed",
+    "triangles": 56432,
+    "lods": 4,
+    "source": "a89fe8a180255a9976e3f12f80f5448a060612c5df4838af1b0dd9f7e9c20c56",
+    "asset": "11672018032438d52b59f367358ae440345b62e141a02aa5132849bcd6edfc61",
+    "material": "/FactoryParts/Works/MI_EarlyPaint.MI_EarlyPaint"
+  },
+  {
+    "name": "SM_DPSlagGranulator",
+    "triangles": 85952,
+    "lods": 4,
+    "source": "05e660efbb149d56cdf6004e7e5a503637d19e740341f037952b732c27687155",
+    "asset": "2533c1b42833601a653258654d647d2998aebdf72307b77b29306a9dd83f6a66",
+    "material": "/FactoryParts/Works/MI_EarlyPaint.MI_EarlyPaint"
+  },
+  {
+    "name": "SM_DPTunnelKiln",
+    "triangles": 67628,
+    "lods": 4,
+    "source": "9134f3d24eeb16bb4e58a69d72c952d99334c2a79bd44f07b3eb7dd38ad91b6e",
+    "asset": "2549680e6fc2193b816afa6b81736c387fc10793430552536722e58b50ccb6a5",
+    "material": "/FactoryParts/Works/MI_EarlyPaint.MI_EarlyPaint"
+  },
+  {
+    "name": "SM_DPGlassFurnace",
+    "triangles": 69598,
+    "lods": 4,
+    "source": "31d9dc0b1b7c284953f19a0baf099c03d0027412031e847d6f9ea214f8943dc7",
+    "asset": "13ce23a3f288bc76de1738053469d8424375bbb57b47630a0e2713ee064f229c",
+    "material": "/FactoryParts/Works/MI_EarlyPaint.MI_EarlyPaint"
+  },
+  {
+    "name": "SM_DPFloatBath",
+    "triangles": 62270,
+    "lods": 4,
+    "source": "599f380b8835e38e6b23443b22886881eac423b03dd157778d43abd8b240bbfe",
+    "asset": "47e6131a8879fcc5c9c6bcb45755c594a562e4d187d5e0c59301039bb55eacb2",
+    "material": "/FactoryParts/Works/MI_EarlyPaint.MI_EarlyPaint"
+  },
+  {
+    "name": "SM_DPAnnealingLehr",
+    "triangles": 71670,
+    "lods": 4,
+    "source": "ea1ad68381f7b75eae99f9bfd26e116dcb78ee61637da2b352aa03c2d3e7a66d",
+    "asset": "b4962c5fe5a5aa5d4fc1a8663ff6925a899c12aad3c6259fcde9a977ae93576e",
+    "material": "/FactoryParts/Works/MI_EarlyPaint.MI_EarlyPaint"
+  },
+  {
+    "name": "SM_DPFibreBushing",
+    "triangles": 65566,
+    "lods": 4,
+    "source": "e9b8c299a1a65a21b54a89df28cada4cfcb6805dd2ac89c73f999b0c4f4195b7",
+    "asset": "37e67fd6031dda22a5de85cbed9cf36ea78ec9ebeaca09aa38ea1649c3d5b4af",
+    "material": "/FactoryParts/Works/MI_EarlyPaint.MI_EarlyPaint"
+  },
+  {
+    "name": "SM_DPTimberSplitter",
+    "triangles": 77716,
+    "lods": 4,
+    "source": "894b64822e7447f6d2fe4bf4790422620327f07319257f840b3f5f0933a3061e",
+    "asset": "37f8d2563b4b8205f4a22f43f1fc54b8f8a24227ab693cb48cadf8bde5cc469a",
+    "material": "/FactoryParts/Works/MI_EarlyPaint.MI_EarlyPaint"
+  },
+  {
+    "name": "SM_DPPropagationNursery",
+    "triangles": 71304,
+    "lods": 4,
+    "source": "39d1b1827148d0ebebe18d18c26303a9dd99f8f86c4a26d210c4a3de568e0161",
+    "asset": "e2630d1e65b25ea3192110c16021b32d9c56641350fb851eb112a72ffb757f3b",
+    "material": "/FactoryParts/Works/MI_EarlyPaint.MI_EarlyPaint"
+  },
+  {
+    "name": "SM_DPPaperMill",
+    "triangles": 71522,
+    "lods": 4,
+    "source": "0d7e5c265837cfae3d67a8c184d84bfeb8b4bd7ec65c6f9e575536e1b0eeb494",
+    "asset": "3a925f9b59c8a98e0affc8b73f86bb0f5ad150c3cb20563189e9345a6ef63c59",
+    "material": "/FactoryParts/Works/MI_EarlyPaint.MI_EarlyPaint"
+  },
+  {
+    "name": "SM_DPFilterPress",
+    "triangles": 74156,
+    "lods": 4,
+    "source": "b093dfb139b640f4aa5f56a9f42178f65c4f43cf56c837890475668ec4a1bce9",
+    "asset": "ae6d1fe17ffa332529ba8a1113000ba751ad2f290330700e9b848fad6a216a06",
+    "material": "/FactoryParts/Works/MI_EarlyPaint.MI_EarlyPaint"
+  },
+  {
+    "name": "SM_DPSettlingTank",
+    "triangles": 100554,
+    "lods": 4,
+    "source": "1e54753875426ec60483f13864a76180fa6d2992325fbed5f7f3709f5d691901",
+    "asset": "fff3205947ecbacd2f586083068734b3cc4b0c278c19ef70877e4a7128bfd867",
+    "material": "/FactoryParts/Works/MI_EarlyPaint.MI_EarlyPaint"
+  },
+  {
+    "name": "SM_DPCokeOvenBattery",
+    "triangles": 73672,
+    "lods": 4,
+    "source": "6d8837253dfe5f2b4f04ce2513c2a7f56cd40f50f3d76bd217c28f4a485ff44c",
+    "asset": "86bddef6c5b5595415f331e1e0cd41c071d1e19de029cf2df2b88b7a01dee9ea",
+    "material": "/FactoryParts/Works/MI_EarlyPaint.MI_EarlyPaint"
+  },
+  {
+    "name": "SM_DPGasScrubber",
+    "triangles": 105924,
+    "lods": 4,
+    "source": "c0728862c4425b60b588df11e004ab0aa3dc2f6914aa5f1e2806ce338d430b23",
+    "asset": "fb35e6d3aa6723c8b332c2da34fb007d50dde3ea104363996a3d1093de67ef62",
+    "material": "/FactoryParts/Works/MI_EarlyPaint.MI_EarlyPaint"
+  },
+  {
+    "name": "SM_DPTarStill",
+    "triangles": 114012,
+    "lods": 4,
+    "source": "030e5628cc247d8fb660f8286e2f4af85834e987731071794dce65c687cb214d",
+    "asset": "4a5d0671df4dfd6fd5d828e7af6cc748bc012b8af0cbc2040b5929fd8e3da312",
+    "material": "/FactoryParts/Works/MI_EarlyPaint.MI_EarlyPaint"
+  },
+  {
+    "name": "SM_DPRecoveryBoiler",
+    "triangles": 94336,
+    "lods": 4,
+    "source": "d93456e2c64c890458e5bb8c8857cb3646e4c86855b5979ad3adccbee090e762",
+    "asset": "e0afba98e9773df99000dec8cb5f39831b306cee7faefbdd071d40bb16e148ae",
+    "material": "/FactoryParts/Works/MI_EarlyPaint.MI_EarlyPaint"
+  },
+  {
+    "name": "SM_DPProcessReactor",
+    "triangles": 137390,
+    "lods": 4,
+    "source": "3d57212d1ace6711a45fcac51021612e4f0de23c32141e59049e82496c71d73d",
+    "asset": "4ade4f84f6f92e864bcc056b029895d93f38f75f1afbe14efa5df3af06cee3ac",
+    "material": "/FactoryParts/Works/MI_EarlyPaint.MI_EarlyPaint"
+  },
+  {
+    "name": "SM_DPAcidPlant",
+    "triangles": 95202,
+    "lods": 4,
+    "source": "0e065950d1d7d1076f48ea5e8b0c0ac8416e0933fb4ac9099a132657ce199a9a",
+    "asset": "a2f719d2da9358f492ff5b5c94c8bfc805249b6fc020edb33716bbab34da2180",
+    "material": "/FactoryParts/Works/MI_EarlyPaint.MI_EarlyPaint"
+  },
+  {
+    "name": "SM_DPSolventStill",
+    "triangles": 96772,
+    "lods": 4,
+    "source": "f50d6a7154a68e01b5e1b39667b9579c9100faf2773aefe0226f9adab0b2b5d0",
+    "asset": "f1ceb6628fcef7e6cf584d13ea3830dc376b8d7cc8b3392d2bd221a9f4bd3f91",
+    "material": "/FactoryParts/Works/MI_EarlyPaint.MI_EarlyPaint"
+  },
+  {
+    "name": "SM_DPFibreGrader",
+    "triangles": 70592,
+    "lods": 4,
+    "source": "8553af7a4466fabe2a7ba824e33d9a8dbbb68fa5e3904905a8d604c6906c749b",
+    "asset": "8a58c028c2d22784dec92fd0c5af18de064959077d80387caeaaeee7f595e003",
+    "material": "/FactoryParts/Works/MI_EarlyPaint.MI_EarlyPaint"
+  },
+  {
+    "name": "SM_DPPulpDigester",
+    "triangles": 100090,
+    "lods": 4,
+    "source": "1407a5ccc9ed99c9d419bb69300bf15e5eda1780113ccea29bbbcafe8c8a1c95",
+    "asset": "ab909e0795a26998a2915127844a90da688f745a75e50c4e247be9eb09360e85",
+    "material": "/FactoryParts/Works/MI_EarlyPaint.MI_EarlyPaint"
+  },
+  {
+    "name": "SM_DPFeedHeater",
+    "triangles": 89788,
+    "lods": 4,
+    "source": "4d16f21162578096c45e1a951577dbd75a98d0b15ae55613f3a18ae7fa90db44",
+    "asset": "bd658cd77782bdf71a8422f94c76fc763151fe98bcf69ef4959486bf9d54af09",
+    "material": "/FactoryParts/Works/MI_EarlyPaint.MI_EarlyPaint"
+  },
+  {
+    "name": "SM_DPFractionatingColumn",
+    "triangles": 116450,
+    "lods": 4,
+    "source": "986793fe6be26970b128f4d3ebb9a1ea715ee27dbfde6055d275c97ddeb1f1b0",
+    "asset": "74a4821f58e6908a00e9d406440d7b1a26e875e473c994edba32fad6c2ccfe32",
+    "material": "/FactoryParts/Works/MI_EarlyPaint.MI_EarlyPaint"
+  },
+  {
+    "name": "SM_DPRubberCalender",
+    "triangles": 71422,
+    "lods": 4,
+    "source": "15617ac11b89ddf95b32e16740be776d3711f79d8c6f120d87aeef483cca44ea",
+    "asset": "9348fdb46aa66cabeac441caa379bfcb37b478cfd0fd8f4460acf3ce22a39165",
+    "material": "/FactoryParts/Works/MI_EarlyPaint.MI_EarlyPaint"
+  },
+  {
+    "name": "SM_DPCoilWinder",
+    "triangles": 72646,
+    "lods": 4,
+    "source": "9079a61cf0840104a35c8ae504e8df20d495b41bc390dc9dd8786724eeacc708",
+    "asset": "8187584016cc87af17511e5db949cc8f9e109a8d0f9890d0dc3e48bede83534e",
+    "material": "/FactoryParts/Works/MI_EarlyPaint.MI_EarlyPaint"
+  },
+  {
+    "name": "SM_DPPrecisionAssembler",
+    "triangles": 61260,
+    "lods": 4,
+    "source": "56d6d43050f9b673f186b4f2bb5d06f90f5b067fd3dd1ac291d76c8947dcaf44",
+    "asset": "192ecbb7249206235276a1b15668667177f4043f96c5606ccc9cb53c0f7675df",
+    "material": "/FactoryParts/Works/MI_EarlyPaint.MI_EarlyPaint"
+  },
+  {
+    "name": "SM_DPCalibrationBench",
+    "triangles": 54344,
+    "lods": 4,
+    "source": "5760ee3dd33f760f4e07c3a172c3b081d83ae4e172f37a19b663e09cd5b1656e",
+    "asset": "43f37a11cabe3b5daf5a4c85b051a033cfd6d59f1208b247347f25f9226bb8bf",
+    "material": "/FactoryParts/Works/MI_EarlyPaint.MI_EarlyPaint"
+  },
+  {
+    "name": "SM_DPEtchingLine",
+    "triangles": 68808,
+    "lods": 4,
+    "source": "a8f3e01502870f8966a1f7e17c983e4d4e6addff27950102983c0078f9bd05ce",
+    "asset": "55c32ed3c25e56b37ea5bc438c8a52dc272add15d2d203ab824db31627e82ed7",
+    "material": "/FactoryParts/Works/MI_EarlyPaint.MI_EarlyPaint"
+  },
+  {
+    "name": "SM_DPElectrolyticRecoveryCell",
+    "triangles": 74636,
+    "lods": 4,
+    "source": "e6ad7c4974de894bae1e0922951deec89096860df3d1b1f528c3a8db97b92748",
+    "asset": "f8ba8442fb540977f9039a8cfbd0eef83ae0e30992d62c32ab37fda0e320fb28",
+    "material": "/FactoryParts/Works/MI_EarlyPaint.MI_EarlyPaint"
+  },
+  {
+    "name": "SM_DPAirCompressor",
+    "triangles": 75672,
+    "lods": 4,
+    "source": "be76dcf9023949033e375ece0c4b542f9c2678d1852329125b1fc02c585eb835",
+    "asset": "85a398fa0fa53ee41d5b46e28032caec203df02a94e2840e43b37325cbd8ba5d",
+    "material": "/FactoryParts/Works/MI_EarlyPaint.MI_EarlyPaint"
+  },
+  {
+    "name": "SM_DPAirCondenser",
+    "triangles": 65716,
+    "lods": 4,
+    "source": "7f5ec72be2718a8dafdb6fe389a0022205ffb36c6d18c9ad7cc27570343ef078",
+    "asset": "8edcb263ef13d9b918b8e8170fe08f0e9ba87b088120be88c22c3801e62b8f09",
+    "material": "/FactoryParts/Works/MI_EarlyPaint.MI_EarlyPaint"
+  },
+  {
+    "name": "SM_DPSurfaceCondenser",
+    "triangles": 93166,
+    "lods": 4,
+    "source": "5eb56ea5f4742d119eea736e0aa59e19a32e9d5a20220b660aea847ca9a8e98f",
+    "asset": "55027cce0f4860d45d4d9dcd0272d314879d3b33dd9ce8509fd9d54631b9e918",
+    "material": "/FactoryParts/Works/MI_EarlyPaint.MI_EarlyPaint"
+  },
+  {
+    "name": "SM_DPCoolingTower",
+    "triangles": 82866,
+    "lods": 4,
+    "source": "64b984bd12314bc203f56bc0cd2670ab94ecbaff304565a40a13a5a474de4888",
+    "asset": "d85ea711dd40c7f776b513b7df11e1c0035ad3810965ddbc73c259d5497fd6a1",
+    "material": "/FactoryParts/Works/MI_EarlyPaint.MI_EarlyPaint"
+  },
+  {
+    "name": "SM_DPPressureSwingSeparator",
+    "triangles": 76214,
+    "lods": 4,
+    "source": "b5c4d3fac61e49d6f3ef5ddb83b750a23938233b7277d2be475e058e3180946c",
+    "asset": "fc260dfb457d739d5a31754fbccf8d1a80eb19362ba825f91b6d1cd73aab2825",
+    "material": "/FactoryParts/Works/MI_EarlyPaint.MI_EarlyPaint"
+  },
+  {
+    "name": "SM_DPWorkshopBench",
+    "triangles": 53230,
+    "lods": 4,
+    "source": "20c30031c408d9e6e2da8d633edde63f90a638f381dddfdd4c9b1ea0de3a1ca3",
+    "asset": "08bff1d76ff0f1979467942e57b81e9d4d05285e47fa6a382399e0d80f0dabae",
+    "material": "/FactoryParts/Works/MI_EarlyPaint.MI_EarlyPaint"
+  },
+  {
+    "name": "SM_DPTransportWorkshop",
+    "triangles": 71798,
+    "lods": 4,
+    "source": "369689b85b3c9fce3f28f1871f4fca2d186fdfb87a052f8fa90ed793cc9704a1",
+    "asset": "8616056ead494e2c3e57f4663d40b3aa8aac22f597657c1033263f10d56b4168",
+    "material": "/FactoryParts/Works/MI_EarlyPaint.MI_EarlyPaint"
+  },
+  {
+    "name": "SM_DPRailServiceDepot",
+    "triangles": 74588,
+    "lods": 4,
+    "source": "868faccc8e3bafa4e79272062e29e3b9a1f70e49ffef205fc8ab00142196cbd0",
+    "asset": "ebe0b6d930cb6743af41817e3d1281cb4eb82d6641858c4675856e5664e102f4",
+    "material": "/FactoryParts/Works/MI_EarlyPaint.MI_EarlyPaint"
+  },
+  {
+    "name": "SM_Drive_RidgeRotor_2",
+    "triangles": 16068,
+    "lods": 4,
+    "source": "a9863e60a528b1f59df2aa14f58280147a4389ce9d2cf4ab2232e1975d450c7c",
+    "asset": "dcc421d5eb6d7f31fd78eefe668876acef9c318cac4ce7fbf16297b9fc32ba15",
+    "material": "/FactoryParts/Works/MI_EarlyPaint.MI_EarlyPaint"
+  },
+  {
+    "name": "SM_Drive_HighMast_2",
+    "triangles": 16068,
+    "lods": 4,
+    "source": "f689adcc57998a476ff5c09be79b782bab24cc2fe3b63501d692d65dfff90679",
+    "asset": "2441aab939e29ab5d0f5caa4004306d8601847fcd382637238559f19603ebcb5",
+    "material": "/FactoryParts/Works/MI_EarlyPaint.MI_EarlyPaint"
+  },
+  {
+    "name": "SM_Drive_HighMast_3",
+    "triangles": 16068,
+    "lods": 4,
+    "source": "c2f13707dbadee08f32c8a651f72c1ff5fdb9e9e47e9ebdf74bf74f02fa6f4e1",
+    "asset": "0b9cff5336e24433318d136709b73a78c83bbd8706194a233b5907adfa68e41d",
+    "material": "/FactoryParts/Works/MI_EarlyPaint.MI_EarlyPaint"
+  },
+  {
+    "name": "SM_Drive_DPTimberSplitter_4",
+    "triangles": 8016,
+    "lods": 1,
+    "source": "fdbbbaf276917e3472bd903b9fc819f2858876bcd0fecfdd3e13b279084342cc",
+    "asset": "72daa8f2afb205f577beae2359dc838f7ca5b56178becef6d0774d380c6949b4",
+    "material": "/FactoryParts/Works/MI_EarlyPaint.MI_EarlyPaint"
+  },
+  {
+    "name": "SM_Drive_DPTimberSplitter_5",
+    "triangles": 672,
+    "lods": 1,
+    "source": "61a978dc2effb1ee9eee770e6493bad48ae69e52c8fcc22513b6430a296ee540",
+    "asset": "3a740784737840c3d84780e5089a162f0637cf10f33188c2d2c77c30d760964f",
+    "material": "/FactoryParts/Works/MI_EarlyPaint.MI_EarlyPaint"
+  },
+  {
+    "name": "SM_Drive_DPTimberSplitter_6",
+    "triangles": 672,
+    "lods": 1,
+    "source": "6b5aab661a67f2e22f3ac9c3ea24bec8d6d37559c777629961c48b34efcff2be",
+    "asset": "06fe8a0d5f2ddc9972480e99ad47d3f81881cb8e08052ba1acd2873482fb4d94",
+    "material": "/FactoryParts/Works/MI_EarlyPaint.MI_EarlyPaint"
+  },
+  {
+    "name": "SM_Drive_DPCoolingTower_4",
+    "triangles": 1536,
+    "lods": 3,
+    "source": "ae3b7ac8920a1dcce122646da50b8649b8676107857d5ced34e2abd7afd2ee2b",
+    "asset": "bf2c031d07632fc033b2ed187d4003b9655ebe1322f9492536264dbeeaf99712",
+    "material": "/FactoryParts/Works/MI_EarlyPaint.MI_EarlyPaint"
+  },
+  {
+    "name": "SM_Drive_Accelerator_7",
+    "triangles": 2016,
+    "lods": 1,
+    "source": "262348cd5c07d821067f33202a18ae1ab21f446181f9572c2babd74063cbfa5c",
+    "asset": "9122a5b75425b3ff7a397bd0b5450480dd4d5efcf755c6db9226dea5dfa84ee2",
+    "material": "/FactoryIndustry/Works/M_FI_Beam.M_FI_Beam"
+  },
+  {
+    "name": "SM_Drive_Accelerator_8",
+    "triangles": 2016,
+    "lods": 1,
+    "source": "82938b5d071a0b0e2d4d14c4f222cda4368058b107342693dc4e1c67611b8fda",
+    "asset": "08ca577b53b6e96934fa040775ddcc38b40eec9a11adfef4f17ea10ca7871ceb",
+    "material": "/FactoryIndustry/Works/M_FI_Beam.M_FI_Beam"
+  },
+  {
+    "name": "SM_Drive_Accelerator_9",
+    "triangles": 2016,
+    "lods": 1,
+    "source": "365f8e64cd3939a8ae13ee3ee156e655b24480e35c3613247a9a098930df013f",
+    "asset": "20ed2a31b74b5502bd0e2e01353a679cf3cc16deb5f45795a5c273519b4b8b65",
+    "material": "/FactoryIndustry/Works/M_FI_Beam.M_FI_Beam"
+  },
+  {
+    "name": "SM_Drive_Accelerator_10",
+    "triangles": 2016,
+    "lods": 1,
+    "source": "c171b27b563ef1a593571ddac12da99d6711217171206dfb21a76226e5b5101a",
+    "asset": "d437055af0b6899687ac577294a1d218ed224040ad4ef551cef177025a30974a",
+    "material": "/FactoryIndustry/Works/M_FI_Beam.M_FI_Beam"
+  },
+  {
+    "name": "SM_FI_MountCrusher",
+    "triangles": 2368,
+    "lods": 4,
+    "source": "03315f0cef2f45c3678cf3b1567b876c47a8aaa419dad8c263b0d1e57af74787",
+    "asset": "8aab7d19e3e6c8becfef1b58a8b3928009180372364c0ad72d6a42230ccf5700",
+    "material": "/FactoryParts/Works/MI_EarlyPaint.MI_EarlyPaint"
+  },
+  {
+    "name": "SM_FI_MountFurnace",
+    "triangles": 3120,
+    "lods": 4,
+    "source": "9f2ac8b40b6b387286c78c5e82a15fd5ee2ea3794a6780c0f18849c08d0b59e8",
+    "asset": "3139cfaafadf2bde6568082fb61cac235c99dd9f43854cbda226cfd2f0fb9592",
+    "material": "/FactoryParts/Works/MI_EarlyPaint.MI_EarlyPaint"
+  },
+  {
+    "name": "SM_FI_MountPress",
+    "triangles": 2816,
+    "lods": 4,
+    "source": "30264195831b478d9d3ec0072c029864c90f849f7629f93541ba2231240d55cc",
+    "asset": "6cff6420632770aa8e8529a73b351e20444831345ed5f96f101af410a79d9472",
+    "material": "/FactoryParts/Works/MI_EarlyPaint.MI_EarlyPaint"
+  },
+  {
+    "name": "M_Billet9",
+    "asset": "45f834d36f4d6d3d1c4565897b94b1170c63d6bc09c7c3416e274f10aef3afd1",
+    "material": "/FactoryIndustry/Works/M_Billet9.M_Billet9"
+  },
+  {
+    "name": "SM_Drive_Hearth_9",
+    "asset": "bbd1ab1f7b9f5bc7fda4e185a629fd8bea4768bdfc67d0abe0b666ed3ef0c30f",
+    "material": "/FactoryIndustry/Works/M_Billet9.M_Billet9"
+  },
+  {
+    "name": "M_Billet10",
+    "asset": "f866bfe490f77c2db3889440eee1362ec6e9ddc33c1365f3da48fca09c4e0b17",
+    "material": "/FactoryIndustry/Works/M_Billet10.M_Billet10"
+  },
+  {
+    "name": "SM_Drive_Hearth_10",
+    "asset": "ad6cc173ba2f8f2f28a463cf56f43d03c9b081d1cb1f0979827e22a64d26872b",
+    "material": "/FactoryIndustry/Works/M_Billet10.M_Billet10"
+  },
+  {
+    "name": "M_Billet11",
+    "asset": "4b702f49f51581c0dbe8f815a93c8d828d741befa6b526d52c48b8e80d894d23",
+    "material": "/FactoryIndustry/Works/M_Billet11.M_Billet11"
+  },
+  {
+    "name": "SM_Drive_Hearth_11",
+    "asset": "d8f69037934081fea08ed4c2a95fb0335d4dc285f7c1e9830ca651792fc962ee",
+    "material": "/FactoryIndustry/Works/M_Billet11.M_Billet11"
+  },
+  {
+    "name": "M_Billet12",
+    "asset": "99df606ef066cae8bf803e58daea84e25d98c1515f7dff6c7caaf17756f5e3ea",
+    "material": "/FactoryIndustry/Works/M_Billet12.M_Billet12"
+  },
+  {
+    "name": "SM_Drive_Hearth_12",
+    "asset": "6583f10f0dc4b04074b67c3540f1c2ca8455f75766867d313b38e4dcee375639",
+    "material": "/FactoryIndustry/Works/M_Billet12.M_Billet12"
+  }
+]

@@ -1,0 +1,704 @@
+[
+  {
+    "id": "Breaker",
+    "name": "SM_DPRefitBreaker",
+    "sha256": "ee25feba0004adea3abcc0be4af5ab1bcc9fd4e6a5ef60c1a4ab2bb3f7d35876",
+    "raw": 79982,
+    "stored": 79982,
+    "vertices": 152330,
+    "unmatched": 0
+  },
+  {
+    "id": "Hearth",
+    "name": "SM_DPRefitHearth",
+    "sha256": "8bc9bd45b3653ebd99cdd743e821cbcf20f04ce8e860181feb2fa81542707f76",
+    "raw": 68366,
+    "stored": 68366,
+    "vertices": 132762,
+    "unmatched": 0
+  },
+  {
+    "id": "Rollstand",
+    "name": "SM_DPRefitRollstand",
+    "sha256": "e55c38eeba5859ff5f2776ae3901231780d8b3772a0ce20bce93fdbdcd61de34",
+    "raw": 93052,
+    "stored": 93052,
+    "vertices": 180894,
+    "unmatched": 0
+  },
+  {
+    "id": "Toolbench",
+    "name": "SM_DPRefitToolbench",
+    "sha256": "ecb41dd6f6f808d5401f51cf27f46cc16284322d6e2d611b51ab1e9a7b0ad187",
+    "raw": 55337,
+    "stored": 55337,
+    "vertices": 107315,
+    "unmatched": 0
+  },
+  {
+    "id": "Fittingtable",
+    "name": "SM_Grid9_Fittingtable",
+    "sha256": "ab1a7e8676cd8c4504fd856679a9390e6f9f187ff5e8eeffd4320bebc52137f6",
+    "raw": 76852,
+    "stored": 76852,
+    "vertices": 150564,
+    "unmatched": 0
+  },
+  {
+    "id": "Shaker",
+    "name": "SM_DPRefitShaker",
+    "sha256": "270d753e5636611b91442052f0b027bee67cfc295f5e0fd087cc8a49782c811d",
+    "raw": 85694,
+    "stored": 85694,
+    "vertices": 166454,
+    "unmatched": 0
+  },
+  {
+    "id": "Alloypot",
+    "name": "SM_DPRefitAlloypot",
+    "sha256": "536ce93af1fb73199474036c00daf77921d57ba4543ca3e2026bc08e87df50cd",
+    "raw": 112216,
+    "stored": 112216,
+    "vertices": 218754,
+    "unmatched": 0
+  },
+  {
+    "id": "Kiln",
+    "name": "SM_DPRefitKiln",
+    "sha256": "5ee33a52f2f9dd64e26650118e0a7f4459cf99132c0fcaaf33d7abe184dbfdad",
+    "raw": 142774,
+    "stored": 142774,
+    "vertices": 281282,
+    "unmatched": 0
+  },
+  {
+    "id": "Gantry",
+    "name": "SM_Grid9_Gantry",
+    "sha256": "255950748381b407f1c96efcf78035866c48d13c81dd4e17a9369159bb897bda",
+    "raw": 104404,
+    "stored": 104404,
+    "vertices": 208320,
+    "unmatched": 0
+  },
+  {
+    "id": "Melttower",
+    "name": "SM_Grid9_Melttower",
+    "sha256": "a51bc7f74e551a4d97c5a8b9aac6fe6b7ea35e8dbfe860fa1601b1facdf29f3c",
+    "raw": 120818,
+    "stored": 120818,
+    "vertices": 236426,
+    "unmatched": 0
+  },
+  {
+    "id": "Castingwheel",
+    "name": "SM_Grid9_Castingwheel",
+    "sha256": "5ed24054990ec4924b0e7d763f0d7dd8c662f9b0835ff9165534077d8e1afe40",
+    "raw": 76316,
+    "stored": 76316,
+    "vertices": 147502,
+    "unmatched": 0
+  },
+  {
+    "id": "Still",
+    "name": "SM_Grid9_Still",
+    "sha256": "4de96dee45b4257b2a959a6e9a5e4aa715c50d9b03b9e89d99f737958ece0a49",
+    "raw": 183134,
+    "stored": 183134,
+    "vertices": 352082,
+    "unmatched": 0
+  },
+  {
+    "id": "Mixer",
+    "name": "SM_DPRefitMixer",
+    "sha256": "00617eb82eb82dc2f74abcd187043c635954eb52bd9cb406299796d148631362",
+    "raw": 190702,
+    "stored": 190702,
+    "vertices": 372910,
+    "unmatched": 0
+  },
+  {
+    "id": "Cleanbench",
+    "name": "SM_Grid9_Cleanbench",
+    "sha256": "7c42d247083c87b73100362446c9d4b9b42caf5419981bfe846f9a7bc29b6de5",
+    "raw": 86470,
+    "stored": 86470,
+    "vertices": 169550,
+    "unmatched": 0
+  },
+  {
+    "id": "Wetassembly",
+    "name": "SM_DPRefitWetassembly",
+    "sha256": "1ea5c31294f130dd61a2aa79be637e88fdc3082810fbe9f4169d1e63aebb1b74",
+    "raw": 140186,
+    "stored": 140186,
+    "vertices": 270784,
+    "unmatched": 0
+  },
+  {
+    "id": "Washdeck",
+    "name": "SM_DPRefitWashdeck",
+    "sha256": "eb4f19fabbc415c671eeacca60ffaad42a9e8d9711cee87afe7376f9d748c0c4",
+    "raw": 203420,
+    "stored": 203420,
+    "vertices": 384100,
+    "unmatched": 0
+  },
+  {
+    "id": "Cylindermill",
+    "name": "SM_Grid9_Cylindermill",
+    "sha256": "59c372807fbb1b48929cdaf1206fd0166494ecb5096c50a1fc22d0d65eb4d4f3",
+    "raw": 140128,
+    "stored": 140128,
+    "vertices": 271902,
+    "unmatched": 0
+  },
+  {
+    "id": "Settler",
+    "name": "SM_Grid9_Settler",
+    "sha256": "7fdc422e7f656a2d7d3c552ac043bd569751bdfafeceaad5a08c29ce0dddca48",
+    "raw": 110482,
+    "stored": 110482,
+    "vertices": 217032,
+    "unmatched": 0
+  },
+  {
+    "id": "Preheater",
+    "name": "SM_Grid9_Preheater",
+    "sha256": "e2b732337c7208a5d0eab2c1926627bf8e43a9aae7bf40fcb8709e9582a1109b",
+    "raw": 181828,
+    "stored": 181828,
+    "vertices": 357664,
+    "unmatched": 0
+  },
+  {
+    "id": "Fractionator",
+    "name": "SM_Grid9_Fractionator",
+    "sha256": "3f534cbc34c03088797cfe7c5472f5001842594dd0fda92a44c96cf8ce888ae1",
+    "raw": 156892,
+    "stored": 156892,
+    "vertices": 307440,
+    "unmatched": 0
+  },
+  {
+    "id": "Reactor",
+    "name": "SM_Grid9_Reactor",
+    "sha256": "67b635128b0a6619babecd8fa0d14516f1829b13fec93b7ea6e9897b3b0007e8",
+    "raw": 124768,
+    "stored": 124768,
+    "vertices": 246246,
+    "unmatched": 0
+  },
+  {
+    "id": "Filler",
+    "name": "SM_Grid9_Filler",
+    "sha256": "2ef443ec2ba8bf932eefeec5345b2bed1b1e8325c6d891ea25178b95153023e0",
+    "raw": 73326,
+    "stored": 73326,
+    "vertices": 143446,
+    "unmatched": 0
+  },
+  {
+    "id": "OilMill",
+    "name": "SM_Grid9_OilMill",
+    "sha256": "fc012acac7c5b7fb8e76ab4b2ce20bc18834b85e235b1c1fd7dbaa483671c5f4",
+    "raw": 109514,
+    "stored": 109514,
+    "vertices": 216972,
+    "unmatched": 0
+  },
+  {
+    "id": "Accelerator",
+    "name": "SM_Grid9_Accelerator",
+    "sha256": "c05c6f893ef734b0f53091461d54d499ea9d3662c42f0863c49425ff3892b58b",
+    "raw": 239492,
+    "stored": 239492,
+    "vertices": 479164,
+    "unmatched": 0
+  },
+  {
+    "id": "Transmuter",
+    "name": "SM_Grid9_Transmuter",
+    "sha256": "b8dc214a692671fb9a3ea93f05b59f70768eb1e70c7be5bc814cbc49c31355dd",
+    "raw": 158574,
+    "stored": 158574,
+    "vertices": 310608,
+    "unmatched": 0
+  },
+  {
+    "id": "Imprinter",
+    "name": "SM_Grid9_Imprinter",
+    "sha256": "d8cdca5955e137f4f7446865d32f2664d2872f07dcb53218ec7ca7198b5a2071",
+    "raw": 132218,
+    "stored": 132218,
+    "vertices": 259924,
+    "unmatched": 0
+  },
+  {
+    "id": "MineHead",
+    "name": "SM_Grid9_MineHead",
+    "sha256": "af68f58b47fd11662176a12afe04f934a960a101bddee3e677e046340a51e53e",
+    "raw": 205700,
+    "stored": 205700,
+    "vertices": 403028,
+    "unmatched": 0
+  },
+  {
+    "id": "Boiler",
+    "name": "SM_DPRefitBoiler",
+    "sha256": "89c9003e97cfeecdaa9b1afb2e265b0cb5a7df6f64773cb08af8fc5c0c1e6ffe",
+    "raw": 173684,
+    "stored": 173684,
+    "vertices": 343708,
+    "unmatched": 0
+  },
+  {
+    "id": "SteamTurbine",
+    "name": "SM_Grid9_SteamTurbine",
+    "sha256": "b6197bcc234e6a89c93fe7dde71e37011213a8abf731bda1ec7dad912186f1c4",
+    "raw": 162082,
+    "stored": 162082,
+    "vertices": 313672,
+    "unmatched": 0
+  },
+  {
+    "id": "Ropeway",
+    "name": "SM_Grid9_Ropeway",
+    "sha256": "e85b13181ce4b4d8cd900dd3cd5df7d8675f40b07bc054005adbbf40dcc0f9ab",
+    "raw": 61420,
+    "stored": 61420,
+    "vertices": 120850,
+    "unmatched": 0
+  },
+  {
+    "id": "DPMechanicalAssembler",
+    "name": "SM_DPMechanicalAssembler",
+    "sha256": "9fc1780002affc4904739cca777a8f1e8bdbb7259bc0db1baace4f17c566d4fa",
+    "raw": 66922,
+    "stored": 66922,
+    "vertices": 133976,
+    "unmatched": 0
+  },
+  {
+    "id": "DPBlastFurnace",
+    "name": "SM_DPBlastFurnace",
+    "sha256": "bd4996790a52b2be992c6bd44ca2474b4ace1e1a85d7f4122cb4fe6cf37d14f5",
+    "raw": 81674,
+    "stored": 81674,
+    "vertices": 157990,
+    "unmatched": 0
+  },
+  {
+    "id": "DPSteelConverter",
+    "name": "SM_DPSteelConverter",
+    "sha256": "bac4191b5d6f0cb3350c10a13f1961b5ccbc2ee0d25eb1b880458734a839eb67",
+    "raw": 63934,
+    "stored": 63934,
+    "vertices": 126226,
+    "unmatched": 0
+  },
+  {
+    "id": "DPForgingHammer",
+    "name": "SM_DPForgingHammer",
+    "sha256": "1a6d71554fcb83912af7a264cd4f07ee61a553ae0eae63bb72aeaeca7b8e6a83",
+    "raw": 63510,
+    "stored": 63510,
+    "vertices": 125544,
+    "unmatched": 0
+  },
+  {
+    "id": "DPWheelLathe",
+    "name": "SM_DPWheelLathe",
+    "sha256": "cf50f9e5aefadfe2734c630394a77a60c880063880e58052fb1d11e202cdd0fc",
+    "raw": 52470,
+    "stored": 52470,
+    "vertices": 102534,
+    "unmatched": 0
+  },
+  {
+    "id": "DPMatteSmelter",
+    "name": "SM_DPMatteSmelter",
+    "sha256": "61cae62c19eaed540602329770c93548b6c195dd3caacaa238206cc104b447e0",
+    "raw": 76290,
+    "stored": 76290,
+    "vertices": 147526,
+    "unmatched": 0
+  },
+  {
+    "id": "DPCopperConverter",
+    "name": "SM_DPCopperConverter",
+    "sha256": "009811870bedfdd96f0cd272922e12b1ab11f73deb17dd7548a7e756d11e5baf",
+    "raw": 58682,
+    "stored": 58682,
+    "vertices": 115042,
+    "unmatched": 0
+  },
+  {
+    "id": "DPContinuousCaster",
+    "name": "SM_DPContinuousCaster",
+    "sha256": "c1852bfd2f1d94b0f63f7d9539e6fb8e2df301c831c5d25ed1ce2f7425d5476a",
+    "raw": 65052,
+    "stored": 65052,
+    "vertices": 127240,
+    "unmatched": 0
+  },
+  {
+    "id": "DPLimeSlaker",
+    "name": "SM_DPLimeSlaker",
+    "sha256": "35b855b14ebf3aca8d840d9ea3a5c6c70ab5914d91b8df7bcbabca345214a490",
+    "raw": 59298,
+    "stored": 59298,
+    "vertices": 116230,
+    "unmatched": 0
+  },
+  {
+    "id": "DPClinkerCooler",
+    "name": "SM_DPClinkerCooler",
+    "sha256": "990e6596adef7f30235a2fd7b9dd6cd7707fb2733def175f95a41ace0fb1248f",
+    "raw": 54764,
+    "stored": 54764,
+    "vertices": 107564,
+    "unmatched": 0
+  },
+  {
+    "id": "DPCementMill",
+    "name": "SM_DPCementMill",
+    "sha256": "a979f3304da18a044dd9d293994d1e1c5287aae3a5c86b9831a825c77ae3e683",
+    "raw": 51086,
+    "stored": 51086,
+    "vertices": 101298,
+    "unmatched": 0
+  },
+  {
+    "id": "DPPrecastBed",
+    "name": "SM_DPPrecastBed",
+    "sha256": "8186ef529b25db850e437ccefe3c66a1bbaca724a4b5cddc676b6b950d135d4f",
+    "raw": 47654,
+    "stored": 47654,
+    "vertices": 94476,
+    "unmatched": 0
+  },
+  {
+    "id": "DPSlagGranulator",
+    "name": "SM_DPSlagGranulator",
+    "sha256": "b300e7a85a96463b3e8e3b3ddb3fcb23e3aaee5e8ff26afdee8296fa907164eb",
+    "raw": 74320,
+    "stored": 74320,
+    "vertices": 146550,
+    "unmatched": 0
+  },
+  {
+    "id": "DPTunnelKiln",
+    "name": "SM_DPTunnelKiln",
+    "sha256": "eb7989bc3caa0003cd3818a66121e100be0e8a71c02aa5cdd6208a8c80ca629f",
+    "raw": 58796,
+    "stored": 58796,
+    "vertices": 117850,
+    "unmatched": 0
+  },
+  {
+    "id": "DPGlassFurnace",
+    "name": "SM_DPGlassFurnace",
+    "sha256": "e9629292b1a40bff786f5aa63cb0e78584ba8df534795ae762f3b587cd7388c8",
+    "raw": 62932,
+    "stored": 62932,
+    "vertices": 124038,
+    "unmatched": 0
+  },
+  {
+    "id": "DPFloatBath",
+    "name": "SM_DPFloatBath",
+    "sha256": "006383a37eefff06213e5d1ce14020495d422fec6e03d5c9bf811c2eed7cff00",
+    "raw": 55848,
+    "stored": 55848,
+    "vertices": 108462,
+    "unmatched": 0
+  },
+  {
+    "id": "DPAnnealingLehr",
+    "name": "SM_DPAnnealingLehr",
+    "sha256": "c4ab2864a4948ec21c840ba5d143d467b1bf6f5a54739d9a97d4ea310659a73e",
+    "raw": 64926,
+    "stored": 64926,
+    "vertices": 126256,
+    "unmatched": 0
+  },
+  {
+    "id": "DPFibreBushing",
+    "name": "SM_DPFibreBushing",
+    "sha256": "e62b87e30208d748d47f02238bbe105b4eef0f96286ed2175cd7b7fb7b6fa448",
+    "raw": 58464,
+    "stored": 58464,
+    "vertices": 114826,
+    "unmatched": 0
+  },
+  {
+    "id": "DPTimberSplitter",
+    "name": "SM_DPTimberSplitter",
+    "sha256": "c69990e3ead8094052236703b3b9e0c09942316a117c24dcc7b99c6295f903da",
+    "raw": 60076,
+    "stored": 60076,
+    "vertices": 117272,
+    "unmatched": 0
+  },
+  {
+    "id": "DPPropagationNursery",
+    "name": "SM_DPPropagationNursery",
+    "sha256": "a9899a26939fdc413c652d9b9dade4edd1458fbc98832bb48ce227b2ad02cf5e",
+    "raw": 64870,
+    "stored": 64870,
+    "vertices": 129534,
+    "unmatched": 0
+  },
+  {
+    "id": "DPPaperMill",
+    "name": "SM_DPPaperMill",
+    "sha256": "1139cf58e6bb8c231f8ddc84e67788f0815bbaf31b459ac94c6c7306b883b5ac",
+    "raw": 64276,
+    "stored": 64276,
+    "vertices": 125944,
+    "unmatched": 0
+  },
+  {
+    "id": "DPFilterPress",
+    "name": "SM_DPFilterPress",
+    "sha256": "c8af15a769a5d9ab52065cb93aa1e0b5423889268ff80826a2e6505092337c79",
+    "raw": 67724,
+    "stored": 67724,
+    "vertices": 133818,
+    "unmatched": 0
+  },
+  {
+    "id": "DPSettlingTank",
+    "name": "SM_DPSettlingTank",
+    "sha256": "8403f190af5b0b19c2d88c5e1e67f12d2db22e4c46c6b5e306dff4df50dbd84e",
+    "raw": 88000,
+    "stored": 88000,
+    "vertices": 174130,
+    "unmatched": 0
+  },
+  {
+    "id": "DPCokeOvenBattery",
+    "name": "SM_DPCokeOvenBattery",
+    "sha256": "e41981b04b16a4b33f215578a68e378400f113b8d5b64a9213f921d0d2001b56",
+    "raw": 63660,
+    "stored": 63660,
+    "vertices": 127462,
+    "unmatched": 0
+  },
+  {
+    "id": "DPGasScrubber",
+    "name": "SM_DPGasScrubber",
+    "sha256": "a2e0f2b35969bf57766c9478d66ebe713789796bb1fa9b607b063d568fc8ca86",
+    "raw": 93670,
+    "stored": 93670,
+    "vertices": 181986,
+    "unmatched": 0
+  },
+  {
+    "id": "DPTarStill",
+    "name": "SM_DPTarStill",
+    "sha256": "25388b5da06ced029b157226f5ec99e96c741288b5c9ef79e2ee9c58450ac7e1",
+    "raw": 101000,
+    "stored": 101000,
+    "vertices": 195874,
+    "unmatched": 0
+  },
+  {
+    "id": "DPRecoveryBoiler",
+    "name": "SM_DPRecoveryBoiler",
+    "sha256": "cc76b2e7a78db9db42524c1856d96178cb3be133d150b3699e157f177bcecaa9",
+    "raw": 82996,
+    "stored": 82996,
+    "vertices": 160254,
+    "unmatched": 0
+  },
+  {
+    "id": "DPProcessReactor",
+    "name": "SM_DPProcessReactor",
+    "sha256": "6bae388b9e23a875d8c288ab358922ee14c07eeb946ef018b84d40aeb16412f3",
+    "raw": 124552,
+    "stored": 124552,
+    "vertices": 245070,
+    "unmatched": 0
+  },
+  {
+    "id": "DPAcidPlant",
+    "name": "SM_DPAcidPlant",
+    "sha256": "a791d3313f9a9f0ec1b91b3943fc8696f5a3df781c35dc7821dd639038381ae8",
+    "raw": 83642,
+    "stored": 83642,
+    "vertices": 159494,
+    "unmatched": 0
+  },
+  {
+    "id": "DPSolventStill",
+    "name": "SM_DPSolventStill",
+    "sha256": "0d968b00d856dd199fb9107a791436ed54cb6bc96e0ce98a46c22ec2f77fc9b2",
+    "raw": 84968,
+    "stored": 84968,
+    "vertices": 165162,
+    "unmatched": 0
+  },
+  {
+    "id": "DPFibreGrader",
+    "name": "SM_DPFibreGrader",
+    "sha256": "029d11e4d6212b825cfe99c1bbba4187f88347875f6644277b18a4828eb0f660",
+    "raw": 63844,
+    "stored": 63844,
+    "vertices": 125972,
+    "unmatched": 0
+  },
+  {
+    "id": "DPPulpDigester",
+    "name": "SM_DPPulpDigester",
+    "sha256": "a08872ba11daaef8b9f27777d4adfea269fbfe7becbe9e276a9553f05bf3c7d7",
+    "raw": 88058,
+    "stored": 88058,
+    "vertices": 170530,
+    "unmatched": 0
+  },
+  {
+    "id": "DPFeedHeater",
+    "name": "SM_DPFeedHeater",
+    "sha256": "0def09c78cfbe0880b9ac30a29d267b17f02236bde136b3b31a1f30e4a6e7bb8",
+    "raw": 83364,
+    "stored": 83364,
+    "vertices": 163874,
+    "unmatched": 0
+  },
+  {
+    "id": "DPFractionatingColumn",
+    "name": "SM_DPFractionatingColumn",
+    "sha256": "3bd78c2bd595d4b3c264ab71d4d0f05b23d6a24cb5c35a85a11e4875e3d03448",
+    "raw": 104208,
+    "stored": 104208,
+    "vertices": 198638,
+    "unmatched": 0
+  },
+  {
+    "id": "DPRubberCalender",
+    "name": "SM_DPRubberCalender",
+    "sha256": "75cf3ce354f853369b9816bb1c9fe01e3d9dc426083aad8473d9951a265b10b4",
+    "raw": 64176,
+    "stored": 64176,
+    "vertices": 125744,
+    "unmatched": 0
+  },
+  {
+    "id": "DPCoilWinder",
+    "name": "SM_DPCoilWinder",
+    "sha256": "7170a7d9de3cbd7a41aaa210e04af989d540545ce871a0b8cb6aee1facf04c34",
+    "raw": 65230,
+    "stored": 65230,
+    "vertices": 127944,
+    "unmatched": 0
+  },
+  {
+    "id": "DPPrecisionAssembler",
+    "name": "SM_DPPrecisionAssembler",
+    "sha256": "a12d4ff1d58af932f6d13b991875d2493080c448379a911f1a080077fda85799",
+    "raw": 54486,
+    "stored": 54486,
+    "vertices": 108450,
+    "unmatched": 0
+  },
+  {
+    "id": "DPCalibrationBench",
+    "name": "SM_DPCalibrationBench",
+    "sha256": "71e480a47c2fd69250467c6e875b74da9bb474f192b5877144408c1a9641a07f",
+    "raw": 48060,
+    "stored": 48060,
+    "vertices": 95662,
+    "unmatched": 0
+  },
+  {
+    "id": "DPEtchingLine",
+    "name": "SM_DPEtchingLine",
+    "sha256": "6c6470823d562fdf9d50868d81f90d1a9d192616b089e776e587cc8e3226f246",
+    "raw": 62384,
+    "stored": 62384,
+    "vertices": 123370,
+    "unmatched": 0
+  },
+  {
+    "id": "DPElectrolyticRecoveryCell",
+    "name": "SM_DPElectrolyticRecoveryCell",
+    "sha256": "e5f7e7fa0b71f713f993a89c32fdc688581f1be7330e1dc87d2c3f088ef94428",
+    "raw": 68204,
+    "stored": 68204,
+    "vertices": 134458,
+    "unmatched": 0
+  },
+  {
+    "id": "DPAirCompressor",
+    "name": "SM_DPAirCompressor",
+    "sha256": "3372b3e3826f7f6d96037c9425109cbdd72090cb74768f8080096f2e787c85aa",
+    "raw": 69004,
+    "stored": 69004,
+    "vertices": 133514,
+    "unmatched": 0
+  },
+  {
+    "id": "DPAirCondenser",
+    "name": "SM_DPAirCondenser",
+    "sha256": "153b55a7bc18076cf64de1c936d6d8f9d37cc0d077fc7c4f241e0eb25c570dd6",
+    "raw": 59284,
+    "stored": 59284,
+    "vertices": 115386,
+    "unmatched": 0
+  },
+  {
+    "id": "DPSurfaceCondenser",
+    "name": "SM_DPSurfaceCondenser",
+    "sha256": "2f9a76fc4a77f607de314a5acf759e39f284aab95d509ebe443857b02b7202f0",
+    "raw": 86500,
+    "stored": 86500,
+    "vertices": 168286,
+    "unmatched": 0
+  },
+  {
+    "id": "DPCoolingTower",
+    "name": "SM_DPCoolingTower",
+    "sha256": "824abb281f2d88514076f557e81a750062d8c7a985ff708303253b8b6a084931",
+    "raw": 69456,
+    "stored": 69456,
+    "vertices": 136138,
+    "unmatched": 0
+  },
+  {
+    "id": "DPPressureSwingSeparator",
+    "name": "SM_DPPressureSwingSeparator",
+    "sha256": "17c2c3d31d14d3d32402a9f9023a7cc70d368741332fb055844b040acfd84d14",
+    "raw": 65136,
+    "stored": 65136,
+    "vertices": 125038,
+    "unmatched": 0
+  },
+  {
+    "id": "DPWorkshopBench",
+    "name": "SM_DPWorkshopBench",
+    "sha256": "f747b78d5b4d2f20bacbfaef292aadc5ccdabe7dcedc22db5a507555e946d405",
+    "raw": 47794,
+    "stored": 47794,
+    "vertices": 94388,
+    "unmatched": 0
+  },
+  {
+    "id": "DPTransportWorkshop",
+    "name": "SM_DPTransportWorkshop",
+    "sha256": "20612faf786749c6156919062a1d4508e8ecef98c1cd46f34b7777c4c90edeb2",
+    "raw": 61854,
+    "stored": 61854,
+    "vertices": 121858,
+    "unmatched": 0
+  },
+  {
+    "id": "DPRailServiceDepot",
+    "name": "SM_DPRailServiceDepot",
+    "sha256": "bc4160be4bda5227c072bbd6ae5d1cd664dc577c682886375076fee6acef1c11",
+    "raw": 63860,
+    "stored": 63860,
+    "vertices": 125942,
+    "unmatched": 0
+  }
+]

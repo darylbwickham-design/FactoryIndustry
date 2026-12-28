@@ -1,0 +1,1265 @@
+[
+  {
+    "key": "Drive_Hearth_3",
+    "bounds": [
+      [
+        -115,
+        115
+      ],
+      [
+        -115,
+        115
+      ],
+      [
+        -11.399999999999999,
+        16.8
+      ]
+    ],
+    "triangles": 6764,
+    "drive": null
+  },
+  {
+    "key": "FI_GeneratorBiomass_Automated",
+    "bounds": [
+      [
+        -335,
+        335
+      ],
+      [
+        -315,
+        315
+      ],
+      [
+        0,
+        691
+      ]
+    ],
+    "triangles": 18744,
+    "drive": null
+  },
+  {
+    "key": "FI_GeneratorBiomass_Automated_Drive",
+    "bounds": [
+      [
+        -137,
+        137
+      ],
+      [
+        -62,
+        62
+      ],
+      [
+        -62,
+        62
+      ]
+    ],
+    "triangles": 3032,
+    "drive": {
+      "origin": [
+        -45,
+        -228,
+        206
+      ],
+      "axis": [
+        1,
+        0,
+        0
+      ],
+      "rpm": 23,
+      "stroke": 0,
+      "lens": [
+        277,
+        228,
+        210
+      ]
+    }
+  },
+  {
+    "key": "FI_GeneratorCoal",
+    "bounds": [
+      [
+        -449,
+        449
+      ],
+      [
+        -1180,
+        1144.18
+      ],
+      [
+        0,
+        848.95
+      ]
+    ],
+    "triangles": 39768,
+    "drive": null
+  },
+  {
+    "key": "FI_GeneratorCoal_Drive",
+    "bounds": [
+      [
+        -115,
+        115
+      ],
+      [
+        -152,
+        152
+      ],
+      [
+        -115,
+        115
+      ]
+    ],
+    "triangles": 2180,
+    "drive": {
+      "origin": [
+        0,
+        -531,
+        303
+      ],
+      "axis": [
+        0,
+        1,
+        0
+      ],
+      "rpm": 92,
+      "stroke": 0,
+      "lens": [
+        364,
+        849,
+        212
+      ]
+    }
+  },
+  {
+    "key": "FI_GeneratorFuel",
+    "bounds": [
+      [
+        -660,
+        660
+      ],
+      [
+        -862.687,
+        365
+      ],
+      [
+        0,
+        755
+      ]
+    ],
+    "triangles": 33592,
+    "drive": null
+  },
+  {
+    "key": "FI_GeneratorFuel_Drive",
+    "bounds": [
+      [
+        -266,
+        266
+      ],
+      [
+        -177.99999999999997,
+        177.99999999999997
+      ],
+      [
+        -178,
+        178
+      ]
+    ],
+    "triangles": 18020,
+    "drive": {
+      "origin": [
+        0,
+        0,
+        280
+      ],
+      "axis": [
+        1,
+        0,
+        0
+      ],
+      "rpm": 118,
+      "stroke": 0,
+      "lens": [
+        -537,
+        232,
+        213
+      ]
+    }
+  },
+  {
+    "key": "FI_WaterPump",
+    "bounds": [
+      [
+        -841,
+        841
+      ],
+      [
+        -462.5,
+        1149.2
+      ],
+      [
+        -522.5,
+        683.2
+      ]
+    ],
+    "triangles": 39312,
+    "drive": null
+  },
+  {
+    "key": "FI_WaterPump_Drive",
+    "bounds": [
+      [
+        -237,
+        237
+      ],
+      [
+        -237,
+        237
+      ],
+      [
+        -45.125,
+        66.5
+      ]
+    ],
+    "triangles": 6708,
+    "drive": {
+      "origin": [
+        0,
+        401,
+        -360
+      ],
+      "axis": [
+        0,
+        0,
+        1
+      ],
+      "rpm": 51,
+      "stroke": 0,
+      "lens": [
+        374,
+        -123,
+        522
+      ]
+    }
+  },
+  {
+    "key": "FI_OilPump",
+    "bounds": [
+      [
+        -347,
+        347
+      ],
+      [
+        -465.5,
+        762.5
+      ],
+      [
+        2.842170943040401e-14,
+        1381.7
+      ]
+    ],
+    "triangles": 39268,
+    "drive": null
+  },
+  {
+    "key": "FI_OilPump_Drive",
+    "bounds": [
+      [
+        -274.5,
+        274.5
+      ],
+      [
+        -211,
+        211
+      ],
+      [
+        -211,
+        211
+      ]
+    ],
+    "triangles": 2532,
+    "drive": {
+      "origin": [
+        0,
+        140,
+        882
+      ],
+      "axis": [
+        1,
+        0,
+        0
+      ],
+      "rpm": 18,
+      "stroke": 0,
+      "lens": [
+        284,
+        583,
+        237
+      ]
+    }
+  },
+  {
+    "key": "FI_FrackingSmasher",
+    "bounds": [
+      [
+        -680,
+        680
+      ],
+      [
+        -680,
+        680
+      ],
+      [
+        16,
+        2082.5
+      ]
+    ],
+    "triangles": 35032,
+    "drive": null
+  },
+  {
+    "key": "FI_FrackingSmasher_Drive",
+    "bounds": [
+      [
+        -272,
+        272
+      ],
+      [
+        -272,
+        272
+      ],
+      [
+        -625,
+        625
+      ]
+    ],
+    "triangles": 3928,
+    "drive": {
+      "origin": [
+        0,
+        0,
+        952
+      ],
+      "axis": [
+        0,
+        0,
+        1
+      ],
+      "rpm": 24,
+      "stroke": 125,
+      "lens": [
+        438,
+        -360,
+        414
+      ]
+    }
+  },
+  {
+    "key": "FI_FrackingExtractor",
+    "bounds": [
+      [
+        -219,
+        219
+      ],
+      [
+        -219,
+        219
+      ],
+      [
+        7,
+        449.5
+      ]
+    ],
+    "triangles": 19340,
+    "drive": null
+  },
+  {
+    "key": "FI_FrackingExtractor_Drive",
+    "bounds": [
+      [
+        -125,
+        124.9811217802138
+      ],
+      [
+        -125,
+        125
+      ],
+      [
+        -69.5,
+        69.5
+      ]
+    ],
+    "triangles": 1572,
+    "drive": {
+      "origin": [
+        0,
+        0,
+        439
+      ],
+      "axis": [
+        0,
+        0,
+        1
+      ],
+      "rpm": 5,
+      "stroke": 0,
+      "lens": [
+        -151,
+        77,
+        272
+      ]
+    }
+  },
+  {
+    "key": "FI_GeneratorGeoThermal",
+    "bounds": [
+      [
+        -832,
+        832
+      ],
+      [
+        -832,
+        832
+      ],
+      [
+        22,
+        2481
+      ]
+    ],
+    "triangles": 49244,
+    "drive": null
+  },
+  {
+    "key": "FI_GeneratorGeoThermal_Drive",
+    "bounds": [
+      [
+        -239,
+        239
+      ],
+      [
+        -239,
+        239
+      ],
+      [
+        -122.175,
+        134.1
+      ]
+    ],
+    "triangles": 25452,
+    "drive": {
+      "origin": [
+        0,
+        0,
+        1482
+      ],
+      "axis": [
+        0,
+        0,
+        1
+      ],
+      "rpm": 55,
+      "stroke": 0,
+      "lens": [
+        -383,
+        -585,
+        359
+      ]
+    }
+  },
+  {
+    "key": "FI_GeneratorNuclear",
+    "bounds": [
+      [
+        -1541,
+        1541
+      ],
+      [
+        -1826,
+        2067.434
+      ],
+      [
+        0,
+        1448
+      ]
+    ],
+    "triangles": 77736,
+    "drive": null
+  },
+  {
+    "key": "FI_GeneratorNuclear_Drive",
+    "bounds": [
+      [
+        -472.5,
+        472.5
+      ],
+      [
+        -103.5,
+        103.5
+      ],
+      [
+        -60,
+        176.5
+      ]
+    ],
+    "triangles": 3808,
+    "drive": {
+      "origin": [
+        0,
+        0,
+        1478
+      ],
+      "axis": [
+        0,
+        1,
+        0
+      ],
+      "rpm": 3,
+      "stroke": 485,
+      "lens": [
+        441,
+        1581,
+        266
+      ]
+    }
+  },
+  {
+    "key": "FI_AlienPowerBuilding",
+    "bounds": [
+      [
+        -1327,
+        1327
+      ],
+      [
+        -1327,
+        1327
+      ],
+      [
+        0.49999999999999994,
+        2005.5
+      ]
+    ],
+    "triangles": 54528,
+    "drive": null
+  },
+  {
+    "key": "FI_AlienPowerBuilding_Drive",
+    "bounds": [
+      [
+        -342.5,
+        342.5
+      ],
+      [
+        -333,
+        333
+      ],
+      [
+        -328,
+        328
+      ]
+    ],
+    "triangles": 7980,
+    "drive": {
+      "origin": [
+        0,
+        0,
+        1390
+      ],
+      "axis": [
+        0,
+        0,
+        1
+      ],
+      "rpm": 11,
+      "stroke": 0,
+      "lens": [
+        388,
+        873,
+        440
+      ]
+    }
+  },
+  {
+    "key": "Drive_DPClinkerCooler_5",
+    "bounds": [
+      [
+        -116,
+        116
+      ],
+      [
+        -116,
+        116
+      ],
+      [
+        -8.075,
+        11.900000000000002
+      ]
+    ],
+    "triangles": 6764,
+    "drive": null
+  },
+  {
+    "key": "Drive_DPClinkerCooler_6",
+    "bounds": [
+      [
+        -116,
+        116
+      ],
+      [
+        -116,
+        116
+      ],
+      [
+        -8.075,
+        11.900000000000002
+      ]
+    ],
+    "triangles": 6764,
+    "drive": null
+  },
+  {
+    "key": "Drive_DPAnnealingLehr_7",
+    "bounds": [
+      [
+        -66,
+        66
+      ],
+      [
+        -66,
+        66
+      ],
+      [
+        -8.075,
+        11.900000000000002
+      ]
+    ],
+    "triangles": 6320,
+    "drive": null
+  },
+  {
+    "key": "Drive_DPAirCondenser_4",
+    "bounds": [
+      [
+        -138,
+        138
+      ],
+      [
+        -138,
+        138
+      ],
+      [
+        -8.075,
+        11.900000000000002
+      ]
+    ],
+    "triangles": 6708,
+    "drive": null
+  },
+  {
+    "key": "Drive_DPAirCondenser_5",
+    "bounds": [
+      [
+        -138,
+        138
+      ],
+      [
+        -138,
+        138
+      ],
+      [
+        -8.075,
+        11.900000000000002
+      ]
+    ],
+    "triangles": 6708,
+    "drive": null
+  },
+  {
+    "key": "Drive_DPAirCondenser_6",
+    "bounds": [
+      [
+        -138,
+        138
+      ],
+      [
+        -138,
+        138
+      ],
+      [
+        -8.075,
+        11.900000000000002
+      ]
+    ],
+    "triangles": 6708,
+    "drive": null
+  },
+  {
+    "key": "Drive_DPAirCondenser_7",
+    "bounds": [
+      [
+        -138,
+        138
+      ],
+      [
+        -138,
+        138
+      ],
+      [
+        -8.075,
+        11.900000000000002
+      ]
+    ],
+    "triangles": 6708,
+    "drive": null
+  },
+  {
+    "key": "Drive_DPCoolingTower_4",
+    "bounds": [
+      [
+        -242,
+        242
+      ],
+      [
+        -242,
+        242
+      ],
+      [
+        -8.075,
+        11.900000000000002
+      ]
+    ],
+    "triangles": 8484,
+    "drive": null
+  },
+  {
+    "key": "Drive_DPAirCompressor_5",
+    "bounds": [
+      [
+        -42,
+        42
+      ],
+      [
+        -62.5,
+        62.5
+      ],
+      [
+        -155,
+        162
+      ]
+    ],
+    "triangles": 3656,
+    "drive": null
+  },
+  {
+    "key": "Drive_DPAirCompressor_6",
+    "bounds": [
+      [
+        -42,
+        42
+      ],
+      [
+        -62.5,
+        62.5
+      ],
+      [
+        -155,
+        162
+      ]
+    ],
+    "triangles": 3656,
+    "drive": null
+  },
+  {
+    "key": "Drive_DPAirCompressor_7",
+    "bounds": [
+      [
+        -42,
+        42
+      ],
+      [
+        -62.5,
+        62.5
+      ],
+      [
+        -155,
+        162
+      ]
+    ],
+    "triangles": 3656,
+    "drive": null
+  },
+  {
+    "key": "Drive_DPMechanicalAssembler_8",
+    "bounds": [
+      [
+        -36,
+        36
+      ],
+      [
+        -36,
+        36
+      ],
+      [
+        -39,
+        167
+      ]
+    ],
+    "triangles": 3040,
+    "drive": null
+  },
+  {
+    "key": "Drive_DPPrecisionAssembler_9",
+    "bounds": [
+      [
+        -36,
+        36
+      ],
+      [
+        -36,
+        36
+      ],
+      [
+        -40,
+        167
+      ]
+    ],
+    "triangles": 3336,
+    "drive": null
+  },
+  {
+    "key": "Drive_DPCalibrationBench_9",
+    "bounds": [
+      [
+        -36,
+        36
+      ],
+      [
+        -36,
+        36
+      ],
+      [
+        -39.5,
+        167
+      ]
+    ],
+    "triangles": 3340,
+    "drive": null
+  },
+  {
+    "key": "Drive_DPWorkshopBench_8",
+    "bounds": [
+      [
+        -36,
+        36
+      ],
+      [
+        -36,
+        36
+      ],
+      [
+        -39,
+        167
+      ]
+    ],
+    "triangles": 2996,
+    "drive": null
+  },
+  {
+    "key": "FI_Service_DPMechanicalAssembler",
+    "bounds": [
+      [
+        -426,
+        371.14555418001663
+      ],
+      [
+        -411,
+        152
+      ],
+      [
+        410.5,
+        767.5
+      ]
+    ],
+    "triangles": 6936,
+    "drive": null
+  },
+  {
+    "key": "FI_Service_DPPrecisionAssembler",
+    "bounds": [
+      [
+        -379.76,
+        379.76
+      ],
+      [
+        -266.5,
+        322.76
+      ],
+      [
+        402.5,
+        1000
+      ]
+    ],
+    "triangles": 7308,
+    "drive": null
+  },
+  {
+    "key": "FI_Service_DPCalibrationBench",
+    "bounds": [
+      [
+        -311.5,
+        311.5
+      ],
+      [
+        -326,
+        372.5
+      ],
+      [
+        407.5,
+        998.5
+      ]
+    ],
+    "triangles": 6052,
+    "drive": null
+  },
+  {
+    "key": "FI_Service_DPWorkshopBench",
+    "bounds": [
+      [
+        -321.5,
+        321.5
+      ],
+      [
+        -461,
+        334.5
+      ],
+      [
+        412,
+        728
+      ]
+    ],
+    "triangles": 3448,
+    "drive": null
+  },
+  {
+    "key": "FI_Service_DPRailServiceDepot",
+    "bounds": [
+      [
+        -490,
+        490
+      ],
+      [
+        -494.5,
+        -269.68952529741057
+      ],
+      [
+        423.5,
+        704.8313125059566
+      ]
+    ],
+    "triangles": 8536,
+    "drive": null
+  },
+  {
+    "key": "FI_Service_DPTransportWorkshop",
+    "bounds": [
+      [
+        -394,
+        394
+      ],
+      [
+        -495.99678239645226,
+        -286
+      ],
+      [
+        418,
+        683.5
+      ]
+    ],
+    "triangles": 3044,
+    "drive": null
+  },
+  {
+    "key": "FI_Service_DPRubberCalender",
+    "bounds": [
+      [
+        -301,
+        415.1
+      ],
+      [
+        -407.85,
+        -125
+      ],
+      [
+        411.35999999999996,
+        869.73
+      ]
+    ],
+    "triangles": 28408,
+    "drive": null
+  },
+  {
+    "key": "FI_Service_DPPaperMill",
+    "bounds": [
+      [
+        -280.74,
+        427.5
+      ],
+      [
+        -425.5,
+        317
+      ],
+      [
+        410,
+        960
+      ]
+    ],
+    "triangles": 19128,
+    "drive": null
+  },
+  {
+    "key": "FI_Service_DPFloatBath",
+    "bounds": [
+      [
+        -137.5,
+        415
+      ],
+      [
+        -335,
+        289
+      ],
+      [
+        451,
+        823
+      ]
+    ],
+    "triangles": 3900,
+    "drive": null
+  },
+  {
+    "key": "FI_Service_DPAnnealingLehr",
+    "bounds": [
+      [
+        -33,
+        372.2955541800166
+      ],
+      [
+        -299.5,
+        299.5
+      ],
+      [
+        521,
+        844
+      ]
+    ],
+    "triangles": 8704,
+    "drive": null
+  },
+  {
+    "key": "FI_Service_DPEtchingLine",
+    "bounds": [
+      [
+        -368,
+        368
+      ],
+      [
+        -252,
+        261.18
+      ],
+      [
+        409.5,
+        995.18
+      ]
+    ],
+    "triangles": 6780,
+    "drive": null
+  },
+  {
+    "key": "FI_Service_DPElectrolyticRecoveryCell",
+    "bounds": [
+      [
+        -356.5,
+        337
+      ],
+      [
+        -414,
+        -136
+      ],
+      [
+        414,
+        773
+      ]
+    ],
+    "triangles": 6232,
+    "drive": null
+  },
+  {
+    "key": "FI_Service_DPPrecastBed",
+    "bounds": [
+      [
+        -380.5,
+        380.5
+      ],
+      [
+        -399.05,
+        277.5
+      ],
+      [
+        492.95,
+        670.5
+      ]
+    ],
+    "triangles": 9680,
+    "drive": null
+  },
+  {
+    "key": "FI_Service_DPCokeOvenBattery",
+    "bounds": [
+      [
+        -414.32,
+        370.5
+      ],
+      [
+        -351.3055541800166,
+        252
+      ],
+      [
+        432,
+        993.32
+      ]
+    ],
+    "triangles": 4508,
+    "drive": null
+  },
+  {
+    "key": "FI_Service_DPFeedHeater",
+    "bounds": [
+      [
+        -333.32,
+        329.3055541800166
+      ],
+      [
+        -377,
+        300
+      ],
+      [
+        413,
+        791
+      ]
+    ],
+    "triangles": 21896,
+    "drive": null
+  },
+  {
+    "key": "FI_Service_DPAirCondenser",
+    "bounds": [
+      [
+        -380.5,
+        380.5
+      ],
+      [
+        -339,
+        339
+      ],
+      [
+        416.5,
+        679
+      ]
+    ],
+    "triangles": 5216,
+    "drive": null
+  },
+  {
+    "key": "FI_Service_DPFibreBushing",
+    "bounds": [
+      [
+        -285,
+        285
+      ],
+      [
+        -356,
+        0
+      ],
+      [
+        407.5,
+        951.59
+      ]
+    ],
+    "triangles": 10308,
+    "drive": null
+  },
+  {
+    "key": "FI_Service_DPFibreGrader",
+    "bounds": [
+      [
+        -225.5,
+        303.5
+      ],
+      [
+        -332,
+        226
+      ],
+      [
+        414.5,
+        699
+      ]
+    ],
+    "triangles": 10312,
+    "drive": null
+  },
+  {
+    "key": "FI_Service_DPCoolingTower",
+    "bounds": [
+      [
+        -305,
+        305
+      ],
+      [
+        -305,
+        305
+      ],
+      [
+        1363.289978846788,
+        1649
+      ]
+    ],
+    "triangles": 5784,
+    "drive": null
+  },
+  {
+    "key": "FI_BlankBelt",
+    "bounds": [
+      [
+        84.5,
+        107.5
+      ],
+      [
+        -107.5,
+        107.5
+      ],
+      [
+        -22.5,
+        158.5
+      ]
+    ],
+    "triangles": 816,
+    "drive": null
+  },
+  {
+    "key": "FI_BlankPipe",
+    "bounds": [
+      [
+        -19,
+        5
+      ],
+      [
+        -81,
+        81
+      ],
+      [
+        -81,
+        81
+      ]
+    ],
+    "triangles": 1480,
+    "drive": null
+  }
+]

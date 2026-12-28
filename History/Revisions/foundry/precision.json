@@ -1,0 +1,326 @@
+[
+  {
+    "name": "SM_Drive_Boiler_11",
+    "asset": "7341d10a3bb1e6ccd91a7b54b89fcb4ef8de7f10fe8f0a604980d02ea322f2ed",
+    "original": "b514e89b2ea88f23199b72af54e98eb6987fcfd318fd98f799de3637ac58275d",
+    "material": "/FactoryIndustry/Works/MI_HWDriveBoiler.MI_HWDriveBoiler"
+  },
+  {
+    "name": "SM_Drive_Boiler_8",
+    "asset": "6fc2fbd0652cef04cfdb4f108a106b735e24c9df10642371b5e1b21aae11764e",
+    "original": "9d257f17f6661d80310c2440d128ebf9ebb820a256f3be73387be99219f78dac",
+    "material": "/FactoryIndustry/Works/MI_HWDriveBoiler.MI_HWDriveBoiler"
+  },
+  {
+    "name": "SM_Drive_Castingwheel_5",
+    "asset": "a79e7758190df3b7783402c9f6965617fe9f9394a8a487fb07968b50caa2f66a",
+    "original": "54e0c5bfbd963db97c0aa8d78ebea4b155418f1c01153667e49334945b9cdb9b",
+    "material": "/FactoryIndustry/Works/MI_HWDriveCastingwheel.MI_HWDriveCastingwheel"
+  },
+  {
+    "name": "SM_Drive_Cylindermill_13",
+    "asset": "7cc11ace90598a592cd3e71874422004e9c9c7cf481a2092cc6551a900d4be69",
+    "original": "e4203ba96ec6ae6b91b5d8a5d5d0bb8e216be368991deb7af2989b700fbf1716",
+    "material": "/FactoryIndustry/Works/MI_HWDriveCylindermill.MI_HWDriveCylindermill"
+  },
+  {
+    "name": "SM_Drive_Cylindermill_2",
+    "asset": "463f9e6adabfb102b75c57caa3190206be65d336019435031e96a2ff7f7f23a0",
+    "original": "71a0cef3230e613d7c601e989ad0e37a470400a1a3a16a9671277c1f3a637402",
+    "material": "/FactoryIndustry/Works/MI_HWDriveCylindermill.MI_HWDriveCylindermill"
+  },
+  {
+    "name": "SM_Drive_Cylindermill_5",
+    "asset": "30d03ccf12e54ce2708f0922ea39425c934f86fba887a6999c294c82569d9007",
+    "original": "c10be176c070a6714319ffdea6852f652358333efd6f001bdd690ec92fad48b3",
+    "material": "/FactoryIndustry/Works/MI_HWDriveCylindermill.MI_HWDriveCylindermill"
+  },
+  {
+    "name": "SM_Drive_Cylindermill_6",
+    "asset": "869c5dc36257cf16190c2c6326d59a4c37acbf3ee146ec6e0bc1ff63e6e0f6a7",
+    "original": "b393d1fd0d65cfeb4a359a7c4054dab8c70256f1d7980dbd88acc23ff7ec9fe2",
+    "material": "/FactoryIndustry/Works/MI_HWDriveCylindermill.MI_HWDriveCylindermill"
+  },
+  {
+    "name": "SM_Drive_Cylindermill_8",
+    "asset": "61ab896f1ba4fab5a27a023ff2a2e4652606b190d3872c3823ec392dbd6e3754",
+    "original": "946cb46060688447065ef73a1f9516c57c4f173522bacc4ff7bb5bf18b008f2b",
+    "material": "/FactoryIndustry/Works/MI_HWDriveCylindermill.MI_HWDriveCylindermill"
+  },
+  {
+    "name": "SM_Drive_Fractionator_9",
+    "asset": "55293b3ea33d551f5b03db46426fa6ae85c71ecf958769720a655170c70be263",
+    "original": "71bd2801f67fe759122f4aa20afcefe1d1c0aad044bedfcabae03e955d4e067c",
+    "material": "/FactoryIndustry/Works/MI_HWDriveFractionator.MI_HWDriveFractionator"
+  },
+  {
+    "name": "SM_Drive_Gantry_13",
+    "asset": "9ccc33fe116ad0c4890ef5debf2fe29ebd91f7e4d300553f781524f54db64ea4",
+    "original": "fe91a44a77d2465f7ed4b450eb452d76017422bd1ac1817606f905c6017cd363",
+    "material": "/FactoryIndustry/Works/MI_HWDriveGantry.MI_HWDriveGantry"
+  },
+  {
+    "name": "SM_Drive_Gantry_14",
+    "asset": "d422b685dce1aa7cda9efc85dd8dad99fdb3928b3ecbd95e263125adf7b19b14",
+    "original": "cf7943b803a2b102e9f5ecdc33a852093cfbf6dbfb4c80a880759b1491b9082f",
+    "material": "/FactoryIndustry/Works/MI_HWDriveGantry.MI_HWDriveGantry"
+  },
+  {
+    "name": "SM_Drive_Gantry_18",
+    "asset": "13a0c15f7ea5c1d7e61ced6f5586308d00e04f36d080b82a483a0780fddbe5f6",
+    "original": "a5d96f37f16ccd57010859e34539d104e6c854b2a88405bf5ad38af3aee14026",
+    "material": "/FactoryIndustry/Works/MI_HWDriveGantry.MI_HWDriveGantry"
+  },
+  {
+    "name": "SM_Drive_Gantry_19",
+    "asset": "3d02103df2859af0e408e370fc21aec33cbf8065dd127ab7291a1a6f9c1ee117",
+    "original": "daea35bd524011edcb88ca7c42cf6e6f4bf1ccf2057b4c87bfedb468423c47ce",
+    "material": "/FactoryIndustry/Works/MI_HWDriveGantry.MI_HWDriveGantry"
+  },
+  {
+    "name": "SM_Drive_Gantry_2",
+    "asset": "5bb27cb5976bff92e16c70fdcdbafa53e0d9b912a86bf8441cc037e58b1ad686",
+    "original": "6b21ddd13fb4ab05c653fd6ea72c3902f0bee2f55a166cbf1da549ecbbc92e5a",
+    "material": "/FactoryIndustry/Works/MI_HWDriveGantry.MI_HWDriveGantry"
+  },
+  {
+    "name": "SM_Drive_Gantry_6",
+    "asset": "8c8beb9be619e7b90751567833ba94425a7557043209df9e6ab4122d79967690",
+    "original": "4026af1d4a5dd4b5506ebde2cfeb44d33febeb894e76f464fd3338cf08a3790e",
+    "material": "/FactoryIndustry/Works/MI_HWDriveGantry.MI_HWDriveGantry"
+  },
+  {
+    "name": "SM_Drive_Gantry_7",
+    "asset": "c0ee89dd66a39e992f3bdf3111db7ee4d20ca8555f58ff6885f8f5525078de83",
+    "original": "aa8dc897f6f32f655304543b0f88f9acfba8b6c867bc03a7ed45d603bf66084b",
+    "material": "/FactoryIndustry/Works/MI_HWDriveGantry.MI_HWDriveGantry"
+  },
+  {
+    "name": "SM_Drive_Gantry_8",
+    "asset": "b4d551d44cee62dd35a7f897d07e77749abd8212d20b6add35471a4dbb41ea98",
+    "original": "1b6527707330c87bd50c0e40572ffb486edb46e5d757e6b11e93a9450234378a",
+    "material": "/FactoryIndustry/Works/MI_HWDriveGantry.MI_HWDriveGantry"
+  },
+  {
+    "name": "SM_Drive_Imprinter_5",
+    "asset": "34ce1c90c4b054a20aa1efa7d9f72b3e7d91d2ab4f0839f875260d6dfe6a5290",
+    "original": "b2b6c4aee0b2e8b6a7fc7a4406b6efa8d467839d1d00f99a9a057879df702656",
+    "material": "/FactoryIndustry/Works/MI_HWDriveImprinter.MI_HWDriveImprinter"
+  },
+  {
+    "name": "SM_Drive_Imprinter_6",
+    "asset": "a32b1c922ae8fa23efb3c47e90da82156f7dbb3c438955f349420462226ff5ff",
+    "original": "6950a42f74f2509e008dda7aa26ef981fa231ee74d6080d728e82a76155ff9da",
+    "material": "/FactoryIndustry/Works/MI_HWDriveImprinter.MI_HWDriveImprinter"
+  },
+  {
+    "name": "SM_Drive_Mixer_10",
+    "asset": "0c070da889b31391da27ec8e26c5e095b6d290eaafd6fdd94546f50c25941f39",
+    "original": "aa6b13579d56198c62cc15cba2ecc4523aeed65121ed98a141b11795f96cd0c1",
+    "material": "/FactoryParts/Works/MI_EarlyPaint.MI_EarlyPaint"
+  },
+  {
+    "name": "SM_Drive_Mixer_8",
+    "asset": "db6ce1b52632e155220151a8694d3e45ea75517646cd72c23bbef673c778e6d0",
+    "original": "768ab9e02cae54234bd650a9cc338d7e6077fced97e44a00012f7199c7a9f900",
+    "material": "/FactoryParts/Works/MI_EarlyPaint.MI_EarlyPaint"
+  },
+  {
+    "name": "SM_Drive_Mixer_9",
+    "asset": "e0e89b988f6aa2f77e95c4341f4d5a68fa13d14f2825a99583e89f076b2ceceb",
+    "original": "54c855d82dd80bf9714fca6a82e5deb375cf7d5876fb5d12255e247ebd18602a",
+    "material": "/FactoryParts/Works/MI_EarlyPaint.MI_EarlyPaint"
+  },
+  {
+    "name": "SM_Drive_Reactor_2",
+    "asset": "5567462ec5f60cc414a5eab80fd470c2a1bcd7e4a2a2dacd558386f8e18a2172",
+    "original": "03b7b3907ea94ae466014ebdc0325c0ee808f2f3f5281abb5c51149d56745e47",
+    "material": "/FactoryIndustry/Works/MI_HWDriveReactor.MI_HWDriveReactor"
+  },
+  {
+    "name": "SM_Drive_Reactor_3",
+    "asset": "dbba6ea3232e7a575fbdb97654e184eb075e295adc6441676f030520d941b667",
+    "original": "fb1a8fcb66a30d5f46e46687ba0563b1d6380eacddadc89047af0e732fef7045",
+    "material": "/FactoryIndustry/Works/MI_HWDriveReactor.MI_HWDriveReactor"
+  },
+  {
+    "name": "SM_Drive_Reactor_4",
+    "asset": "7b6aefa51bfdc1d73ff5013c682aace96dfa38016afca026750fb3c9e75fd251",
+    "original": "c02f5e3912c90c5a205afad826ddef142acda8f7fdafee6e736f17d918c81272",
+    "material": "/FactoryIndustry/Works/MI_HWDriveReactor.MI_HWDriveReactor"
+  },
+  {
+    "name": "SM_Drive_Settler_2",
+    "asset": "c9e7a2fe8ff18d39de91f19bd60fda87576e1b0b2d6c2323804735d86745eeb1",
+    "original": "28a1d5c5515de5c3048ad302390e4859f72c9bd222a4c8b2c35bdd461943461f",
+    "material": "/FactoryIndustry/Works/MI_HWDriveSettler.MI_HWDriveSettler"
+  },
+  {
+    "name": "SM_Drive_SteamTurbine_2",
+    "asset": "9d3aa8706fbaf9904e9fb8486aaf4be2a5f228ade0a8f7aa6187341b3e9feb0d",
+    "original": "fbbb164ee50171ca7cc0dec867701b7d9fb9f14d8a90656615a3c6ad9b73879a",
+    "material": "/FactoryIndustry/Works/MI_HWDriveSteamTurbine.MI_HWDriveSteamTurbine"
+  },
+  {
+    "name": "SM_Drive_SteamTurbine_4",
+    "asset": "a0d2f747c96cab2e14bfa9972a41ba9cad720ccd501086e5fa72a0fc35ceb7b6",
+    "original": "f5625013780841df23b8e848a5c73d8d78b6efa1a3770d7222f048fadf2124fa",
+    "material": "/FactoryIndustry/Works/MI_HWDriveSteamTurbine.MI_HWDriveSteamTurbine"
+  },
+  {
+    "name": "SM_Drive_Transmuter_10",
+    "asset": "7d9f896bcb05245957eeafcc9189b9dabb1c84225f0c24f6a4e2856453c49911",
+    "original": "2196d176428e72182e481c20ffa163e6cad50b82d001b0e0325a04564c850a72",
+    "material": "/FactoryIndustry/Works/MI_HWDriveTransmuter.MI_HWDriveTransmuter"
+  },
+  {
+    "name": "SM_Drive_Transmuter_4",
+    "asset": "6d5d4f0f4bfe46eb7d99f87f4e07d466236b16327a0a4e2ca7626397c247f4b5",
+    "original": "052c0b1fd46bd191eb746de7ec3687310f8d184317681908c81953bc2c8049cc",
+    "material": "/FactoryIndustry/Works/MI_HWDriveTransmuter.MI_HWDriveTransmuter"
+  },
+  {
+    "name": "SM_Drive_Washdeck_11",
+    "asset": "ee5f42c27e2766853d4ea0ef2357c52b855836fa6777885f34c88646418275c8",
+    "original": "f82ab4b576246bca6c4f3bc0fdab84ced67927cd5324630f08d9848f52ccb3f5",
+    "material": "/FactoryIndustry/Works/MI_HWDriveWashdeck.MI_HWDriveWashdeck"
+  },
+  {
+    "name": "SM_Drive_Washdeck_12",
+    "asset": "51d5d466c376b61c40a2b26556c13fd362eccd4803697d975d9670e1fe37935f",
+    "original": "a606419e7d8d395aeb955125201ad6836ffa675b124714c9d831b2d9298871bb",
+    "material": "/FactoryIndustry/Works/MI_HWDriveWashdeck.MI_HWDriveWashdeck"
+  },
+  {
+    "name": "SM_Drive_Washdeck_13",
+    "asset": "5d662ade1558d5d70eaead9118d2ba9c5b3f9cdef0a6d2a6337dad6652679c52",
+    "original": "8165949d3a84b262d8889fdfb456977300415cd73639dd50c43c1be4168d4cc1",
+    "material": "/FactoryIndustry/Works/MI_HWDriveWashdeck.MI_HWDriveWashdeck"
+  },
+  {
+    "name": "SM_Drive_Washdeck_14",
+    "asset": "86079ebb8f94592ff5436e335bb74e4db3e7b6ccd711c54c7ab3ce3550f78741",
+    "original": "c17f8e398cb05933686de7ed6732cdb0990705dac92a377e9deeaa6a19d6d575",
+    "material": "/FactoryIndustry/Works/MI_HWDriveWashdeck.MI_HWDriveWashdeck"
+  },
+  {
+    "name": "SM_Drive_Washdeck_15",
+    "asset": "74c5ca665ef6d02baa0289f8cca1789a0c1a16d54c2263328c5b5ee51d5eff9f",
+    "original": "225519f039a9694d3425c8640529c88b2a7c81566a4c07da112bfd3abce5d0f9",
+    "material": "/FactoryIndustry/Works/MI_HWDriveWashdeck.MI_HWDriveWashdeck"
+  },
+  {
+    "name": "SM_Drive_Washdeck_16",
+    "asset": "988c51b99c64f8411e0744fbd0525e79af16ed093583d7013e8cf94b9ed36a3d",
+    "original": "8ffb7150bcee4bacdcb9c0db8f3751027fa02b47bfb9212489b2405c0ec27144",
+    "material": "/FactoryIndustry/Works/MI_HWDriveWashdeck.MI_HWDriveWashdeck"
+  },
+  {
+    "name": "SM_Drive_Washdeck_17",
+    "asset": "b8ed350c324c401a70fd0a90331df7408c41eae1bae626ae97003727fc678a7f",
+    "original": "5318d8d0455673ab1cd4066ac5a35e1439a41915522edd3eb232e2c0437e4ff5",
+    "material": "/FactoryIndustry/Works/MI_HWDriveWashdeck.MI_HWDriveWashdeck"
+  },
+  {
+    "name": "SM_Drive_Washdeck_18",
+    "asset": "c16e343ac539a257acf3acc7257038c07b60d7fa1233f271102ea58cd4da1cbf",
+    "original": "67800502d9c30b618dc6ce1ca08fc962eb88cf9cb96d3997ce44010e9a9e108b",
+    "material": "/FactoryIndustry/Works/MI_HWDriveWashdeck.MI_HWDriveWashdeck"
+  },
+  {
+    "name": "SM_Drive_Washdeck_19",
+    "asset": "adb6fb9f6da30a68aa16c69dd1fd9751e65fb94f8e90b01f336a62964f3ab901",
+    "original": "d83914030a06afac57921ccca9807bc94b3c897ee729b7b1a4159ee151470390",
+    "material": "/FactoryIndustry/Works/MI_HWDriveWashdeck.MI_HWDriveWashdeck"
+  },
+  {
+    "name": "SM_Drive_Washdeck_20",
+    "asset": "bb5f63c7dbd0d786aa67a4eec5f5c541a1a7fa1bbb9a29f7a73c1b5c8e711963",
+    "original": "f70b517138335ee898ba4c4a27f226fc46af6da3072d792673d5e5cbea59e74d",
+    "material": "/FactoryIndustry/Works/MI_HWDriveWashdeck.MI_HWDriveWashdeck"
+  },
+  {
+    "name": "SM_Drive_Washdeck_21",
+    "asset": "e11d9c7f4155bdc288be58328880a4c338492aaf02026741ba2c2bfcfea26eed",
+    "original": "5fc5e961fb3232c4f31612b9413740fe8fcd17e77fd4b8c1befb66f6d5815d5f",
+    "material": "/FactoryIndustry/Works/MI_HWDriveWashdeck.MI_HWDriveWashdeck"
+  },
+  {
+    "name": "SM_Drive_Washdeck_22",
+    "asset": "f994452df142962ebee28b05eeda9709a9df769588781e098b172d74023fd91c",
+    "original": "65cb29a9648ccaf43f19d1ee42e60f46b9302be8f91bacbb6055fc4981f013f6",
+    "material": "/FactoryIndustry/Works/MI_HWDriveWashdeck.MI_HWDriveWashdeck"
+  },
+  {
+    "name": "SM_Drive_Washdeck_3",
+    "asset": "5e8427726379211bea4d9950c0ab87732523f5077726f5864ff6fcbc24cc0aee",
+    "original": "356fb48de4d2c843c722d5ac954b7607ccbcb2b492e274feee4d9f3fb986aecc",
+    "material": "/FactoryIndustry/Works/MI_HWDriveWashdeck.MI_HWDriveWashdeck"
+  },
+  {
+    "name": "SM_Drive_Wetassembly_10",
+    "asset": "c48d1dafa66c7abc59774bbe4b271c0175498e39d46a4025f1562f3aad787378",
+    "original": "5342a6b8c6c0e256f7b645077277c1e1bc7ca56ef1a6c651f9cea2df2e8c4ec9",
+    "material": "/FactoryIndustry/Works/MI_HWDriveWetassembly.MI_HWDriveWetassembly"
+  },
+  {
+    "name": "SM_Drive_Wetassembly_11",
+    "asset": "1e04645ed4117671d798e2b783acdd047daf40e624d3f8be65cd8885c428c15e",
+    "original": "b804bad4b65095aeeb5ee15c382ec73628b10ecaca54272d0fe37e6d283e3cac",
+    "material": "/FactoryIndustry/Works/MI_HWDriveWetassembly.MI_HWDriveWetassembly"
+  },
+  {
+    "name": "SM_Drive_Wetassembly_5",
+    "asset": "e64de574a32351432680c839293b20ac6e8e2d93616ea414c81cc8f230fbda1a",
+    "original": "ba3786f7a4536d490030af6575769c6800eef9a593118b625adb3206fbae8682",
+    "material": "/FactoryIndustry/Works/MI_HWDriveWetassembly.MI_HWDriveWetassembly"
+  },
+  {
+    "name": "SM_Drive_Wetassembly_9",
+    "asset": "5418e5e91074264005b5af134d45887b83629b9d0c6386dc377f38f9fa2f368c",
+    "original": "cad4a68f9e783c35859baa001977882dc35193f64bcf3b8ab12579f1e90ea3d5",
+    "material": "/FactoryIndustry/Works/MI_HWDriveWetassembly.MI_HWDriveWetassembly"
+  },
+  {
+    "name": "SM_Feed0_DPForgingHammer_2",
+    "asset": "f5e04d34414016c1ef4b4daefdebb132c5777d0ecd1fd1011c8c6baff75ea71c",
+    "original": "c399b3e8e0f0982afda7a8db4ec9d08bc2d39ae6c69beab2e8361517d19a6551",
+    "material": "/FactoryIndustry/Works/M_DPStock.M_DPStock"
+  },
+  {
+    "name": "SM_Feed0_DPGasScrubber_2",
+    "asset": "7eed19c8a9561a84589696eee7cb994b771b7dab2d22dee91ce7fd5e3f43b317",
+    "original": "50e43f46412f5b0c08010e3b812aa357068cbeb90cd3b2cf99f6a92103a3ec82",
+    "material": "/FactoryIndustry/Works/M_DPStock.M_DPStock"
+  },
+  {
+    "name": "SM_Feed0_DPLimeSlaker_2",
+    "asset": "7ad24252615854a20380627f6f0197cf641fa4b990f73333a81db2087c4c3d9d",
+    "original": "518a8d4ca407142f5b13c4c0186bb51f9c5a27201482a6df80990cb5009023f6",
+    "material": "/FactoryIndustry/Works/M_DPStock.M_DPStock"
+  },
+  {
+    "name": "SM_Feed0_DPMechanicalAssembler_2",
+    "asset": "43d11f5f8d51ade2b03c81acb2d7dbe467bff84f143b6c6963a11cb3620dc0c3",
+    "original": "033fb351c216e105bcaf2f88923619906c8b6007d3589f952fae4d334f1ddb30",
+    "material": "/FactoryParts/Works/MI_EarlyPaint.MI_EarlyPaint"
+  },
+  {
+    "name": "SM_Goods0_DPEtchingLine_3",
+    "asset": "25fcfc25af32fd22041db00c3062479b7ff86d1d1b4e071138e2551396ca4a37",
+    "original": "e48cc038fecc05f4b10387df3e2ae9f16d76e3c0e53c62873dc5b6aec170a0df",
+    "material": "/FactoryIndustry/Works/M_DPStock.M_DPStock"
+  },
+  {
+    "name": "SM_Goods0_DPPaperMill_3",
+    "asset": "fd72e7ed3493dfe8f083159c96a4f0e4eed15d8bcf888fe5b42b9cf5ef17289d",
+    "original": "0dea5c251560fad262a982ff47757acb02776091053709f332920ec0eb478c6a",
+    "material": "/FactoryIndustry/Works/M_DPStock.M_DPStock"
+  },
+  {
+    "name": "SM_Goods0_DPSteelConverter_3",
+    "asset": "02091764be805e30eda2d6fd0b4f103c3cd99cd68c157ef82911b71a8b8c0189",
+    "original": "054c9c2db461a7f9d6e8fdcfc6de17d3b798d289c6dfe7a785ea3aaa86734d55",
+    "material": "/FactoryIndustry/Works/M_DPStock.M_DPStock"
+  }
+]
