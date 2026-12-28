@@ -1,0 +1,2810 @@
+[
+  {
+    "id": "Breaker",
+    "baseline": 111588,
+    "triangles": 111588,
+    "count": 23,
+    "moving": true,
+    "operations": 0,
+    "compare": "Constructor",
+    "detail": "Opposed jaw bearings, eccentric drive and guarded pinch gap. Fines fall to their own discharge.",
+    "paths": [
+      "before-ultra/inspection/Breaker-front.png",
+      "before-ultra/inspection/Breaker-rear.png",
+      "inspection/Breaker-front.png",
+      "inspection/Breaker-rear.png"
+    ],
+    "viewer": "inspection/index.html#Breaker",
+    "measurements": {
+      "samples": 5504,
+      "parts": 12,
+      "dockSamples": 0,
+      "stockSamples": 0,
+      "utilitySamples": 0
+    },
+    "source": "private editor LOD0",
+    "acceptance": "pending visual and gameplay review"
+  },
+  {
+    "id": "Hearth",
+    "baseline": 97958,
+    "triangles": 100958,
+    "count": 32,
+    "moving": true,
+    "operations": 6,
+    "compare": "Smelter",
+    "detail": "Fan, draught path, tap, mould and pusher. Track the cooling front through the drop.",
+    "paths": [
+      "before-ultra/inspection/Hearth-front.png",
+      "before-ultra/inspection/Hearth-rear.png",
+      "inspection/Hearth-front.png",
+      "inspection/Hearth-rear.png"
+    ],
+    "viewer": "inspection/index.html#Hearth",
+    "measurements": {
+      "samples": 12298,
+      "parts": 18,
+      "dockSamples": 0,
+      "stockSamples": 0,
+      "utilitySamples": 0
+    },
+    "source": "private editor LOD0",
+    "acceptance": "pending visual and gameplay review"
+  },
+  {
+    "id": "Rollstand",
+    "baseline": 156500,
+    "triangles": 156500,
+    "count": 102,
+    "moving": true,
+    "operations": 48,
+    "compare": "Constructor",
+    "detail": "Counter-rotating rolls bite at stock speed. Screw-downs stay seated and scale separates.",
+    "paths": [
+      "before-ultra/inspection/Rollstand-front.png",
+      "before-ultra/inspection/Rollstand-rear.png",
+      "inspection/Rollstand-front.png",
+      "inspection/Rollstand-rear.png"
+    ],
+    "viewer": "inspection/index.html#Rollstand",
+    "measurements": {
+      "samples": 93345,
+      "parts": 85,
+      "dockSamples": 0,
+      "stockSamples": 0,
+      "utilitySamples": 0
+    },
+    "source": "private editor LOD0",
+    "acceptance": "pending visual and gameplay review"
+  },
+  {
+    "id": "Toolbench",
+    "baseline": 107769,
+    "triangles": 111060,
+    "count": 61,
+    "moving": true,
+    "operations": 66,
+    "compare": "Assembler",
+    "detail": "Clamp before cutting or joining. Follow spindle, heading platen and swarf through release.",
+    "paths": [
+      "before-ultra/inspection/Toolbench-front.png",
+      "before-ultra/inspection/Toolbench-rear.png",
+      "inspection/Toolbench-front.png",
+      "inspection/Toolbench-rear.png"
+    ],
+    "viewer": "inspection/index.html#Toolbench",
+    "measurements": {
+      "samples": 52437,
+      "parts": 43,
+      "dockSamples": 0,
+      "stockSamples": 0,
+      "utilitySamples": 0
+    },
+    "source": "private editor LOD0",
+    "acceptance": "pending visual and gameplay review"
+  },
+  {
+    "id": "Fittingtable",
+    "baseline": 141814,
+    "triangles": 151328,
+    "count": 52,
+    "moving": true,
+    "operations": 37,
+    "compare": "Manufacturer",
+    "detail": "All four feeders index into a supported jig. Check end stops and tool withdrawal.",
+    "paths": [
+      "before-ultra/inspection/Fittingtable-front.png",
+      "before-ultra/inspection/Fittingtable-rear.png",
+      "inspection/Fittingtable-front.png",
+      "inspection/Fittingtable-rear.png"
+    ],
+    "viewer": "inspection/index.html#Fittingtable",
+    "measurements": {
+      "samples": 30425,
+      "parts": 35,
+      "dockSamples": 44604,
+      "stockSamples": 0,
+      "utilitySamples": 0
+    },
+    "source": "private editor LOD0",
+    "acceptance": "pending visual and gameplay review"
+  },
+  {
+    "id": "Shaker",
+    "baseline": 126042,
+    "triangles": 135554,
+    "count": 40,
+    "moving": true,
+    "operations": 0,
+    "compare": "Foundry",
+    "detail": "Sprung screen and balanced eccentric. Three fractions stay on distinct chutes.",
+    "paths": [
+      "before-ultra/inspection/Shaker-front.png",
+      "before-ultra/inspection/Shaker-rear.png",
+      "inspection/Shaker-front.png",
+      "inspection/Shaker-rear.png"
+    ],
+    "viewer": "inspection/index.html#Shaker",
+    "measurements": {
+      "samples": 14372,
+      "parts": 26,
+      "dockSamples": 44598,
+      "stockSamples": 0,
+      "utilitySamples": 0
+    },
+    "source": "private editor LOD0",
+    "acceptance": "pending visual and gameplay review"
+  },
+  {
+    "id": "Alloypot",
+    "baseline": 195254,
+    "triangles": 207268,
+    "count": 54,
+    "moving": true,
+    "operations": 16,
+    "compare": "Foundry",
+    "detail": "Ladle trunnions, actuator pins, pour arc and slag separation stay connected.",
+    "paths": [
+      "before-ultra/inspection/Alloypot-front.png",
+      "before-ultra/inspection/Alloypot-rear.png",
+      "inspection/Alloypot-front.png",
+      "inspection/Alloypot-rear.png"
+    ],
+    "viewer": "inspection/index.html#Alloypot",
+    "measurements": {
+      "samples": 63554,
+      "parts": 34,
+      "dockSamples": 51480,
+      "stockSamples": 0,
+      "utilitySamples": 0
+    },
+    "source": "private editor LOD0",
+    "acceptance": "pending visual and gameplay review"
+  },
+  {
+    "id": "Kiln",
+    "baseline": 194236,
+    "triangles": 195900,
+    "count": 51,
+    "moving": true,
+    "operations": 0,
+    "compare": "Refinery",
+    "detail": "Inclined shell rides rollers. Ring gear meshes, end seals clear and exhaust stays stationary.",
+    "paths": [
+      "before-ultra/inspection/Kiln-front.png",
+      "before-ultra/inspection/Kiln-rear.png",
+      "inspection/Kiln-front.png",
+      "inspection/Kiln-rear.png"
+    ],
+    "viewer": "inspection/index.html#Kiln",
+    "measurements": {
+      "samples": 21293,
+      "parts": 25,
+      "dockSamples": 46960,
+      "stockSamples": 0,
+      "utilitySamples": 0
+    },
+    "source": "private editor LOD0",
+    "acceptance": "pending visual and gameplay review"
+  },
+  {
+    "id": "Gantry",
+    "baseline": 189253,
+    "triangles": 189019,
+    "count": 41,
+    "moving": true,
+    "operations": 0,
+    "compare": "Manufacturer",
+    "detail": "Trolley rails carry the hook. Hoist cable stays taut through lift, land and return.",
+    "paths": [
+      "before-ultra/inspection/Gantry-front.png",
+      "before-ultra/inspection/Gantry-rear.png",
+      "inspection/Gantry-front.png",
+      "inspection/Gantry-rear.png"
+    ],
+    "viewer": "inspection/index.html#Gantry",
+    "measurements": {
+      "samples": 25870,
+      "parts": 24,
+      "dockSamples": 58616,
+      "stockSamples": 0,
+      "utilitySamples": 0
+    },
+    "source": "private editor LOD0",
+    "acceptance": "pending visual and gameplay review"
+  },
+  {
+    "id": "Melttower",
+    "baseline": 139172,
+    "triangles": 139404,
+    "count": 22,
+    "moving": true,
+    "operations": 0,
+    "compare": "Foundry",
+    "detail": "Skip bucket remains guided. Furnace throat, induction coils and molten tap agree.",
+    "paths": [
+      "before-ultra/inspection/Melttower-front.png",
+      "before-ultra/inspection/Melttower-rear.png",
+      "inspection/Melttower-front.png",
+      "inspection/Melttower-rear.png"
+    ],
+    "viewer": "inspection/index.html#Melttower",
+    "measurements": {
+      "samples": 16036,
+      "parts": 14,
+      "dockSamples": 45840,
+      "stockSamples": 0,
+      "utilitySamples": 0
+    },
+    "source": "private editor LOD0",
+    "acceptance": "pending visual and gameplay review"
+  },
+  {
+    "id": "Castingwheel",
+    "baseline": 106577,
+    "triangles": 118591,
+    "count": 37,
+    "moving": true,
+    "operations": 0,
+    "compare": "Foundry",
+    "detail": "Moulds travel with the wheel. Match cooling, extraction and billet cutting to feed.",
+    "paths": [
+      "before-ultra/inspection/Castingwheel-front.png",
+      "before-ultra/inspection/Castingwheel-rear.png",
+      "inspection/Castingwheel-front.png",
+      "inspection/Castingwheel-rear.png"
+    ],
+    "viewer": "inspection/index.html#Castingwheel",
+    "measurements": {
+      "samples": 48495,
+      "parts": 29,
+      "dockSamples": 51480,
+      "stockSamples": 0,
+      "utilitySamples": 0
+    },
+    "source": "private editor LOD0",
+    "acceptance": "pending visual and gameplay review"
+  },
+  {
+    "id": "Still",
+    "baseline": 202867,
+    "triangles": 212265,
+    "count": 25,
+    "moving": true,
+    "operations": 0,
+    "compare": "Refinery",
+    "detail": "Reboiler, condenser and residue collector form a readable circuit with supported returns.",
+    "paths": [
+      "before-ultra/inspection/Still-front.png",
+      "before-ultra/inspection/Still-rear.png",
+      "inspection/Still-front.png",
+      "inspection/Still-rear.png"
+    ],
+    "viewer": "inspection/index.html#Still",
+    "measurements": {
+      "samples": 17822,
+      "parts": 14,
+      "dockSamples": 66546,
+      "stockSamples": 0,
+      "utilitySamples": 0
+    },
+    "source": "private editor LOD0",
+    "acceptance": "pending visual and gameplay review"
+  },
+  {
+    "id": "Mixer",
+    "baseline": 245498,
+    "triangles": 290454,
+    "count": 37,
+    "moving": true,
+    "operations": 0,
+    "compare": "Blender",
+    "detail": "Baffles clear the paddles. Gate opens after blending and multiple streams stay distinct.",
+    "paths": [
+      "before-ultra/inspection/Mixer-front.png",
+      "before-ultra/inspection/Mixer-rear.png",
+      "inspection/Mixer-front.png",
+      "inspection/Mixer-rear.png"
+    ],
+    "viewer": "inspection/index.html#Mixer",
+    "measurements": {
+      "samples": 22541,
+      "parts": 11,
+      "dockSamples": 71846,
+      "stockSamples": 0,
+      "utilitySamples": 0
+    },
+    "source": "private editor LOD0",
+    "acceptance": "pending visual and gameplay review"
+  },
+  {
+    "id": "Cleanbench",
+    "baseline": 126300,
+    "triangles": 135812,
+    "count": 36,
+    "moving": true,
+    "operations": 0,
+    "compare": "Assembler",
+    "detail": "Locate the board, retract probes and verify fine tool travel behind glass.",
+    "paths": [
+      "before-ultra/inspection/Cleanbench-front.png",
+      "before-ultra/inspection/Cleanbench-rear.png",
+      "inspection/Cleanbench-front.png",
+      "inspection/Cleanbench-rear.png"
+    ],
+    "viewer": "inspection/index.html#Cleanbench",
+    "measurements": {
+      "samples": 9807,
+      "parts": 19,
+      "dockSamples": 44598,
+      "stockSamples": 0,
+      "utilitySamples": 0
+    },
+    "source": "private editor LOD0",
+    "acceptance": "pending visual and gameplay review"
+  },
+  {
+    "id": "Wetassembly",
+    "baseline": 183531,
+    "triangles": 184431,
+    "count": 33,
+    "moving": true,
+    "operations": 0,
+    "compare": "Manufacturer",
+    "detail": "Follow every ram to the platen under load. Validate fluid lines and die clearance.",
+    "paths": [
+      "before-ultra/inspection/Wetassembly-front.png",
+      "before-ultra/inspection/Wetassembly-rear.png",
+      "inspection/Wetassembly-front.png",
+      "inspection/Wetassembly-rear.png"
+    ],
+    "viewer": "inspection/index.html#Wetassembly",
+    "measurements": {
+      "samples": 9887,
+      "parts": 13,
+      "dockSamples": 50436,
+      "stockSamples": 0,
+      "utilitySamples": 0
+    },
+    "source": "private editor LOD0",
+    "acceptance": "pending visual and gameplay review"
+  },
+  {
+    "id": "Washdeck",
+    "baseline": 257748,
+    "triangles": 265470,
+    "count": 44,
+    "moving": true,
+    "operations": 0,
+    "compare": "Blender",
+    "detail": "Sprays hit the moving screen. Track runoff and independent recovered solids.",
+    "paths": [
+      "before-ultra/inspection/Washdeck-front.png",
+      "before-ultra/inspection/Washdeck-rear.png",
+      "inspection/Washdeck-front.png",
+      "inspection/Washdeck-rear.png"
+    ],
+    "viewer": "inspection/index.html#Washdeck",
+    "measurements": {
+      "samples": 36107,
+      "parts": 27,
+      "dockSamples": 62866,
+      "stockSamples": 0,
+      "utilitySamples": 0
+    },
+    "source": "private editor LOD0",
+    "acceptance": "pending visual and gameplay review"
+  },
+  {
+    "id": "Cylindermill",
+    "baseline": 173691,
+    "triangles": 187929,
+    "count": 58,
+    "moving": true,
+    "operations": 0,
+    "compare": "Constructor",
+    "detail": "Web speed matches nip speed and take-up. Inspect sheet length around loop boundaries.",
+    "paths": [
+      "before-ultra/inspection/Cylindermill-front.png",
+      "before-ultra/inspection/Cylindermill-rear.png",
+      "inspection/Cylindermill-front.png",
+      "inspection/Cylindermill-rear.png"
+    ],
+    "viewer": "inspection/index.html#Cylindermill",
+    "measurements": {
+      "samples": 49892,
+      "parts": 44,
+      "dockSamples": 63072,
+      "stockSamples": 0,
+      "utilitySamples": 0
+    },
+    "source": "private editor LOD0",
+    "acceptance": "pending visual and gameplay review"
+  },
+  {
+    "id": "RidgeRotor",
+    "baseline": 55344,
+    "triangles": 60904,
+    "count": 5,
+    "moving": true,
+    "operations": 0,
+    "compare": "Geothermal Generator",
+    "detail": "Sight along each twisted foil at grazing incidence. Follow the hub, cantilever arms and root fasteners through one revolution without a step in the highlight.",
+    "paths": [
+      "before-ultra/inspection/RidgeRotor-front.png",
+      "before-ultra/inspection/RidgeRotor-rear.png",
+      "inspection/RidgeRotor-front.png",
+      "inspection/RidgeRotor-rear.png"
+    ],
+    "viewer": "inspection/index.html#RidgeRotor",
+    "measurements": {
+      "samples": 1271,
+      "parts": 3,
+      "dockSamples": 0,
+      "stockSamples": 0,
+      "utilitySamples": 0
+    },
+    "source": "private editor LOD0",
+    "acceptance": "pending visual and gameplay review"
+  },
+  {
+    "id": "HighMast",
+    "baseline": 126040,
+    "triangles": 136776,
+    "count": 6,
+    "moving": true,
+    "operations": 0,
+    "compare": "Geothermal Generator",
+    "detail": "Inspect the two rotor stages from the ladder. Check blade overlap, shaft runout, drive enclosure and safe access during a coast-down.",
+    "paths": [
+      "before-ultra/inspection/HighMast-front.png",
+      "before-ultra/inspection/HighMast-rear.png",
+      "inspection/HighMast-front.png",
+      "inspection/HighMast-rear.png"
+    ],
+    "viewer": "inspection/index.html#HighMast",
+    "measurements": {
+      "samples": 2904,
+      "parts": 4,
+      "dockSamples": 0,
+      "stockSamples": 0,
+      "utilitySamples": 0
+    },
+    "source": "private editor LOD0",
+    "acceptance": "pending visual and gameplay review"
+  },
+  {
+    "id": "Settler",
+    "baseline": 125991,
+    "triangles": 146711,
+    "count": 18,
+    "moving": true,
+    "operations": 0,
+    "compare": "Refinery",
+    "detail": "Liquid interface and draw heights make sense. Block each outlet separately.",
+    "paths": [
+      "before-ultra/inspection/Settler-front.png",
+      "before-ultra/inspection/Settler-rear.png",
+      "inspection/Settler-front.png",
+      "inspection/Settler-rear.png"
+    ],
+    "viewer": "inspection/index.html#Settler",
+    "measurements": {
+      "samples": 3377,
+      "parts": 7,
+      "dockSamples": 75342,
+      "stockSamples": 0,
+      "utilitySamples": 0
+    },
+    "source": "private editor LOD0",
+    "acceptance": "pending visual and gameplay review"
+  },
+  {
+    "id": "Preheater",
+    "baseline": 196410,
+    "triangles": 210648,
+    "count": 29,
+    "moving": true,
+    "operations": 0,
+    "compare": "Refinery",
+    "detail": "Trace oil and heating paths across exchanger headers without mixing or unsupported runs.",
+    "paths": [
+      "before-ultra/inspection/Preheater-front.png",
+      "before-ultra/inspection/Preheater-rear.png",
+      "inspection/Preheater-front.png",
+      "inspection/Preheater-rear.png"
+    ],
+    "viewer": "inspection/index.html#Preheater",
+    "measurements": {
+      "samples": 9746,
+      "parts": 18,
+      "dockSamples": 63072,
+      "stockSamples": 0,
+      "utilitySamples": 0
+    },
+    "source": "private editor LOD0",
+    "acceptance": "pending visual and gameplay review"
+  },
+  {
+    "id": "Fractionator",
+    "baseline": 172621,
+    "triangles": 194429,
+    "count": 23,
+    "moving": true,
+    "operations": 0,
+    "compare": "Refinery",
+    "detail": "Show staged separation, overhead reflux and distinct high and low draws.",
+    "paths": [
+      "before-ultra/inspection/Fractionator-front.png",
+      "before-ultra/inspection/Fractionator-rear.png",
+      "inspection/Fractionator-front.png",
+      "inspection/Fractionator-rear.png"
+    ],
+    "viewer": "inspection/index.html#Fractionator",
+    "measurements": {
+      "samples": 6272,
+      "parts": 12,
+      "dockSamples": 83726,
+      "stockSamples": 0,
+      "utilitySamples": 0
+    },
+    "source": "private editor LOD0",
+    "acceptance": "pending visual and gameplay review"
+  },
+  {
+    "id": "Reactor",
+    "baseline": 150991,
+    "triangles": 171717,
+    "count": 27,
+    "moving": true,
+    "operations": 17,
+    "compare": "Blender",
+    "detail": "Agitator passes a sealed bearing. Check jacket, sight glass and simultaneous streams.",
+    "paths": [
+      "before-ultra/inspection/Reactor-front.png",
+      "before-ultra/inspection/Reactor-rear.png",
+      "inspection/Reactor-front.png",
+      "inspection/Reactor-rear.png"
+    ],
+    "viewer": "inspection/index.html#Reactor",
+    "measurements": {
+      "samples": 3377,
+      "parts": 7,
+      "dockSamples": 75360,
+      "stockSamples": 0,
+      "utilitySamples": 0
+    },
+    "source": "private editor LOD0",
+    "acceptance": "pending visual and gameplay review"
+  },
+  {
+    "id": "Filler",
+    "baseline": 91749,
+    "triangles": 101261,
+    "count": 21,
+    "moving": true,
+    "operations": 24,
+    "compare": "Packager",
+    "detail": "Nozzle seats before transfer. Reverse the fill sequence for unpacking and return empties.",
+    "paths": [
+      "before-ultra/inspection/Filler-front.png",
+      "before-ultra/inspection/Filler-rear.png",
+      "inspection/Filler-front.png",
+      "inspection/Filler-rear.png"
+    ],
+    "viewer": "inspection/index.html#Filler",
+    "measurements": {
+      "samples": 2417,
+      "parts": 7,
+      "dockSamples": 44598,
+      "stockSamples": 0,
+      "utilitySamples": 0
+    },
+    "source": "private editor LOD0",
+    "acceptance": "pending visual and gameplay review"
+  },
+  {
+    "id": "OilMill",
+    "baseline": 136204,
+    "triangles": 150444,
+    "count": 27,
+    "moving": true,
+    "operations": 0,
+    "compare": "Constructor",
+    "detail": "Coolant follows the cutter at contact. Show chip removal and separate spent-fluid drain.",
+    "paths": [
+      "before-ultra/inspection/OilMill-front.png",
+      "before-ultra/inspection/OilMill-rear.png",
+      "inspection/OilMill-front.png",
+      "inspection/OilMill-rear.png"
+    ],
+    "viewer": "inspection/index.html#OilMill",
+    "measurements": {
+      "samples": 6650,
+      "parts": 10,
+      "dockSamples": 63078,
+      "stockSamples": 0,
+      "utilitySamples": 0
+    },
+    "source": "private editor LOD0",
+    "acceptance": "pending visual and gameplay review"
+  },
+  {
+    "id": "Accelerator",
+    "baseline": 260646,
+    "triangles": 287858,
+    "count": 25,
+    "moving": true,
+    "operations": 12,
+    "compare": "Particle Accelerator",
+    "detail": "Ring segments and feed isolation align. Link field pulses to actual process and load.",
+    "paths": [
+      "before-ultra/inspection/Accelerator-front.png",
+      "before-ultra/inspection/Accelerator-rear.png",
+      "inspection/Accelerator-front.png",
+      "inspection/Accelerator-rear.png"
+    ],
+    "viewer": "inspection/index.html#Accelerator",
+    "measurements": {
+      "samples": 10877,
+      "parts": 11,
+      "dockSamples": 82916,
+      "stockSamples": 0,
+      "utilitySamples": 0
+    },
+    "source": "private editor LOD0",
+    "acceptance": "pending visual and gameplay review"
+  },
+  {
+    "id": "Transmuter",
+    "baseline": 206343,
+    "triangles": 220579,
+    "count": 29,
+    "moving": true,
+    "operations": 25,
+    "compare": "Converter",
+    "detail": "Separate feed and collection stages. Zero-feed gas mode must not invent solid stock.",
+    "paths": [
+      "before-ultra/inspection/Transmuter-front.png",
+      "before-ultra/inspection/Transmuter-rear.png",
+      "inspection/Transmuter-front.png",
+      "inspection/Transmuter-rear.png"
+    ],
+    "viewer": "inspection/index.html#Transmuter",
+    "measurements": {
+      "samples": 8192,
+      "parts": 12,
+      "dockSamples": 63066,
+      "stockSamples": 0,
+      "utilitySamples": 0
+    },
+    "source": "private editor LOD0",
+    "acceptance": "pending visual and gameplay review"
+  },
+  {
+    "id": "Imprinter",
+    "baseline": 185772,
+    "triangles": 199346,
+    "count": 38,
+    "moving": true,
+    "operations": 6,
+    "compare": "Quantum Encoder",
+    "detail": "Register layer stages and chamber shutters. Synchronize gas return with release.",
+    "paths": [
+      "before-ultra/inspection/Imprinter-front.png",
+      "before-ultra/inspection/Imprinter-rear.png",
+      "inspection/Imprinter-front.png",
+      "inspection/Imprinter-rear.png"
+    ],
+    "viewer": "inspection/index.html#Imprinter",
+    "measurements": {
+      "samples": 15890,
+      "parts": 18,
+      "dockSamples": 61264,
+      "stockSamples": 0,
+      "utilitySamples": 0
+    },
+    "source": "private editor LOD0",
+    "acceptance": "pending visual and gameplay review"
+  },
+  {
+    "id": "MineHead",
+    "baseline": 262276,
+    "triangles": 274314,
+    "count": 46,
+    "moving": true,
+    "operations": 0,
+    "compare": "Miner Mk.2",
+    "detail": "Guided head, tool feed and flushing follow seam contact. Check both discharge belts.",
+    "paths": [
+      "before-ultra/inspection/MineHead-front.png",
+      "before-ultra/inspection/MineHead-rear.png",
+      "inspection/MineHead-front.png",
+      "inspection/MineHead-rear.png"
+    ],
+    "viewer": "inspection/index.html#MineHead",
+    "measurements": {
+      "samples": 35132,
+      "parts": 32,
+      "dockSamples": 59424,
+      "stockSamples": 0,
+      "utilitySamples": 0
+    },
+    "source": "private editor LOD0",
+    "acceptance": "pending visual and gameplay review"
+  },
+  {
+    "id": "Boiler",
+    "baseline": 202442,
+    "triangles": 214192,
+    "count": 33,
+    "moving": true,
+    "operations": 0,
+    "compare": "Coal generator",
+    "detail": "Trace drum, risers, headers, draft and ash handling. Reach controls from the deck.",
+    "paths": [
+      "before-ultra/inspection/Boiler-front.png",
+      "before-ultra/inspection/Boiler-rear.png",
+      "inspection/Boiler-front.png",
+      "inspection/Boiler-rear.png"
+    ],
+    "viewer": "inspection/index.html#Boiler",
+    "measurements": {
+      "samples": 6851,
+      "parts": 13,
+      "dockSamples": 61252,
+      "stockSamples": 0,
+      "utilitySamples": 0
+    },
+    "source": "private editor LOD0",
+    "acceptance": "pending visual and gameplay review"
+  },
+  {
+    "id": "SteamTurbine",
+    "baseline": 186756,
+    "triangles": 199176,
+    "count": 20,
+    "moving": true,
+    "operations": 0,
+    "compare": "Fuel generator",
+    "detail": "Shaft line, bearings and governor follow real steam work. Stop on blocked return.",
+    "paths": [
+      "before-ultra/inspection/SteamTurbine-front.png",
+      "before-ultra/inspection/SteamTurbine-rear.png",
+      "inspection/SteamTurbine-front.png",
+      "inspection/SteamTurbine-rear.png"
+    ],
+    "viewer": "inspection/index.html#SteamTurbine",
+    "measurements": {
+      "samples": 4535,
+      "parts": 9,
+      "dockSamples": 63078,
+      "stockSamples": 0,
+      "utilitySamples": 0
+    },
+    "source": "private editor LOD0",
+    "acceptance": "pending visual and gameplay review"
+  },
+  {
+    "id": "Ropeway",
+    "baseline": 80788,
+    "triangles": 87564,
+    "count": 14,
+    "moving": true,
+    "operations": 0,
+    "compare": "Manufacturer",
+    "detail": "Sheave alignment, cable sag and skip docking at both ends. Test loss of the paired terminal.",
+    "paths": [
+      "before-ultra/inspection/Ropeway-front.png",
+      "before-ultra/inspection/Ropeway-rear.png",
+      "inspection/Ropeway-front.png",
+      "inspection/Ropeway-rear.png"
+    ],
+    "viewer": "inspection/index.html#Ropeway",
+    "measurements": {
+      "samples": 12014,
+      "parts": 6,
+      "dockSamples": 44562,
+      "stockSamples": 0,
+      "utilitySamples": 0
+    },
+    "source": "private editor LOD0",
+    "acceptance": "pending visual and gameplay review"
+  },
+  {
+    "id": "DPMechanicalAssembler",
+    "baseline": 113335,
+    "triangles": 122181,
+    "count": 41,
+    "moving": true,
+    "operations": 0,
+    "compare": "Manufacturer",
+    "detail": "Index stations across five feeds. Test flexible stock forming and tool clearance.",
+    "paths": [
+      "before-ultra/inspection/DPMechanicalAssembler-front.png",
+      "before-ultra/inspection/DPMechanicalAssembler-rear.png",
+      "inspection/DPMechanicalAssembler-front.png",
+      "inspection/DPMechanicalAssembler-rear.png"
+    ],
+    "viewer": "inspection/index.html#DPMechanicalAssembler",
+    "measurements": {
+      "samples": 2651,
+      "parts": 11,
+      "dockSamples": 42784,
+      "stockSamples": 0,
+      "utilitySamples": 0
+    },
+    "source": "private editor LOD0",
+    "acceptance": "pending visual and gameplay review"
+  },
+  {
+    "id": "DPBlastFurnace",
+    "baseline": 106176,
+    "triangles": 148834,
+    "count": 31,
+    "moving": true,
+    "operations": 0,
+    "compare": "Foundry",
+    "detail": "Charging throat, blast ring, taps and downcomer show distinct iron, slag and gas paths.",
+    "paths": [
+      "before-ultra/inspection/DPBlastFurnace-front.png",
+      "before-ultra/inspection/DPBlastFurnace-rear.png",
+      "inspection/DPBlastFurnace-front.png",
+      "inspection/DPBlastFurnace-rear.png"
+    ],
+    "viewer": "inspection/index.html#DPBlastFurnace",
+    "measurements": {
+      "samples": 2410,
+      "parts": 10,
+      "dockSamples": 53874,
+      "stockSamples": 0,
+      "utilitySamples": 0
+    },
+    "source": "private editor LOD0",
+    "acceptance": "pending visual and gameplay review"
+  },
+  {
+    "id": "DPSteelConverter",
+    "baseline": 91082,
+    "triangles": 109254,
+    "count": 32,
+    "moving": true,
+    "operations": 0,
+    "compare": "Foundry",
+    "detail": "Retract oxygen lance before vessel tilt. Check trunnions, hood and slag spout.",
+    "paths": [
+      "before-ultra/inspection/DPSteelConverter-front.png",
+      "before-ultra/inspection/DPSteelConverter-rear.png",
+      "inspection/DPSteelConverter-front.png",
+      "inspection/DPSteelConverter-rear.png"
+    ],
+    "viewer": "inspection/index.html#DPSteelConverter",
+    "measurements": {
+      "samples": 2651,
+      "parts": 11,
+      "dockSamples": 50196,
+      "stockSamples": 0,
+      "utilitySamples": 0
+    },
+    "source": "private editor LOD0",
+    "acceptance": "pending visual and gameplay review"
+  },
+  {
+    "id": "DPForgingHammer",
+    "baseline": 81730,
+    "triangles": 109382,
+    "count": 22,
+    "moving": true,
+    "operations": 0,
+    "compare": "Constructor",
+    "detail": "Hammer slides in guides, strikes seated stock and clears the next feed.",
+    "paths": [
+      "before-ultra/inspection/DPForgingHammer-front.png",
+      "before-ultra/inspection/DPForgingHammer-rear.png",
+      "inspection/DPForgingHammer-front.png",
+      "inspection/DPForgingHammer-rear.png"
+    ],
+    "viewer": "inspection/index.html#DPForgingHammer",
+    "measurements": {
+      "samples": 2410,
+      "parts": 10,
+      "dockSamples": 44598,
+      "stockSamples": 0,
+      "utilitySamples": 0
+    },
+    "source": "private editor LOD0",
+    "acceptance": "pending visual and gameplay review"
+  },
+  {
+    "id": "DPWheelLathe",
+    "baseline": 72340,
+    "triangles": 98486,
+    "count": 20,
+    "moving": true,
+    "operations": 0,
+    "compare": "Constructor",
+    "detail": "Concentric chuck and wheel restraint. Tool follows tread then flange without clipping.",
+    "paths": [
+      "before-ultra/inspection/DPWheelLathe-front.png",
+      "before-ultra/inspection/DPWheelLathe-rear.png",
+      "inspection/DPWheelLathe-front.png",
+      "inspection/DPWheelLathe-rear.png"
+    ],
+    "viewer": "inspection/index.html#DPWheelLathe",
+    "measurements": {
+      "samples": 1928,
+      "parts": 8,
+      "dockSamples": 37876,
+      "stockSamples": 0,
+      "utilitySamples": 0
+    },
+    "source": "private editor LOD0",
+    "acceptance": "pending visual and gameplay review"
+  },
+  {
+    "id": "DPMatteSmelter",
+    "baseline": 97184,
+    "triangles": 113878,
+    "count": 28,
+    "moving": true,
+    "operations": 0,
+    "compare": "Foundry",
+    "detail": "Separate matte and slag taps under a captured offgas hood. Check heat gradients.",
+    "paths": [
+      "before-ultra/inspection/DPMatteSmelter-front.png",
+      "before-ultra/inspection/DPMatteSmelter-rear.png",
+      "inspection/DPMatteSmelter-front.png",
+      "inspection/DPMatteSmelter-rear.png"
+    ],
+    "viewer": "inspection/index.html#DPMatteSmelter",
+    "measurements": {
+      "samples": 2410,
+      "parts": 10,
+      "dockSamples": 54974,
+      "stockSamples": 0,
+      "utilitySamples": 0
+    },
+    "source": "private editor LOD0",
+    "acceptance": "pending visual and gameplay review"
+  },
+  {
+    "id": "DPCopperConverter",
+    "baseline": 78696,
+    "triangles": 101292,
+    "count": 25,
+    "moving": true,
+    "operations": 0,
+    "compare": "Foundry",
+    "detail": "Blowing position, tuyere connections and tipping linkage stay mechanically credible.",
+    "paths": [
+      "before-ultra/inspection/DPCopperConverter-front.png",
+      "before-ultra/inspection/DPCopperConverter-rear.png",
+      "inspection/DPCopperConverter-front.png",
+      "inspection/DPCopperConverter-rear.png"
+    ],
+    "viewer": "inspection/index.html#DPCopperConverter",
+    "measurements": {
+      "samples": 2410,
+      "parts": 10,
+      "dockSamples": 50196,
+      "stockSamples": 0,
+      "utilitySamples": 0
+    },
+    "source": "private editor LOD0",
+    "acceptance": "pending visual and gameplay review"
+  },
+  {
+    "id": "DPContinuousCaster",
+    "baseline": 82042,
+    "triangles": 108084,
+    "count": 22,
+    "moving": true,
+    "operations": 0,
+    "compare": "Foundry",
+    "detail": "Supported strand, cooling rollers, trim return and synchronized cut distinguish billet line.",
+    "paths": [
+      "before-ultra/inspection/DPContinuousCaster-front.png",
+      "before-ultra/inspection/DPContinuousCaster-rear.png",
+      "inspection/DPContinuousCaster-front.png",
+      "inspection/DPContinuousCaster-rear.png"
+    ],
+    "viewer": "inspection/index.html#DPContinuousCaster",
+    "measurements": {
+      "samples": 2410,
+      "parts": 10,
+      "dockSamples": 54132,
+      "stockSamples": 0,
+      "utilitySamples": 0
+    },
+    "source": "private editor LOD0",
+    "acceptance": "pending visual and gameplay review"
+  },
+  {
+    "id": "DPLimeSlaker",
+    "baseline": 77654,
+    "triangles": 95614,
+    "count": 20,
+    "moving": true,
+    "operations": 0,
+    "compare": "Blender",
+    "detail": "Meter water into enclosed paddles. Check seals, vapor capture and hydrated discharge.",
+    "paths": [
+      "before-ultra/inspection/DPLimeSlaker-front.png",
+      "before-ultra/inspection/DPLimeSlaker-rear.png",
+      "inspection/DPLimeSlaker-front.png",
+      "inspection/DPLimeSlaker-rear.png"
+    ],
+    "viewer": "inspection/index.html#DPLimeSlaker",
+    "measurements": {
+      "samples": 1928,
+      "parts": 8,
+      "dockSamples": 50898,
+      "stockSamples": 0,
+      "utilitySamples": 0
+    },
+    "source": "private editor LOD0",
+    "acceptance": "pending visual and gameplay review"
+  },
+  {
+    "id": "DPClinkerCooler",
+    "baseline": 80556,
+    "triangles": 105008,
+    "count": 16,
+    "moving": true,
+    "operations": 0,
+    "compare": "Foundry",
+    "detail": "Grate advances hot clinker above a forced-air plenum. Heat decays along travel.",
+    "paths": [
+      "before-ultra/inspection/DPClinkerCooler-front.png",
+      "before-ultra/inspection/DPClinkerCooler-rear.png",
+      "inspection/DPClinkerCooler-front.png",
+      "inspection/DPClinkerCooler-rear.png"
+    ],
+    "viewer": "inspection/index.html#DPClinkerCooler",
+    "measurements": {
+      "samples": 1928,
+      "parts": 8,
+      "dockSamples": 51094,
+      "stockSamples": 0,
+      "utilitySamples": 0
+    },
+    "source": "private editor LOD0",
+    "acceptance": "pending visual and gameplay review"
+  },
+  {
+    "id": "DPCementMill",
+    "baseline": 73782,
+    "triangles": 89534,
+    "count": 21,
+    "moving": true,
+    "operations": 0,
+    "compare": "Constructor",
+    "detail": "Drive and support the rotating mill on trunnions. Contain dust at classifier and discharge.",
+    "paths": [
+      "before-ultra/inspection/DPCementMill-front.png",
+      "before-ultra/inspection/DPCementMill-rear.png",
+      "inspection/DPCementMill-front.png",
+      "inspection/DPCementMill-rear.png"
+    ],
+    "viewer": "inspection/index.html#DPCementMill",
+    "measurements": {
+      "samples": 1446,
+      "parts": 6,
+      "dockSamples": 35396,
+      "stockSamples": 0,
+      "utilitySamples": 0
+    },
+    "source": "private editor LOD0",
+    "acceptance": "pending visual and gameplay review"
+  },
+  {
+    "id": "DPPrecastBed",
+    "baseline": 75786,
+    "triangles": 84564,
+    "count": 22,
+    "moving": true,
+    "operations": 0,
+    "compare": "Manufacturer",
+    "detail": "Reinforcement locates before pour. Mould walls unlock and eject cured panels cleanly.",
+    "paths": [
+      "before-ultra/inspection/DPPrecastBed-front.png",
+      "before-ultra/inspection/DPPrecastBed-rear.png",
+      "inspection/DPPrecastBed-front.png",
+      "inspection/DPPrecastBed-rear.png"
+    ],
+    "viewer": "inspection/index.html#DPPrecastBed",
+    "measurements": {
+      "samples": 1687,
+      "parts": 7,
+      "dockSamples": 45264,
+      "stockSamples": 0,
+      "utilitySamples": 0
+    },
+    "source": "private editor LOD0",
+    "acceptance": "pending visual and gameplay review"
+  },
+  {
+    "id": "DPSlagGranulator",
+    "baseline": 95314,
+    "triangles": 121414,
+    "count": 27,
+    "moving": true,
+    "operations": 34,
+    "compare": "Refinery",
+    "detail": "Quench and dewater slag. In refinery mode make two side pipes and solid residue legible.",
+    "paths": [
+      "before-ultra/inspection/DPSlagGranulator-front.png",
+      "before-ultra/inspection/DPSlagGranulator-rear.png",
+      "inspection/DPSlagGranulator-front.png",
+      "inspection/DPSlagGranulator-rear.png"
+    ],
+    "viewer": "inspection/index.html#DPSlagGranulator",
+    "measurements": {
+      "samples": 2892,
+      "parts": 12,
+      "dockSamples": 49126,
+      "stockSamples": 0,
+      "utilitySamples": 0
+    },
+    "source": "private editor LOD0",
+    "acceptance": "pending visual and gameplay review"
+  },
+  {
+    "id": "DPTunnelKiln",
+    "baseline": 83132,
+    "triangles": 110548,
+    "count": 24,
+    "moving": true,
+    "operations": 0,
+    "compare": "Foundry",
+    "detail": "Kiln cars roll through seals and distinct heating zones. Doors clear the tallest load.",
+    "paths": [
+      "before-ultra/inspection/DPTunnelKiln-front.png",
+      "before-ultra/inspection/DPTunnelKiln-rear.png",
+      "inspection/DPTunnelKiln-front.png",
+      "inspection/DPTunnelKiln-rear.png"
+    ],
+    "viewer": "inspection/index.html#DPTunnelKiln",
+    "measurements": {
+      "samples": 1446,
+      "parts": 6,
+      "dockSamples": 42742,
+      "stockSamples": 0,
+      "utilitySamples": 0
+    },
+    "source": "private editor LOD0",
+    "acceptance": "pending visual and gameplay review"
+  },
+  {
+    "id": "DPGlassFurnace",
+    "baseline": 84530,
+    "triangles": 105024,
+    "count": 25,
+    "moving": true,
+    "operations": 0,
+    "compare": "Foundry",
+    "detail": "Charge and cullet meet a refractory tank. Continuous glass exits a supported forehearth.",
+    "paths": [
+      "before-ultra/inspection/DPGlassFurnace-front.png",
+      "before-ultra/inspection/DPGlassFurnace-rear.png",
+      "inspection/DPGlassFurnace-front.png",
+      "inspection/DPGlassFurnace-rear.png"
+    ],
+    "viewer": "inspection/index.html#DPGlassFurnace",
+    "measurements": {
+      "samples": 1687,
+      "parts": 7,
+      "dockSamples": 36050,
+      "stockSamples": 0,
+      "utilitySamples": 0
+    },
+    "source": "private editor LOD0",
+    "acceptance": "pending visual and gameplay review"
+  },
+  {
+    "id": "DPFloatBath",
+    "baseline": 72116,
+    "triangles": 78538,
+    "count": 17,
+    "moving": true,
+    "operations": 0,
+    "compare": "Blender",
+    "detail": "Control ribbon width on the bath. Edge guides and lift-out rollers avoid stretching.",
+    "paths": [
+      "before-ultra/inspection/DPFloatBath-front.png",
+      "before-ultra/inspection/DPFloatBath-rear.png",
+      "inspection/DPFloatBath-front.png",
+      "inspection/DPFloatBath-rear.png"
+    ],
+    "viewer": "inspection/index.html#DPFloatBath",
+    "measurements": {
+      "samples": 1928,
+      "parts": 8,
+      "dockSamples": 35390,
+      "stockSamples": 0,
+      "utilitySamples": 0
+    },
+    "source": "private editor LOD0",
+    "acceptance": "pending visual and gameplay review"
+  },
+  {
+    "id": "DPAnnealingLehr",
+    "baseline": 92680,
+    "triangles": 99424,
+    "count": 17,
+    "moving": true,
+    "operations": 0,
+    "compare": "Constructor",
+    "detail": "Zoned cool-down and driven rollers match ribbon speed through scoring and transfer.",
+    "paths": [
+      "before-ultra/inspection/DPAnnealingLehr-front.png",
+      "before-ultra/inspection/DPAnnealingLehr-rear.png",
+      "inspection/DPAnnealingLehr-front.png",
+      "inspection/DPAnnealingLehr-rear.png"
+    ],
+    "viewer": "inspection/index.html#DPAnnealingLehr",
+    "measurements": {
+      "samples": 1928,
+      "parts": 8,
+      "dockSamples": 37210,
+      "stockSamples": 0,
+      "utilitySamples": 0
+    },
+    "source": "private editor LOD0",
+    "acceptance": "pending visual and gameplay review"
+  },
+  {
+    "id": "DPFibreBushing",
+    "baseline": 99424,
+    "triangles": 106526,
+    "count": 26,
+    "moving": true,
+    "operations": 0,
+    "compare": "Constructor",
+    "detail": "Molten tips, draw tension and winding speed agree. Test strand visibility at distance.",
+    "paths": [
+      "before-ultra/inspection/DPFibreBushing-front.png",
+      "before-ultra/inspection/DPFibreBushing-rear.png",
+      "inspection/DPFibreBushing-front.png",
+      "inspection/DPFibreBushing-rear.png"
+    ],
+    "viewer": "inspection/index.html#DPFibreBushing",
+    "measurements": {
+      "samples": 1928,
+      "parts": 8,
+      "dockSamples": 37246,
+      "stockSamples": 0,
+      "utilitySamples": 0
+    },
+    "source": "private editor LOD0",
+    "acceptance": "pending visual and gameplay review"
+  },
+  {
+    "id": "DPTimberSplitter",
+    "baseline": 75386,
+    "triangles": 102074,
+    "count": 18,
+    "moving": true,
+    "operations": 0,
+    "compare": "Constructor",
+    "detail": "Hold irregular stock against splitting force. Keep timber, fibre and seed paths distinct.",
+    "paths": [
+      "before-ultra/inspection/DPTimberSplitter-front.png",
+      "before-ultra/inspection/DPTimberSplitter-rear.png",
+      "inspection/DPTimberSplitter-front.png",
+      "inspection/DPTimberSplitter-rear.png"
+    ],
+    "viewer": "inspection/index.html#DPTimberSplitter",
+    "measurements": {
+      "samples": 1687,
+      "parts": 7,
+      "dockSamples": 37246,
+      "stockSamples": 0,
+      "utilitySamples": 0
+    },
+    "source": "private editor LOD0",
+    "acceptance": "pending visual and gameplay review"
+  },
+  {
+    "id": "DPPropagationNursery",
+    "baseline": 95646,
+    "triangles": 110456,
+    "count": 45,
+    "moving": true,
+    "operations": 0,
+    "compare": "Blender",
+    "detail": "Irrigation reaches indexed trays. Harvest and seed return clear racks through the cycle.",
+    "paths": [
+      "before-ultra/inspection/DPPropagationNursery-front.png",
+      "before-ultra/inspection/DPPropagationNursery-rear.png",
+      "inspection/DPPropagationNursery-front.png",
+      "inspection/DPPropagationNursery-rear.png"
+    ],
+    "viewer": "inspection/index.html#DPPropagationNursery",
+    "measurements": {
+      "samples": 5061,
+      "parts": 21,
+      "dockSamples": 35426,
+      "stockSamples": 0,
+      "utilitySamples": 0
+    },
+    "source": "private editor LOD0",
+    "acceptance": "pending visual and gameplay review"
+  },
+  {
+    "id": "DPPaperMill",
+    "baseline": 103320,
+    "triangles": 110566,
+    "count": 26,
+    "moving": true,
+    "operations": 0,
+    "compare": "Constructor",
+    "detail": "Sheet forming and coating nip stay registered. Distinguish this wet end from Cylindermill.",
+    "paths": [
+      "before-ultra/inspection/DPPaperMill-front.png",
+      "before-ultra/inspection/DPPaperMill-rear.png",
+      "inspection/DPPaperMill-front.png",
+      "inspection/DPPaperMill-rear.png"
+    ],
+    "viewer": "inspection/index.html#DPPaperMill",
+    "measurements": {
+      "samples": 2651,
+      "parts": 11,
+      "dockSamples": 38572,
+      "stockSamples": 0,
+      "utilitySamples": 0
+    },
+    "source": "private editor LOD0",
+    "acceptance": "pending visual and gameplay review"
+  },
+  {
+    "id": "DPFilterPress",
+    "baseline": 99046,
+    "triangles": 116742,
+    "count": 42,
+    "moving": true,
+    "operations": 0,
+    "compare": "Manufacturer",
+    "detail": "Tie bars guide the plate pack. Release clamp before cake drop and keep filtrate clear.",
+    "paths": [
+      "before-ultra/inspection/DPFilterPress-front.png",
+      "before-ultra/inspection/DPFilterPress-rear.png",
+      "inspection/DPFilterPress-front.png",
+      "inspection/DPFilterPress-rear.png"
+    ],
+    "viewer": "inspection/index.html#DPFilterPress",
+    "measurements": {
+      "samples": 3615,
+      "parts": 15,
+      "dockSamples": 35420,
+      "stockSamples": 0,
+      "utilitySamples": 0
+    },
+    "source": "private editor LOD0",
+    "acceptance": "pending visual and gameplay review"
+  },
+  {
+    "id": "DPSettlingTank",
+    "baseline": 121538,
+    "triangles": 143310,
+    "count": 37,
+    "moving": true,
+    "operations": 0,
+    "compare": "Blender",
+    "detail": "Slow rake sweeps the basin. Separate overflow, skimming and bottom withdrawal.",
+    "paths": [
+      "before-ultra/inspection/DPSettlingTank-front.png",
+      "before-ultra/inspection/DPSettlingTank-rear.png",
+      "inspection/DPSettlingTank-front.png",
+      "inspection/DPSettlingTank-rear.png"
+    ],
+    "viewer": "inspection/index.html#DPSettlingTank",
+    "measurements": {
+      "samples": 2410,
+      "parts": 10,
+      "dockSamples": 58150,
+      "stockSamples": 0,
+      "utilitySamples": 0
+    },
+    "source": "private editor LOD0",
+    "acceptance": "pending visual and gameplay review"
+  },
+  {
+    "id": "DPCokeOvenBattery",
+    "baseline": 92943,
+    "triangles": 110097,
+    "count": 27,
+    "moving": true,
+    "operations": 0,
+    "compare": "Foundry",
+    "detail": "Interlock oven doors and guided pusher. Route gas and tar away from hot discharge.",
+    "paths": [
+      "before-ultra/inspection/DPCokeOvenBattery-front.png",
+      "before-ultra/inspection/DPCokeOvenBattery-rear.png",
+      "inspection/DPCokeOvenBattery-front.png",
+      "inspection/DPCokeOvenBattery-rear.png"
+    ],
+    "viewer": "inspection/index.html#DPCokeOvenBattery",
+    "measurements": {
+      "samples": 2169,
+      "parts": 9,
+      "dockSamples": 65564,
+      "stockSamples": 0,
+      "utilitySamples": 0
+    },
+    "source": "private editor LOD0",
+    "acceptance": "pending visual and gameplay review"
+  },
+  {
+    "id": "DPGasScrubber",
+    "baseline": 123726,
+    "triangles": 150430,
+    "count": 35,
+    "moving": true,
+    "operations": 0,
+    "compare": "Refinery",
+    "detail": "Sprays wet packing above sump. Separate mist removal and slurry recirculation.",
+    "paths": [
+      "before-ultra/inspection/DPGasScrubber-front.png",
+      "before-ultra/inspection/DPGasScrubber-rear.png",
+      "inspection/DPGasScrubber-front.png",
+      "inspection/DPGasScrubber-rear.png"
+    ],
+    "viewer": "inspection/index.html#DPGasScrubber",
+    "measurements": {
+      "samples": 2651,
+      "parts": 11,
+      "dockSamples": 61076,
+      "stockSamples": 0,
+      "utilitySamples": 0
+    },
+    "source": "private editor LOD0",
+    "acceptance": "pending visual and gameplay review"
+  },
+  {
+    "id": "DPTarStill",
+    "baseline": 130268,
+    "triangles": 166766,
+    "count": 33,
+    "moving": true,
+    "operations": 0,
+    "compare": "Refinery",
+    "detail": "Follow pitch to a heated draw and vapors to separate condensers with traceable valves.",
+    "paths": [
+      "before-ultra/inspection/DPTarStill-front.png",
+      "before-ultra/inspection/DPTarStill-rear.png",
+      "inspection/DPTarStill-front.png",
+      "inspection/DPTarStill-rear.png"
+    ],
+    "viewer": "inspection/index.html#DPTarStill",
+    "measurements": {
+      "samples": 2892,
+      "parts": 12,
+      "dockSamples": 72618,
+      "stockSamples": 0,
+      "utilitySamples": 0
+    },
+    "source": "private editor LOD0",
+    "acceptance": "pending visual and gameplay review"
+  },
+  {
+    "id": "DPRecoveryBoiler",
+    "baseline": 103416,
+    "triangles": 139126,
+    "count": 25,
+    "moving": true,
+    "operations": 0,
+    "compare": "Coal generator",
+    "detail": "Track black liquor spray, recovery hearth and chemical discharge beside heat recovery.",
+    "paths": [
+      "before-ultra/inspection/DPRecoveryBoiler-front.png",
+      "before-ultra/inspection/DPRecoveryBoiler-rear.png",
+      "inspection/DPRecoveryBoiler-front.png",
+      "inspection/DPRecoveryBoiler-rear.png"
+    ],
+    "viewer": "inspection/index.html#DPRecoveryBoiler",
+    "measurements": {
+      "samples": 1687,
+      "parts": 7,
+      "dockSamples": 58518,
+      "stockSamples": 0,
+      "utilitySamples": 0
+    },
+    "source": "private editor LOD0",
+    "acceptance": "pending visual and gameplay review"
+  },
+  {
+    "id": "DPProcessReactor",
+    "baseline": 171708,
+    "triangles": 228738,
+    "count": 57,
+    "moving": true,
+    "operations": 0,
+    "compare": "Blender",
+    "detail": "Stage multiple sealed vessels. Verify valve order and distinct streams across all nine pipes.",
+    "paths": [
+      "before-ultra/inspection/DPProcessReactor-front.png",
+      "before-ultra/inspection/DPProcessReactor-rear.png",
+      "inspection/DPProcessReactor-front.png",
+      "inspection/DPProcessReactor-rear.png"
+    ],
+    "viewer": "inspection/index.html#DPProcessReactor",
+    "measurements": {
+      "samples": 3615,
+      "parts": 15,
+      "dockSamples": 72270,
+      "stockSamples": 0,
+      "utilitySamples": 0
+    },
+    "source": "private editor LOD0",
+    "acceptance": "pending visual and gameplay review"
+  },
+  {
+    "id": "DPAcidPlant",
+    "baseline": 100110,
+    "triangles": 131994,
+    "count": 23,
+    "moving": true,
+    "operations": 0,
+    "compare": "Refinery",
+    "detail": "Link gas conversion, cooling and absorption stages. Check sealed ducting and acid drain.",
+    "paths": [
+      "before-ultra/inspection/DPAcidPlant-front.png",
+      "before-ultra/inspection/DPAcidPlant-rear.png",
+      "inspection/DPAcidPlant-front.png",
+      "inspection/DPAcidPlant-rear.png"
+    ],
+    "viewer": "inspection/index.html#DPAcidPlant",
+    "measurements": {
+      "samples": 2651,
+      "parts": 11,
+      "dockSamples": 62128,
+      "stockSamples": 0,
+      "utilitySamples": 0
+    },
+    "source": "private editor LOD0",
+    "acceptance": "pending visual and gameplay review"
+  },
+  {
+    "id": "DPSolventStill",
+    "baseline": 114442,
+    "triangles": 139986,
+    "count": 35,
+    "moving": true,
+    "operations": 0,
+    "compare": "Refinery",
+    "detail": "Trace vapor recovery through condenser and receiver. Keep resin residue separate.",
+    "paths": [
+      "before-ultra/inspection/DPSolventStill-front.png",
+      "before-ultra/inspection/DPSolventStill-rear.png",
+      "inspection/DPSolventStill-front.png",
+      "inspection/DPSolventStill-rear.png"
+    ],
+    "viewer": "inspection/index.html#DPSolventStill",
+    "measurements": {
+      "samples": 2651,
+      "parts": 11,
+      "dockSamples": 59136,
+      "stockSamples": 0,
+      "utilitySamples": 0
+    },
+    "source": "private editor LOD0",
+    "acceptance": "pending visual and gameplay review"
+  },
+  {
+    "id": "DPFibreGrader",
+    "baseline": 94352,
+    "triangles": 101100,
+    "count": 24,
+    "moving": true,
+    "operations": 0,
+    "compare": "Constructor",
+    "detail": "Feed combs mesh without crossing. Show sorted lengths reaching separate outlets.",
+    "paths": [
+      "before-ultra/inspection/DPFibreGrader-front.png",
+      "before-ultra/inspection/DPFibreGrader-rear.png",
+      "inspection/DPFibreGrader-front.png",
+      "inspection/DPFibreGrader-rear.png"
+    ],
+    "viewer": "inspection/index.html#DPFibreGrader",
+    "measurements": {
+      "samples": 2169,
+      "parts": 9,
+      "dockSamples": 37222,
+      "stockSamples": 0,
+      "utilitySamples": 0
+    },
+    "source": "private editor LOD0",
+    "acceptance": "pending visual and gameplay review"
+  },
+  {
+    "id": "DPPulpDigester",
+    "baseline": 110804,
+    "triangles": 134690,
+    "count": 29,
+    "moving": true,
+    "operations": 0,
+    "compare": "Refinery",
+    "detail": "Lock charge hatch before pressure rise. Synchronize blow valve and pulp discharge.",
+    "paths": [
+      "before-ultra/inspection/DPPulpDigester-front.png",
+      "before-ultra/inspection/DPPulpDigester-rear.png",
+      "inspection/DPPulpDigester-front.png",
+      "inspection/DPPulpDigester-rear.png"
+    ],
+    "viewer": "inspection/index.html#DPPulpDigester",
+    "measurements": {
+      "samples": 2651,
+      "parts": 11,
+      "dockSamples": 62824,
+      "stockSamples": 0,
+      "utilitySamples": 0
+    },
+    "source": "private editor LOD0",
+    "acceptance": "pending visual and gameplay review"
+  },
+  {
+    "id": "DPFeedHeater",
+    "baseline": 131580,
+    "triangles": 138004,
+    "count": 30,
+    "moving": true,
+    "operations": 0,
+    "compare": "Refinery",
+    "detail": "Distinguish steam chest, concentrated feed and vapor separation. Check cartridge handling.",
+    "paths": [
+      "before-ultra/inspection/DPFeedHeater-front.png",
+      "before-ultra/inspection/DPFeedHeater-rear.png",
+      "inspection/DPFeedHeater-front.png",
+      "inspection/DPFeedHeater-rear.png"
+    ],
+    "viewer": "inspection/index.html#DPFeedHeater",
+    "measurements": {
+      "samples": 2169,
+      "parts": 9,
+      "dockSamples": 35396,
+      "stockSamples": 0,
+      "utilitySamples": 0
+    },
+    "source": "private editor LOD0",
+    "acceptance": "pending visual and gameplay review"
+  },
+  {
+    "id": "DPFractionatingColumn",
+    "baseline": 126020,
+    "triangles": 160374,
+    "count": 29,
+    "moving": true,
+    "operations": 0,
+    "compare": "Refinery",
+    "detail": "Identify vacuum equipment, staged draws and all four fractions at the manifold.",
+    "paths": [
+      "before-ultra/inspection/DPFractionatingColumn-front.png",
+      "before-ultra/inspection/DPFractionatingColumn-rear.png",
+      "inspection/DPFractionatingColumn-front.png",
+      "inspection/DPFractionatingColumn-rear.png"
+    ],
+    "viewer": "inspection/index.html#DPFractionatingColumn",
+    "measurements": {
+      "samples": 2651,
+      "parts": 11,
+      "dockSamples": 61634,
+      "stockSamples": 0,
+      "utilitySamples": 0
+    },
+    "source": "private editor LOD0",
+    "acceptance": "pending visual and gameplay review"
+  },
+  {
+    "id": "DPRubberCalender",
+    "baseline": 116508,
+    "triangles": 123754,
+    "count": 29,
+    "moving": true,
+    "operations": 0,
+    "compare": "Constructor",
+    "detail": "Check counter-rotation, sheet tension, thickness change and edge-trim return.",
+    "paths": [
+      "before-ultra/inspection/DPRubberCalender-front.png",
+      "before-ultra/inspection/DPRubberCalender-rear.png",
+      "inspection/DPRubberCalender-front.png",
+      "inspection/DPRubberCalender-rear.png"
+    ],
+    "viewer": "inspection/index.html#DPRubberCalender",
+    "measurements": {
+      "samples": 2651,
+      "parts": 11,
+      "dockSamples": 38572,
+      "stockSamples": 0,
+      "utilitySamples": 0
+    },
+    "source": "private editor LOD0",
+    "acceptance": "pending visual and gameplay review"
+  },
+  {
+    "id": "DPCoilWinder",
+    "baseline": 104778,
+    "triangles": 121030,
+    "count": 29,
+    "moving": true,
+    "operations": 0,
+    "compare": "Constructor",
+    "detail": "Traverse guide follows spool buildup and reverses cleanly. Retain conductor tension.",
+    "paths": [
+      "before-ultra/inspection/DPCoilWinder-front.png",
+      "before-ultra/inspection/DPCoilWinder-rear.png",
+      "inspection/DPCoilWinder-front.png",
+      "inspection/DPCoilWinder-rear.png"
+    ],
+    "viewer": "inspection/index.html#DPCoilWinder",
+    "measurements": {
+      "samples": 1928,
+      "parts": 8,
+      "dockSamples": 39042,
+      "stockSamples": 0,
+      "utilitySamples": 0
+    },
+    "source": "private editor LOD0",
+    "acceptance": "pending visual and gameplay review"
+  },
+  {
+    "id": "DPPrecisionAssembler",
+    "baseline": 98094,
+    "triangles": 104868,
+    "count": 33,
+    "moving": true,
+    "operations": 0,
+    "compare": "Manufacturer",
+    "detail": "Pick heads transfer components into indexed fixtures without crossing each other.",
+    "paths": [
+      "before-ultra/inspection/DPPrecisionAssembler-front.png",
+      "before-ultra/inspection/DPPrecisionAssembler-rear.png",
+      "inspection/DPPrecisionAssembler-front.png",
+      "inspection/DPPrecisionAssembler-rear.png"
+    ],
+    "viewer": "inspection/index.html#DPPrecisionAssembler",
+    "measurements": {
+      "samples": 2892,
+      "parts": 12,
+      "dockSamples": 34974,
+      "stockSamples": 0,
+      "utilitySamples": 0
+    },
+    "source": "private editor LOD0",
+    "acceptance": "pending visual and gameplay review"
+  },
+  {
+    "id": "DPCalibrationBench",
+    "baseline": 81810,
+    "triangles": 88094,
+    "count": 30,
+    "moving": true,
+    "operations": 0,
+    "compare": "Assembler",
+    "detail": "Probes seat before sweep. Show reference instrument, adjustment and release.",
+    "paths": [
+      "before-ultra/inspection/DPCalibrationBench-front.png",
+      "before-ultra/inspection/DPCalibrationBench-rear.png",
+      "inspection/DPCalibrationBench-front.png",
+      "inspection/DPCalibrationBench-rear.png"
+    ],
+    "viewer": "inspection/index.html#DPCalibrationBench",
+    "measurements": {
+      "samples": 2892,
+      "parts": 12,
+      "dockSamples": 33648,
+      "stockSamples": 0,
+      "utilitySamples": 0
+    },
+    "source": "private editor LOD0",
+    "acceptance": "pending visual and gameplay review"
+  },
+  {
+    "id": "DPEtchingLine",
+    "baseline": 94296,
+    "triangles": 100720,
+    "count": 29,
+    "moving": true,
+    "operations": 0,
+    "compare": "Assembler",
+    "detail": "Carry boards through masked etch and rinse. Recover solution with stable surface detail.",
+    "paths": [
+      "before-ultra/inspection/DPEtchingLine-front.png",
+      "before-ultra/inspection/DPEtchingLine-rear.png",
+      "inspection/DPEtchingLine-front.png",
+      "inspection/DPEtchingLine-rear.png"
+    ],
+    "viewer": "inspection/index.html#DPEtchingLine",
+    "measurements": {
+      "samples": 2651,
+      "parts": 11,
+      "dockSamples": 35396,
+      "stockSamples": 0,
+      "utilitySamples": 0
+    },
+    "source": "private editor LOD0",
+    "acceptance": "pending visual and gameplay review"
+  },
+  {
+    "id": "DPElectrolyticRecoveryCell",
+    "baseline": 97414,
+    "triangles": 103846,
+    "count": 29,
+    "moving": true,
+    "operations": 0,
+    "compare": "Blender",
+    "detail": "Bus bars clear electrolyte. Lift cathodes on guides and show copper removal.",
+    "paths": [
+      "before-ultra/inspection/DPElectrolyticRecoveryCell-front.png",
+      "before-ultra/inspection/DPElectrolyticRecoveryCell-rear.png",
+      "inspection/DPElectrolyticRecoveryCell-front.png",
+      "inspection/DPElectrolyticRecoveryCell-rear.png"
+    ],
+    "viewer": "inspection/index.html#DPElectrolyticRecoveryCell",
+    "measurements": {
+      "samples": 2651,
+      "parts": 11,
+      "dockSamples": 35420,
+      "stockSamples": 0,
+      "utilitySamples": 0
+    },
+    "source": "private editor LOD0",
+    "acceptance": "pending visual and gameplay review"
+  },
+  {
+    "id": "DPAirCompressor",
+    "baseline": 99416,
+    "triangles": 116760,
+    "count": 23,
+    "moving": true,
+    "operations": 0,
+    "compare": "Fuel generator",
+    "detail": "Match intake, compressor drive, intercooling and moisture discharge to pressure.",
+    "paths": [
+      "before-ultra/inspection/DPAirCompressor-front.png",
+      "before-ultra/inspection/DPAirCompressor-rear.png",
+      "inspection/DPAirCompressor-front.png",
+      "inspection/DPAirCompressor-rear.png"
+    ],
+    "viewer": "inspection/index.html#DPAirCompressor",
+    "measurements": {
+      "samples": 1928,
+      "parts": 8,
+      "dockSamples": 36056,
+      "stockSamples": 0,
+      "utilitySamples": 0
+    },
+    "source": "private editor LOD0",
+    "acceptance": "pending visual and gameplay review"
+  },
+  {
+    "id": "DPAirCondenser",
+    "baseline": 102636,
+    "triangles": 109068,
+    "count": 18,
+    "moving": true,
+    "operations": 0,
+    "compare": "Water Extractor",
+    "detail": "Fan banks draw through finned tubes. Verify handed blades and condensate collection.",
+    "paths": [
+      "before-ultra/inspection/DPAirCondenser-front.png",
+      "before-ultra/inspection/DPAirCondenser-rear.png",
+      "inspection/DPAirCondenser-front.png",
+      "inspection/DPAirCondenser-rear.png"
+    ],
+    "viewer": "inspection/index.html#DPAirCondenser",
+    "measurements": {
+      "samples": 2169,
+      "parts": 9,
+      "dockSamples": 35420,
+      "stockSamples": 0,
+      "utilitySamples": 0
+    },
+    "source": "private editor LOD0",
+    "acceptance": "pending visual and gameplay review"
+  },
+  {
+    "id": "DPSurfaceCondenser",
+    "baseline": 106028,
+    "triangles": 131074,
+    "count": 26,
+    "moving": true,
+    "operations": 0,
+    "compare": "Refinery",
+    "detail": "Separate tube and shell circuits. Verify return headers and low condensate outlet.",
+    "paths": [
+      "before-ultra/inspection/DPSurfaceCondenser-front.png",
+      "before-ultra/inspection/DPSurfaceCondenser-rear.png",
+      "inspection/DPSurfaceCondenser-front.png",
+      "inspection/DPSurfaceCondenser-rear.png"
+    ],
+    "viewer": "inspection/index.html#DPSurfaceCondenser",
+    "measurements": {
+      "samples": 2651,
+      "parts": 11,
+      "dockSamples": 36050,
+      "stockSamples": 0,
+      "utilitySamples": 0
+    },
+    "source": "private editor LOD0",
+    "acceptance": "pending visual and gameplay review"
+  },
+  {
+    "id": "DPCoolingTower",
+    "baseline": 97804,
+    "triangles": 105560,
+    "count": 24,
+    "moving": true,
+    "operations": 0,
+    "compare": "Nuclear plant",
+    "detail": "Water distribution wets fill above basin. Check draft, drift, blowdown and fan clearance.",
+    "paths": [
+      "before-ultra/inspection/DPCoolingTower-front.png",
+      "before-ultra/inspection/DPCoolingTower-rear.png",
+      "inspection/DPCoolingTower-front.png",
+      "inspection/DPCoolingTower-rear.png"
+    ],
+    "viewer": "inspection/index.html#DPCoolingTower",
+    "measurements": {
+      "samples": 2892,
+      "parts": 12,
+      "dockSamples": 51322,
+      "stockSamples": 0,
+      "utilitySamples": 0
+    },
+    "source": "private editor LOD0",
+    "acceptance": "pending visual and gameplay review"
+  },
+  {
+    "id": "DPPressureSwingSeparator",
+    "baseline": 81604,
+    "triangles": 109310,
+    "count": 23,
+    "moving": true,
+    "operations": 0,
+    "compare": "Blender",
+    "detail": "Alternate bed pressurization, equalization and purge. No crossflow between gas outlets.",
+    "paths": [
+      "before-ultra/inspection/DPPressureSwingSeparator-front.png",
+      "before-ultra/inspection/DPPressureSwingSeparator-rear.png",
+      "inspection/DPPressureSwingSeparator-front.png",
+      "inspection/DPPressureSwingSeparator-rear.png"
+    ],
+    "viewer": "inspection/index.html#DPPressureSwingSeparator",
+    "measurements": {
+      "samples": 2651,
+      "parts": 11,
+      "dockSamples": 47710,
+      "stockSamples": 0,
+      "utilitySamples": 0
+    },
+    "source": "private editor LOD0",
+    "acceptance": "pending visual and gameplay review"
+  },
+  {
+    "id": "DPWorkshopBench",
+    "baseline": 74362,
+    "triangles": 79798,
+    "count": 26,
+    "moving": true,
+    "operations": 0,
+    "compare": "Assembler",
+    "detail": "Change fixtures for drawing, small instruments and packing. Show restrained stock.",
+    "paths": [
+      "before-ultra/inspection/DPWorkshopBench-front.png",
+      "before-ultra/inspection/DPWorkshopBench-rear.png",
+      "inspection/DPWorkshopBench-front.png",
+      "inspection/DPWorkshopBench-rear.png"
+    ],
+    "viewer": "inspection/index.html#DPWorkshopBench",
+    "measurements": {
+      "samples": 2651,
+      "parts": 11,
+      "dockSamples": 31256,
+      "stockSamples": 0,
+      "utilitySamples": 0
+    },
+    "source": "private editor LOD0",
+    "acceptance": "pending visual and gameplay review"
+  },
+  {
+    "id": "DPTransportWorkshop",
+    "baseline": 90996,
+    "triangles": 100940,
+    "count": 32,
+    "moving": true,
+    "operations": 0,
+    "compare": "Manufacturer",
+    "detail": "Chassis jig supports axle placement and frame lift. Show trailer-specific fixtures.",
+    "paths": [
+      "before-ultra/inspection/DPTransportWorkshop-front.png",
+      "before-ultra/inspection/DPTransportWorkshop-rear.png",
+      "inspection/DPTransportWorkshop-front.png",
+      "inspection/DPTransportWorkshop-rear.png"
+    ],
+    "viewer": "inspection/index.html#DPTransportWorkshop",
+    "measurements": {
+      "samples": 2651,
+      "parts": 11,
+      "dockSamples": 48434,
+      "stockSamples": 0,
+      "utilitySamples": 0
+    },
+    "source": "private editor LOD0",
+    "acceptance": "pending visual and gameplay review"
+  },
+  {
+    "id": "DPRailServiceDepot",
+    "baseline": 98974,
+    "triangles": 109702,
+    "count": 32,
+    "moving": true,
+    "operations": 0,
+    "compare": "Manufacturer",
+    "detail": "Wheelsets align in rail jigs. Check bogie seating and separate track-section handling.",
+    "paths": [
+      "before-ultra/inspection/DPRailServiceDepot-front.png",
+      "before-ultra/inspection/DPRailServiceDepot-rear.png",
+      "inspection/DPRailServiceDepot-front.png",
+      "inspection/DPRailServiceDepot-rear.png"
+    ],
+    "viewer": "inspection/index.html#DPRailServiceDepot",
+    "measurements": {
+      "samples": 2651,
+      "parts": 11,
+      "dockSamples": 52140,
+      "stockSamples": 0,
+      "utilitySamples": 0
+    },
+    "source": "private editor LOD0",
+    "acceptance": "pending visual and gameplay review"
+  },
+  {
+    "id": "FieldCrusher",
+    "baseline": 42160,
+    "triangles": 42160,
+    "count": 5,
+    "moving": true,
+    "operations": 0,
+    "compare": "Craft Bench",
+    "detail": "Keep the compact hand-fed silhouette. Check jaw direction, feed drop, pinch clearance and collection at the front.",
+    "paths": [
+      "before-ultra/inspection/FieldCrusher-front.png",
+      "before-ultra/inspection/FieldCrusher-rear.png",
+      "inspection/FieldCrusher-front.png",
+      "inspection/FieldCrusher-rear.png"
+    ],
+    "viewer": "inspection/index.html#FieldCrusher",
+    "measurements": {
+      "samples": 723,
+      "parts": 3,
+      "dockSamples": 0,
+      "stockSamples": 0,
+      "utilitySamples": 0
+    },
+    "source": "private editor LOD0",
+    "acceptance": "pending visual and gameplay review"
+  },
+  {
+    "id": "FieldFurnace",
+    "baseline": 44340,
+    "triangles": 44340,
+    "count": 4,
+    "moving": true,
+    "operations": 0,
+    "compare": "Craft Bench",
+    "detail": "Trace the pour from trunnion to receiver, including cut-off and return. Keep the side control and floor clear.",
+    "paths": [
+      "before-ultra/inspection/FieldFurnace-front.png",
+      "before-ultra/inspection/FieldFurnace-rear.png",
+      "inspection/FieldFurnace-front.png",
+      "inspection/FieldFurnace-rear.png"
+    ],
+    "viewer": "inspection/index.html#FieldFurnace",
+    "measurements": {
+      "samples": 482,
+      "parts": 2,
+      "dockSamples": 0,
+      "stockSamples": 0,
+      "utilitySamples": 0
+    },
+    "source": "private editor LOD0",
+    "acceptance": "pending visual and gameplay review"
+  },
+  {
+    "id": "FieldPress",
+    "baseline": 31252,
+    "triangles": 31252,
+    "count": 6,
+    "moving": true,
+    "operations": 0,
+    "compare": "Craft Bench",
+    "detail": "Follow one blank onto the lower die through compression and ejection. Check free access to the emergency stop.",
+    "paths": [
+      "before-ultra/inspection/FieldPress-front.png",
+      "before-ultra/inspection/FieldPress-rear.png",
+      "inspection/FieldPress-front.png",
+      "inspection/FieldPress-rear.png"
+    ],
+    "viewer": "inspection/index.html#FieldPress",
+    "measurements": {
+      "samples": 482,
+      "parts": 2,
+      "dockSamples": 0,
+      "stockSamples": 0,
+      "utilitySamples": 0
+    },
+    "source": "private editor LOD0",
+    "acceptance": "pending visual and gameplay review"
+  },
+  {
+    "id": "Native.WaterPump",
+    "baseline": 50996,
+    "triangles": 81932,
+    "count": 6,
+    "moving": true,
+    "operations": 0,
+    "compare": "Water Extractor",
+    "detail": "Check float immersion, intake rotation below the waterline and clearance to shore. Trace the outlet to the pressurized line and test deck access.",
+    "paths": [
+      "before-ultra/inspection/Native.WaterPump-front.png",
+      "before-ultra/inspection/Native.WaterPump-rear.png",
+      "inspection/Native.WaterPump-front.png",
+      "inspection/Native.WaterPump-rear.png"
+    ],
+    "viewer": "inspection/index.html#Native.WaterPump",
+    "measurements": {
+      "samples": 241,
+      "parts": 1,
+      "dockSamples": 0,
+      "stockSamples": 0,
+      "utilitySamples": 850956
+    },
+    "source": "private editor LOD0",
+    "acceptance": "pending visual and gameplay review"
+  },
+  {
+    "id": "Native.OilPump",
+    "baseline": 46776,
+    "triangles": 64812,
+    "count": 6,
+    "moving": true,
+    "operations": 0,
+    "compare": "Oil Extractor",
+    "detail": "Check the crosshead guides at both ends of stroke and the return line to the discharge. Verify node alignment at every yaw.",
+    "paths": [
+      "before-ultra/inspection/Native.OilPump-front.png",
+      "before-ultra/inspection/Native.OilPump-rear.png",
+      "inspection/Native.OilPump-front.png",
+      "inspection/Native.OilPump-rear.png"
+    ],
+    "viewer": "inspection/index.html#Native.OilPump",
+    "measurements": {
+      "samples": 241,
+      "parts": 1,
+      "dockSamples": 0,
+      "stockSamples": 0,
+      "utilitySamples": 493832
+    },
+    "source": "private editor LOD0",
+    "acceptance": "pending visual and gameplay review"
+  },
+  {
+    "id": "Native.FrackingSmasher",
+    "baseline": 41264,
+    "triangles": 90672,
+    "count": 3,
+    "moving": true,
+    "operations": 0,
+    "compare": "Resource Well Pressurizer",
+    "detail": "Check the ram inside the guide columns through full travel. Verify well activation, power changes and satellite state.",
+    "paths": [
+      "before-ultra/inspection/Native.FrackingSmasher-front.png",
+      "before-ultra/inspection/Native.FrackingSmasher-rear.png",
+      "inspection/Native.FrackingSmasher-front.png",
+      "inspection/Native.FrackingSmasher-rear.png"
+    ],
+    "viewer": "inspection/index.html#Native.FrackingSmasher",
+    "measurements": {
+      "samples": 241,
+      "parts": 1,
+      "dockSamples": 0,
+      "stockSamples": 0,
+      "utilitySamples": 662576
+    },
+    "source": "private editor LOD0",
+    "acceptance": "pending visual and gameplay review"
+  },
+  {
+    "id": "Native.FrackingExtractor",
+    "baseline": 25888,
+    "triangles": 29832,
+    "count": 6,
+    "moving": true,
+    "operations": 0,
+    "compare": "Resource Well Extractor",
+    "detail": "Observe the valve and linkage through opening and closing. Check the satellite seal, outlet, fluid identity and shutdown under pressure loss.",
+    "paths": [
+      "before-ultra/inspection/Native.FrackingExtractor-front.png",
+      "before-ultra/inspection/Native.FrackingExtractor-rear.png",
+      "inspection/Native.FrackingExtractor-front.png",
+      "inspection/Native.FrackingExtractor-rear.png"
+    ],
+    "viewer": "inspection/index.html#Native.FrackingExtractor",
+    "measurements": {
+      "samples": 241,
+      "parts": 1,
+      "dockSamples": 0,
+      "stockSamples": 0,
+      "utilitySamples": 196936
+    },
+    "source": "private editor LOD0",
+    "acceptance": "pending visual and gameplay review"
+  },
+  {
+    "id": "Native.GeneratorCoal",
+    "baseline": 49624,
+    "triangles": 87562,
+    "count": 8,
+    "moving": true,
+    "operations": 0,
+    "compare": "Coal-Powered Generator",
+    "detail": "Trace the grate and water feed to the steam drum, turbine and generator. Check the drive, stack, service access, belt and water starvation.",
+    "paths": [
+      "before-ultra/inspection/Native.GeneratorCoal-front.png",
+      "before-ultra/inspection/Native.GeneratorCoal-rear.png",
+      "inspection/Native.GeneratorCoal-front.png",
+      "inspection/Native.GeneratorCoal-rear.png"
+    ],
+    "viewer": "inspection/index.html#Native.GeneratorCoal",
+    "measurements": {
+      "samples": 241,
+      "parts": 1,
+      "dockSamples": 0,
+      "stockSamples": 0,
+      "utilitySamples": 543274
+    },
+    "source": "private editor LOD0",
+    "acceptance": "pending visual and gameplay review"
+  },
+  {
+    "id": "Native.GeneratorFuel",
+    "baseline": 56588,
+    "triangles": 92336,
+    "count": 6,
+    "moving": true,
+    "operations": 0,
+    "compare": "Fuel-Powered Generator",
+    "detail": "Follow the air path through compressor, combustion cans and exhaust. Check intake hub clearance and fuel starvation at the pipe.",
+    "paths": [
+      "before-ultra/inspection/Native.GeneratorFuel-front.png",
+      "before-ultra/inspection/Native.GeneratorFuel-rear.png",
+      "inspection/Native.GeneratorFuel-front.png",
+      "inspection/Native.GeneratorFuel-rear.png"
+    ],
+    "viewer": "inspection/index.html#Native.GeneratorFuel",
+    "measurements": {
+      "samples": 241,
+      "parts": 1,
+      "dockSamples": 0,
+      "stockSamples": 0,
+      "utilitySamples": 2251644
+    },
+    "source": "private editor LOD0",
+    "acceptance": "pending visual and gameplay review"
+  },
+  {
+    "id": "Native.GeneratorGeoThermal",
+    "baseline": 77000,
+    "triangles": 89512,
+    "count": 3,
+    "moving": true,
+    "operations": 0,
+    "compare": "Geothermal Generator",
+    "detail": "Follow the flash separator, turbine inlet and return. Check drive clearance, geyser alignment and native output variation.",
+    "paths": [
+      "before-ultra/inspection/Native.GeneratorGeoThermal-front.png",
+      "before-ultra/inspection/Native.GeneratorGeoThermal-rear.png",
+      "inspection/Native.GeneratorGeoThermal-front.png",
+      "inspection/Native.GeneratorGeoThermal-rear.png"
+    ],
+    "viewer": "inspection/index.html#Native.GeneratorGeoThermal",
+    "measurements": {
+      "samples": 241,
+      "parts": 1,
+      "dockSamples": 0,
+      "stockSamples": 0,
+      "utilitySamples": 3092616
+    },
+    "source": "private editor LOD0",
+    "acceptance": "pending visual and gameplay review"
+  },
+  {
+    "id": "Native.GeneratorNuclear",
+    "baseline": 91920,
+    "triangles": 185370,
+    "count": 10,
+    "moving": true,
+    "operations": 0,
+    "compare": "Nuclear Power Plant",
+    "detail": "Inspect containment, coolant circuit, turbine and travelling equipment along the full runway. Check fuel, water and waste backpressure independently.",
+    "paths": [
+      "before-ultra/inspection/Native.GeneratorNuclear-front.png",
+      "before-ultra/inspection/Native.GeneratorNuclear-rear.png",
+      "inspection/Native.GeneratorNuclear-front.png",
+      "inspection/Native.GeneratorNuclear-rear.png"
+    ],
+    "viewer": "inspection/index.html#Native.GeneratorNuclear",
+    "measurements": {
+      "samples": 241,
+      "parts": 1,
+      "dockSamples": 0,
+      "stockSamples": 0,
+      "utilitySamples": 1012114
+    },
+    "source": "private editor LOD0",
+    "acceptance": "pending visual and gameplay review"
+  },
+  {
+    "id": "Native.AlienPowerBuilding",
+    "baseline": 67512,
+    "triangles": 120188,
+    "count": 5,
+    "moving": true,
+    "operations": 0,
+    "compare": "Alien Power Augmenter",
+    "detail": "Check winding polarity, rotor clearance at each stator and the central core. Verify the booster input and native network bonus.",
+    "paths": [
+      "before-ultra/inspection/Native.AlienPowerBuilding-front.png",
+      "before-ultra/inspection/Native.AlienPowerBuilding-rear.png",
+      "inspection/Native.AlienPowerBuilding-front.png",
+      "inspection/Native.AlienPowerBuilding-rear.png"
+    ],
+    "viewer": "inspection/index.html#Native.AlienPowerBuilding",
+    "measurements": {
+      "samples": 241,
+      "parts": 1,
+      "dockSamples": 0,
+      "stockSamples": 0,
+      "utilitySamples": 2382256
+    },
+    "source": "private editor LOD0",
+    "acceptance": "pending visual and gameplay review"
+  },
+  {
+    "id": "FieldDrill",
+    "baseline": 73940,
+    "triangles": 73940,
+    "count": 3,
+    "moving": true,
+    "operations": 0,
+    "compare": "Miner Mk.1",
+    "detail": "Check auger rotation and plunge against the guide and ore cup. Test a valid node and retained orientation after reload.",
+    "paths": [
+      "before-ultra/inspection/FieldDrill-front.png",
+      "before-ultra/inspection/FieldDrill-rear.png",
+      "inspection/FieldDrill-front.png",
+      "inspection/FieldDrill-rear.png"
+    ],
+    "viewer": "inspection/index.html#FieldDrill",
+    "measurements": {
+      "samples": 241,
+      "parts": 1,
+      "dockSamples": 0,
+      "stockSamples": 0,
+      "utilitySamples": 0
+    },
+    "source": "private editor LOD0",
+    "acceptance": "pending visual and gameplay review"
+  },
+  {
+    "id": "GridDrill",
+    "baseline": 64992,
+    "triangles": 64992,
+    "count": 3,
+    "moving": true,
+    "operations": 0,
+    "compare": "Miner Mk.1",
+    "detail": "Check belt entry height against the output case, rotation on foundations and ore selection under shared power. Keep vanilla miners unchanged.",
+    "paths": [
+      "before-ultra/inspection/GridDrill-front.png",
+      "before-ultra/inspection/GridDrill-rear.png",
+      "inspection/GridDrill-front.png",
+      "inspection/GridDrill-rear.png"
+    ],
+    "viewer": "inspection/index.html#GridDrill",
+    "measurements": {
+      "samples": 241,
+      "parts": 1,
+      "dockSamples": 0,
+      "stockSamples": 0,
+      "utilitySamples": 0
+    },
+    "source": "private editor LOD0",
+    "acceptance": "pending visual and gameplay review"
+  },
+  {
+    "id": "SampleCrusher",
+    "baseline": 50904,
+    "triangles": 38056,
+    "count": 7,
+    "moving": true,
+    "operations": 0,
+    "compare": "Constructor",
+    "detail": "Feed through both compact belt mouths. Check jaw clearance and transfer alignment, seat reservation, throughput, loss of power and removal.",
+    "paths": [
+      "before-ultra/inspection/SampleCrusher-front.png",
+      "before-ultra/inspection/SampleCrusher-rear.png",
+      "inspection/SampleCrusher-front.png",
+      "inspection/SampleCrusher-rear.png"
+    ],
+    "viewer": "inspection/index.html#SampleCrusher",
+    "measurements": {
+      "samples": 723,
+      "parts": 3,
+      "dockSamples": 0,
+      "stockSamples": 0,
+      "utilitySamples": 0
+    },
+    "source": "private editor LOD0",
+    "acceptance": "pending visual and gameplay review"
+  },
+  {
+    "id": "Crucible",
+    "baseline": 53084,
+    "triangles": 40988,
+    "count": 6,
+    "moving": true,
+    "operations": 0,
+    "compare": "Smelter",
+    "detail": "Check inlet hood, crucible tip, receiver and product removal together. Keep the belt bridge clear of the trunnion and powered seat.",
+    "paths": [
+      "before-ultra/inspection/Crucible-front.png",
+      "before-ultra/inspection/Crucible-rear.png",
+      "inspection/Crucible-front.png",
+      "inspection/Crucible-rear.png"
+    ],
+    "viewer": "inspection/index.html#Crucible",
+    "measurements": {
+      "samples": 482,
+      "parts": 2,
+      "dockSamples": 0,
+      "stockSamples": 0,
+      "utilitySamples": 0
+    },
+    "source": "private editor LOD0",
+    "acceptance": "pending visual and gameplay review"
+  },
+  {
+    "id": "Press",
+    "baseline": 39996,
+    "triangles": 27596,
+    "count": 8,
+    "moving": true,
+    "operations": 0,
+    "compare": "Constructor",
+    "detail": "Check transfer tray height, tool downstroke, release and exit. Inspect the seat latch, power loss and dismantle refund.",
+    "paths": [
+      "before-ultra/inspection/Press-front.png",
+      "before-ultra/inspection/Press-rear.png",
+      "inspection/Press-front.png",
+      "inspection/Press-rear.png"
+    ],
+    "viewer": "inspection/index.html#Press",
+    "measurements": {
+      "samples": 482,
+      "parts": 2,
+      "dockSamples": 0,
+      "stockSamples": 0,
+      "utilitySamples": 0
+    },
+    "source": "private editor LOD0",
+    "acceptance": "pending visual and gameplay review"
+  },
+  {
+    "id": "Stock.SmelterMk1",
+    "baseline": 93682,
+    "triangles": 96682,
+    "count": 28,
+    "moving": true,
+    "operations": 6,
+    "compare": "Smelter",
+    "detail": "Fan, draught path, tap, mould and pusher. Track the cooling front through the drop.",
+    "paths": [
+      "before-ultra/inspection/Stock.SmelterMk1-front.png",
+      "before-ultra/inspection/Stock.SmelterMk1-rear.png",
+      "inspection/Stock.SmelterMk1-front.png",
+      "inspection/Stock.SmelterMk1-rear.png"
+    ],
+    "viewer": "inspection/index.html#Stock.SmelterMk1",
+    "measurements": {
+      "samples": 12298,
+      "parts": 18,
+      "dockSamples": 0,
+      "stockSamples": 8676,
+      "utilitySamples": 0
+    },
+    "source": "private editor LOD0",
+    "acceptance": "pending visual and gameplay review"
+  },
+  {
+    "id": "Stock.ConstructorMk1",
+    "baseline": 151032,
+    "triangles": 151032,
+    "count": 96,
+    "moving": true,
+    "operations": 48,
+    "compare": "Constructor",
+    "detail": "Counter-rotating rolls bite at stock speed. Screw-downs stay seated and scale separates.",
+    "paths": [
+      "before-ultra/inspection/Stock.ConstructorMk1-front.png",
+      "before-ultra/inspection/Stock.ConstructorMk1-rear.png",
+      "inspection/Stock.ConstructorMk1-front.png",
+      "inspection/Stock.ConstructorMk1-rear.png"
+    ],
+    "viewer": "inspection/index.html#Stock.ConstructorMk1",
+    "measurements": {
+      "samples": 93345,
+      "parts": 85,
+      "dockSamples": 0,
+      "stockSamples": 126284,
+      "utilitySamples": 0
+    },
+    "source": "private editor LOD0",
+    "acceptance": "pending visual and gameplay review"
+  },
+  {
+    "id": "Stock.AssemblerMk1",
+    "baseline": 104439,
+    "triangles": 107730,
+    "count": 57,
+    "moving": true,
+    "operations": 66,
+    "compare": "Assembler",
+    "detail": "Clamp before cutting or joining. Follow spindle, heading platen and swarf through release.",
+    "paths": [
+      "before-ultra/inspection/Stock.AssemblerMk1-front.png",
+      "before-ultra/inspection/Stock.AssemblerMk1-rear.png",
+      "inspection/Stock.AssemblerMk1-front.png",
+      "inspection/Stock.AssemblerMk1-rear.png"
+    ],
+    "viewer": "inspection/index.html#Stock.AssemblerMk1",
+    "measurements": {
+      "samples": 52437,
+      "parts": 43,
+      "dockSamples": 0,
+      "stockSamples": 93508,
+      "utilitySamples": 0
+    },
+    "source": "private editor LOD0",
+    "acceptance": "pending visual and gameplay review"
+  },
+  {
+    "id": "Stock.ManufacturerMk1",
+    "baseline": 141814,
+    "triangles": 151328,
+    "count": 52,
+    "moving": true,
+    "operations": 37,
+    "compare": "Manufacturer",
+    "detail": "All four feeders index into a supported jig. Check end stops and tool withdrawal.",
+    "paths": [
+      "before-ultra/inspection/Stock.ManufacturerMk1-front.png",
+      "before-ultra/inspection/Stock.ManufacturerMk1-rear.png",
+      "inspection/Stock.ManufacturerMk1-front.png",
+      "inspection/Stock.ManufacturerMk1-rear.png"
+    ],
+    "viewer": "inspection/index.html#Stock.ManufacturerMk1",
+    "measurements": {
+      "samples": 30425,
+      "parts": 35,
+      "dockSamples": 44604,
+      "stockSamples": 107004,
+      "utilitySamples": 0
+    },
+    "source": "private editor LOD0",
+    "acceptance": "pending visual and gameplay review"
+  },
+  {
+    "id": "Stock.FoundryMk1",
+    "baseline": 189786,
+    "triangles": 201800,
+    "count": 48,
+    "moving": true,
+    "operations": 16,
+    "compare": "Foundry",
+    "detail": "Ladle trunnions, actuator pins, pour arc and slag separation stay connected.",
+    "paths": [
+      "before-ultra/inspection/Stock.FoundryMk1-front.png",
+      "before-ultra/inspection/Stock.FoundryMk1-rear.png",
+      "inspection/Stock.FoundryMk1-front.png",
+      "inspection/Stock.FoundryMk1-rear.png"
+    ],
+    "viewer": "inspection/index.html#Stock.FoundryMk1",
+    "measurements": {
+      "samples": 63554,
+      "parts": 34,
+      "dockSamples": 51480,
+      "stockSamples": 107968,
+      "utilitySamples": 0
+    },
+    "source": "private editor LOD0",
+    "acceptance": "pending visual and gameplay review"
+  },
+  {
+    "id": "Stock.Blender",
+    "baseline": 150991,
+    "triangles": 171717,
+    "count": 27,
+    "moving": true,
+    "operations": 17,
+    "compare": "Blender",
+    "detail": "Agitator passes a sealed bearing. Check jacket, sight glass and simultaneous streams.",
+    "paths": [
+      "before-ultra/inspection/Stock.Blender-front.png",
+      "before-ultra/inspection/Stock.Blender-rear.png",
+      "inspection/Stock.Blender-front.png",
+      "inspection/Stock.Blender-rear.png"
+    ],
+    "viewer": "inspection/index.html#Stock.Blender",
+    "measurements": {
+      "samples": 3377,
+      "parts": 7,
+      "dockSamples": 75360,
+      "stockSamples": 20485,
+      "utilitySamples": 0
+    },
+    "source": "private editor LOD0",
+    "acceptance": "pending visual and gameplay review"
+  },
+  {
+    "id": "Stock.Packager",
+    "baseline": 91749,
+    "triangles": 101261,
+    "count": 21,
+    "moving": true,
+    "operations": 24,
+    "compare": "Packager",
+    "detail": "Nozzle seats before transfer. Reverse the fill sequence for unpacking and return empties.",
+    "paths": [
+      "before-ultra/inspection/Stock.Packager-front.png",
+      "before-ultra/inspection/Stock.Packager-rear.png",
+      "inspection/Stock.Packager-front.png",
+      "inspection/Stock.Packager-rear.png"
+    ],
+    "viewer": "inspection/index.html#Stock.Packager",
+    "measurements": {
+      "samples": 2417,
+      "parts": 7,
+      "dockSamples": 44598,
+      "stockSamples": 28920,
+      "utilitySamples": 0
+    },
+    "source": "private editor LOD0",
+    "acceptance": "pending visual and gameplay review"
+  },
+  {
+    "id": "Stock.HadronCollider",
+    "baseline": 260646,
+    "triangles": 287858,
+    "count": 25,
+    "moving": true,
+    "operations": 12,
+    "compare": "Particle Accelerator",
+    "detail": "Ring segments and feed isolation align. Link field pulses to actual process and load.",
+    "paths": [
+      "before-ultra/inspection/Stock.HadronCollider-front.png",
+      "before-ultra/inspection/Stock.HadronCollider-rear.png",
+      "inspection/Stock.HadronCollider-front.png",
+      "inspection/Stock.HadronCollider-rear.png"
+    ],
+    "viewer": "inspection/index.html#Stock.HadronCollider",
+    "measurements": {
+      "samples": 10877,
+      "parts": 11,
+      "dockSamples": 82916,
+      "stockSamples": 26028,
+      "utilitySamples": 0
+    },
+    "source": "private editor LOD0",
+    "acceptance": "pending visual and gameplay review"
+  },
+  {
+    "id": "Stock.Converter",
+    "baseline": 205151,
+    "triangles": 219387,
+    "count": 27,
+    "moving": true,
+    "operations": 25,
+    "compare": "Converter",
+    "detail": "Separate feed and collection stages. Zero-feed gas mode must not invent solid stock.",
+    "paths": [
+      "before-ultra/inspection/Stock.Converter-front.png",
+      "before-ultra/inspection/Stock.Converter-rear.png",
+      "inspection/Stock.Converter-front.png",
+      "inspection/Stock.Converter-rear.png"
+    ],
+    "viewer": "inspection/index.html#Stock.Converter",
+    "measurements": {
+      "samples": 8192,
+      "parts": 12,
+      "dockSamples": 63066,
+      "stockSamples": 60250,
+      "utilitySamples": 0
+    },
+    "source": "private editor LOD0",
+    "acceptance": "pending visual and gameplay review"
+  },
+  {
+    "id": "Stock.QuantumEncoder",
+    "baseline": 185772,
+    "triangles": 199346,
+    "count": 38,
+    "moving": true,
+    "operations": 6,
+    "compare": "Quantum Encoder",
+    "detail": "Register layer stages and chamber shutters. Synchronize gas return with release.",
+    "paths": [
+      "before-ultra/inspection/Stock.QuantumEncoder-front.png",
+      "before-ultra/inspection/Stock.QuantumEncoder-rear.png",
+      "inspection/Stock.QuantumEncoder-front.png",
+      "inspection/Stock.QuantumEncoder-rear.png"
+    ],
+    "viewer": "inspection/index.html#Stock.QuantumEncoder",
+    "measurements": {
+      "samples": 15890,
+      "parts": 18,
+      "dockSamples": 61264,
+      "stockSamples": 23136,
+      "utilitySamples": 0
+    },
+    "source": "private editor LOD0",
+    "acceptance": "pending visual and gameplay review"
+  },
+  {
+    "id": "Stock.OilRefinery",
+    "baseline": 95314,
+    "triangles": 121414,
+    "count": 27,
+    "moving": true,
+    "operations": 34,
+    "compare": "Refinery",
+    "detail": "Quench and dewater slag. In refinery mode make two side pipes and solid residue legible.",
+    "paths": [
+      "before-ultra/inspection/Stock.OilRefinery-front.png",
+      "before-ultra/inspection/Stock.OilRefinery-rear.png",
+      "inspection/Stock.OilRefinery-front.png",
+      "inspection/Stock.OilRefinery-rear.png"
+    ],
+    "viewer": "inspection/index.html#Stock.OilRefinery",
+    "measurements": {
+      "samples": 2892,
+      "parts": 12,
+      "dockSamples": 49126,
+      "stockSamples": 81940,
+      "utilitySamples": 0
+    },
+    "source": "private editor LOD0",
+    "acceptance": "pending visual and gameplay review"
+  }
+]
