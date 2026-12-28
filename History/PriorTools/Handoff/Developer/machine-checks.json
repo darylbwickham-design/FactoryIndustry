@@ -1,0 +1,390 @@
+{
+  "Breaker": [
+    "Constructor",
+    "Opposed jaw bearings, eccentric drive and guarded pinch gap. Fines fall to their own discharge."
+  ],
+  "Hearth": [
+    "Smelter",
+    "Fan, draught path, tap, mould and pusher. Track the cooling front through the drop."
+  ],
+  "Rollstand": [
+    "Constructor",
+    "Counter-rotating rolls bite at stock speed. Screw-downs stay seated and scale separates."
+  ],
+  "Toolbench": [
+    "Assembler",
+    "Clamp before cutting or joining. Follow spindle, heading platen and swarf through release."
+  ],
+  "Fittingtable": [
+    "Manufacturer",
+    "All four feeders index into a supported jig. Check end stops and tool withdrawal."
+  ],
+  "Shaker": [
+    "Foundry",
+    "Sprung screen and balanced eccentric. Three fractions stay on distinct chutes."
+  ],
+  "Alloypot": [
+    "Foundry",
+    "Ladle trunnions, actuator pins, pour arc and slag separation stay connected."
+  ],
+  "Kiln": [
+    "Refinery",
+    "Inclined shell rides rollers. Ring gear meshes, end seals clear and exhaust stays stationary."
+  ],
+  "Gantry": [
+    "Manufacturer",
+    "Trolley rails carry the hook. Hoist cable stays taut through lift, land and return."
+  ],
+  "Melttower": [
+    "Foundry",
+    "Skip bucket remains guided. Furnace throat, induction coils and molten tap agree."
+  ],
+  "Castingwheel": [
+    "Foundry",
+    "Moulds travel with the wheel. Match cooling, extraction and billet cutting to feed."
+  ],
+  "Still": [
+    "Refinery",
+    "Reboiler, condenser and residue collector form a readable circuit with supported returns."
+  ],
+  "Mixer": [
+    "Blender",
+    "Baffles clear the paddles. Gate opens after blending and multiple streams stay distinct."
+  ],
+  "Cleanbench": [
+    "Assembler",
+    "Locate the board, retract probes and verify fine tool travel behind glass."
+  ],
+  "Wetassembly": [
+    "Manufacturer",
+    "Follow every ram to the platen under load. Validate fluid lines and die clearance."
+  ],
+  "Washdeck": [
+    "Blender",
+    "Sprays hit the moving screen. Track runoff and independent recovered solids."
+  ],
+  "Cylindermill": [
+    "Constructor",
+    "Web speed matches nip speed and take-up. Inspect sheet length around loop boundaries."
+  ],
+  "Settler": [
+    "Refinery",
+    "Liquid interface and draw heights make sense. Block each outlet separately."
+  ],
+  "Preheater": [
+    "Refinery",
+    "Trace oil and heating paths across exchanger headers without mixing or unsupported runs."
+  ],
+  "Fractionator": [
+    "Refinery",
+    "Show staged separation, overhead reflux and distinct high and low draws."
+  ],
+  "Reactor": [
+    "Blender",
+    "Agitator passes a sealed bearing. Check jacket, sight glass and simultaneous streams."
+  ],
+  "Filler": [
+    "Packager",
+    "Nozzle seats before transfer. Reverse the fill sequence for unpacking and return empties."
+  ],
+  "OilMill": [
+    "Constructor",
+    "Coolant follows the cutter at contact. Show chip removal and separate spent-fluid drain."
+  ],
+  "Accelerator": [
+    "Particle Accelerator",
+    "Ring segments and feed isolation align. Link field pulses to actual process and load."
+  ],
+  "Transmuter": [
+    "Converter",
+    "Separate feed and collection stages. Zero-feed gas mode must not invent solid stock."
+  ],
+  "Imprinter": [
+    "Quantum Encoder",
+    "Register layer stages and chamber shutters. Synchronize gas return with release."
+  ],
+  "MineHead": [
+    "Miner Mk.2",
+    "Guided head, tool feed and flushing follow seam contact. Check both discharge belts."
+  ],
+  "Boiler": [
+    "Coal generator",
+    "Trace drum, risers, headers, draft and ash handling. Reach controls from the deck."
+  ],
+  "SteamTurbine": [
+    "Fuel generator",
+    "Shaft line, bearings and governor follow real steam work. Stop on blocked return."
+  ],
+  "Ropeway": [
+    "Manufacturer",
+    "Sheave alignment, cable sag and skip docking at both ends. Test loss of the paired terminal."
+  ],
+  "DPMechanicalAssembler": [
+    "Manufacturer",
+    "Index stations across five feeds. Test flexible stock forming and tool clearance."
+  ],
+  "DPBlastFurnace": [
+    "Foundry",
+    "Charging throat, blast ring, taps and downcomer show distinct iron, slag and gas paths."
+  ],
+  "DPSteelConverter": [
+    "Foundry",
+    "Retract oxygen lance before vessel tilt. Check trunnions, hood and slag spout."
+  ],
+  "DPForgingHammer": [
+    "Constructor",
+    "Hammer slides in guides, strikes seated stock and clears the next feed."
+  ],
+  "DPWheelLathe": [
+    "Constructor",
+    "Concentric chuck and wheel restraint. Tool follows tread then flange without clipping."
+  ],
+  "DPMatteSmelter": [
+    "Foundry",
+    "Separate matte and slag taps under a captured offgas hood. Check heat gradients."
+  ],
+  "DPCopperConverter": [
+    "Foundry",
+    "Blowing position, tuyere connections and tipping linkage stay mechanically credible."
+  ],
+  "DPContinuousCaster": [
+    "Foundry",
+    "Supported strand, cooling rollers, trim return and synchronized cut distinguish billet line."
+  ],
+  "DPLimeSlaker": [
+    "Blender",
+    "Meter water into enclosed paddles. Check seals, vapor capture and hydrated discharge."
+  ],
+  "DPClinkerCooler": [
+    "Foundry",
+    "Grate advances hot clinker above a forced-air plenum. Heat decays along travel."
+  ],
+  "DPCementMill": [
+    "Constructor",
+    "Drive and support the rotating mill on trunnions. Contain dust at classifier and discharge."
+  ],
+  "DPPrecastBed": [
+    "Manufacturer",
+    "Reinforcement locates before pour. Mould walls unlock and eject cured panels cleanly."
+  ],
+  "DPSlagGranulator": [
+    "Refinery",
+    "Quench and dewater slag. In refinery mode make two side pipes and solid residue legible."
+  ],
+  "DPTunnelKiln": [
+    "Foundry",
+    "Kiln cars roll through seals and distinct heating zones. Doors clear the tallest load."
+  ],
+  "DPGlassFurnace": [
+    "Foundry",
+    "Charge and cullet meet a refractory tank. Continuous glass exits a supported forehearth."
+  ],
+  "DPFloatBath": [
+    "Blender",
+    "Control ribbon width on the bath. Edge guides and lift-out rollers avoid stretching."
+  ],
+  "DPAnnealingLehr": [
+    "Constructor",
+    "Zoned cool-down and driven rollers match ribbon speed through scoring and transfer."
+  ],
+  "DPFibreBushing": [
+    "Constructor",
+    "Molten tips, draw tension and winding speed agree. Test strand visibility at distance."
+  ],
+  "DPTimberSplitter": [
+    "Constructor",
+    "Hold irregular stock against splitting force. Keep timber, fibre and seed paths distinct."
+  ],
+  "DPPropagationNursery": [
+    "Blender",
+    "Irrigation reaches indexed trays. Harvest and seed return clear racks through the cycle."
+  ],
+  "DPPaperMill": [
+    "Constructor",
+    "Sheet forming and coating nip stay registered. Distinguish this wet end from Cylindermill."
+  ],
+  "DPFilterPress": [
+    "Manufacturer",
+    "Tie bars guide the plate pack. Release clamp before cake drop and keep filtrate clear."
+  ],
+  "DPSettlingTank": [
+    "Blender",
+    "Slow rake sweeps the basin. Separate overflow, skimming and bottom withdrawal."
+  ],
+  "DPCokeOvenBattery": [
+    "Foundry",
+    "Interlock oven doors and guided pusher. Route gas and tar away from hot discharge."
+  ],
+  "DPGasScrubber": [
+    "Refinery",
+    "Sprays wet packing above sump. Separate mist removal and slurry recirculation."
+  ],
+  "DPTarStill": [
+    "Refinery",
+    "Follow pitch to a heated draw and vapors to separate condensers with traceable valves."
+  ],
+  "DPRecoveryBoiler": [
+    "Coal generator",
+    "Track black liquor spray, recovery hearth and chemical discharge beside heat recovery."
+  ],
+  "DPProcessReactor": [
+    "Blender",
+    "Stage multiple sealed vessels. Verify valve order and distinct streams across all nine pipes."
+  ],
+  "DPAcidPlant": [
+    "Refinery",
+    "Link gas conversion, cooling and absorption stages. Check sealed ducting and acid drain."
+  ],
+  "DPSolventStill": [
+    "Refinery",
+    "Trace vapor recovery through condenser and receiver. Keep resin residue separate."
+  ],
+  "DPFibreGrader": [
+    "Constructor",
+    "Feed combs mesh without crossing. Show sorted lengths reaching separate outlets."
+  ],
+  "DPPulpDigester": [
+    "Refinery",
+    "Lock charge hatch before pressure rise. Synchronize blow valve and pulp discharge."
+  ],
+  "DPFeedHeater": [
+    "Refinery",
+    "Distinguish steam chest, concentrated feed and vapor separation. Check cartridge handling."
+  ],
+  "DPFractionatingColumn": [
+    "Refinery",
+    "Identify vacuum equipment, staged draws and all four fractions at the manifold."
+  ],
+  "DPRubberCalender": [
+    "Constructor",
+    "Check counter-rotation, sheet tension, thickness change and edge-trim return."
+  ],
+  "DPCoilWinder": [
+    "Constructor",
+    "Traverse guide follows spool buildup and reverses cleanly. Retain conductor tension."
+  ],
+  "DPPrecisionAssembler": [
+    "Manufacturer",
+    "Pick heads transfer components into indexed fixtures without crossing each other."
+  ],
+  "DPCalibrationBench": [
+    "Assembler",
+    "Probes seat before sweep. Show reference instrument, adjustment and release."
+  ],
+  "DPEtchingLine": [
+    "Assembler",
+    "Carry boards through masked etch and rinse. Recover solution with stable surface detail."
+  ],
+  "DPElectrolyticRecoveryCell": [
+    "Blender",
+    "Bus bars clear electrolyte. Lift cathodes on guides and show copper removal."
+  ],
+  "DPAirCompressor": [
+    "Fuel generator",
+    "Match intake, compressor drive, intercooling and moisture discharge to pressure."
+  ],
+  "DPAirCondenser": [
+    "Water Extractor",
+    "Fan banks draw through finned tubes. Verify handed blades and condensate collection."
+  ],
+  "DPSurfaceCondenser": [
+    "Refinery",
+    "Separate tube and shell circuits. Verify return headers and low condensate outlet."
+  ],
+  "DPCoolingTower": [
+    "Nuclear plant",
+    "Water distribution wets fill above basin. Check draft, drift, blowdown and fan clearance."
+  ],
+  "DPPressureSwingSeparator": [
+    "Blender",
+    "Alternate bed pressurization, equalization and purge. No crossflow between gas outlets."
+  ],
+  "DPWorkshopBench": [
+    "Assembler",
+    "Change fixtures for drawing, small instruments and packing. Show restrained stock."
+  ],
+  "DPTransportWorkshop": [
+    "Manufacturer",
+    "Chassis jig supports axle placement and frame lift. Show trailer-specific fixtures."
+  ],
+  "DPRailServiceDepot": [
+    "Manufacturer",
+    "Wheelsets align in rail jigs. Check bogie seating and separate track-section handling."
+  ],
+  "RidgeRotor": [
+    "Geothermal Generator",
+    "Sight along each twisted foil at grazing incidence. Follow the hub, cantilever arms and root fasteners through one revolution without a step in the highlight."
+  ],
+  "HighMast": [
+    "Geothermal Generator",
+    "Inspect the two rotor stages from the ladder. Check blade overlap, shaft runout, drive enclosure and safe access during a coast-down."
+  ],
+  "FieldCrusher": [
+    "Craft Bench",
+    "Keep the compact hand-fed silhouette. Check jaw direction, feed drop, pinch clearance and collection at the front."
+  ],
+  "FieldFurnace": [
+    "Craft Bench",
+    "Trace the pour from trunnion to receiver, including cut-off and return. Keep the side control and floor clear."
+  ],
+  "FieldPress": [
+    "Craft Bench",
+    "Follow one blank onto the lower die through compression and ejection. Check free access to the emergency stop."
+  ],
+  "FieldDrill": [
+    "Miner Mk.1",
+    "Check auger rotation and plunge against the guide and ore cup. Test a valid node and retained orientation after reload."
+  ],
+  "GridDrill": [
+    "Miner Mk.1",
+    "Check belt entry height against the output case, rotation on foundations and ore selection under shared power. Keep vanilla miners unchanged."
+  ],
+  "SampleCrusher": [
+    "Constructor",
+    "Feed through both compact belt mouths. Check jaw clearance and transfer alignment, seat reservation, throughput, loss of power and removal."
+  ],
+  "Crucible": [
+    "Smelter",
+    "Check inlet hood, crucible tip, receiver and product removal together. Keep the belt bridge clear of the trunnion and powered seat."
+  ],
+  "Press": [
+    "Constructor",
+    "Check transfer tray height, tool downstroke, release and exit. Inspect the seat latch, power loss and dismantle refund."
+  ],
+  "Native.WaterPump": [
+    "Water Extractor",
+    "Check float immersion, intake rotation below the waterline and clearance to shore. Trace the outlet to the pressurized line and test deck access."
+  ],
+  "Native.OilPump": [
+    "Oil Extractor",
+    "Check the crosshead guides at both ends of stroke and the return line to the discharge. Verify node alignment at every yaw."
+  ],
+  "Native.FrackingSmasher": [
+    "Resource Well Pressurizer",
+    "Check the ram inside the guide columns through full travel. Verify well activation, power changes and satellite state."
+  ],
+  "Native.FrackingExtractor": [
+    "Resource Well Extractor",
+    "Observe the valve and linkage through opening and closing. Check the satellite seal, outlet, fluid identity and shutdown under pressure loss."
+  ],
+  "Native.GeneratorCoal": [
+    "Coal-Powered Generator",
+    "Trace the grate and water feed to the steam drum, turbine and generator. Check the drive, stack, service access, belt and water starvation."
+  ],
+  "Native.GeneratorFuel": [
+    "Fuel-Powered Generator",
+    "Follow the air path through compressor, combustion cans and exhaust. Check intake hub clearance and fuel starvation at the pipe."
+  ],
+  "Native.GeneratorGeoThermal": [
+    "Geothermal Generator",
+    "Follow the flash separator, turbine inlet and return. Check drive clearance, geyser alignment and native output variation."
+  ],
+  "Native.GeneratorNuclear": [
+    "Nuclear Power Plant",
+    "Inspect containment, coolant circuit, turbine and travelling equipment along the full runway. Check fuel, water and waste backpressure independently."
+  ],
+  "Native.AlienPowerBuilding": [
+    "Alien Power Augmenter",
+    "Check winding polarity, rotor clearance at each stator and the central core. Verify the booster input and native network bonus."
+  ]
+}
