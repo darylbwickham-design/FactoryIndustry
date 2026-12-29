@@ -67,7 +67,8 @@ private:
  void ReleaseDrill(bool Forget);
  void StopDrill();
  void SpinDrill();
- AFGResourceNode* SelectSeam(UClass* Kind,int32 Charge) const;
+ AFGResourceNode* SelectSeam(UClass* Kind,int32 Charge,bool NewSelection=false) const;
+ bool TryCompactSelection(TSubclassOf<UFGRecipe> Job);
  bool HasCharge() const;
  FTimerHandle ServiceHandle;
  FTimerHandle DrillTimer;
@@ -75,7 +76,7 @@ private:
  UPROPERTY() TObjectPtr<UStaticMeshComponent> Cartridge;
  TWeakObjectPtr<AFGResourceNode> OreNode;
  void RestoreCompactNode(ULevel* Level, UWorld* World);
- bool AttachNode(AFGResourceNode* Node);
+ bool AttachNode(AFGResourceNode* Node,TSubclassOf<UFGRecipe> Replacement=nullptr);
  bool bSingleItemCycle = false;
  double ScanAfter=0.;
  // The game does not save mIsOccupied on nodes. Remember the chosen seam
@@ -84,6 +85,8 @@ private:
  UPROPERTY(SaveGame, Replicated) bool HasSeam=false;
  UPROPERTY(SaveGame) TSubclassOf<UFGRecipe> BoreJob;
  UPROPERTY(SaveGame) int32 ChargeInDrill=0;
+ // Unfinished ore belongs to the original job, including across save/load.
+ UPROPERTY(SaveGame) TMap<TSubclassOf<UFGRecipe>,int32> ParkedOre;
  UPROPERTY(ReplicatedUsing=ApplyGrade) uint8 HeadGrade=0;
 };
 

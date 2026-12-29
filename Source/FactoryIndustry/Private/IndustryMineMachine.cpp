@@ -145,6 +145,8 @@ int32 AIndustryMineMachine::ReservedOre() const
 }
 FString AIndustryMineMachine::MineStatus() const
 {
+ if(IsCompact()&&HasAuthority()&&GetCurrentRecipe()&&GetCurrentRecipe()!=BoreJob)
+  return mOutputInventory&&!mOutputInventory->IsEmpty()?TEXT("Empty the output to change ore."):TEXT("Waiting for a matching ore node.");
  if(IsCompact()&&HasSeam&&!HeadGrade)return TEXT("Assigned ore node unavailable. Check the node or replace the drill.");
  if(IsCompact()&&!HeadGrade)return TEXT("Place the drill on an unlocked ore node.");
  if(!GetCurrentRecipe())return TEXT("Select the ore under the drill.");
@@ -210,23 +212,46 @@ void AIndustryMineMachine::JobChanged(TSubclassOf<UFGRecipe> Job)
 {
  if (!IsInGameThread() || !HasAuthority() || BoreJob == Job) return;
  if (IsCompact()){
-  // A recipe change must never transfer already extracted ore to another job.
-  if (!HasSeam && Job){
-   BoreJob = Job;
-   RestoreCompactNode(nullptr, GetWorld());
-  }
+  // Wait for the manufacturer to finish changing its inventory and filters.
+  ScanAfter=0.;
   return;
  }
  ReleaseDrill(true);
 }
 
-bool AIndustryMineMachine::AttachNode(AFGResourceNode* Node)
+bool AIndustryMineMachine::TryCompactSelection(TSubclassOf<UFGRecipe> Job)
+{
+ if(!Job||!mOutputInventory||!mOutputInventory->IsEmpty())return false;
+ const auto* Recipe=Job.GetDefaultObject();
+ const int32 Amount=IndustryMine::Debit(Recipe,true);
+ if(Amount<=0||!Recipe->GetProducts()[0].ItemClass)return false;
+ const double Now=GetWorld()->GetTimeSeconds();
+ if(Now<ScanAfter)return false;
+ ScanAfter=Now+1.25;
+ // Search within this drill's reach, without the old saved-location filter.
+ // An unavailable target leaves the old binding and all prepaid ore intact.
+ auto* Target=SelectSeam(Recipe->GetProducts()[0].ItemClass.Get(),ParkedOre.FindRef(Job)>0?0:Amount,true);
+ return AttachNode(Target,Job);
+}
+
+bool AIndustryMineMachine::AttachNode(AFGResourceNode* Node,TSubclassOf<UFGRecipe> Replacement)
 {
  if (!IsValid(Node)) return false;
- if (MachineFrame() != EIndustryFrame::FieldDrill){
+ const bool Same=Node==OreNode.Get();
+ if (!Same && MachineFrame() != EIndustryFrame::FieldDrill){
   if (Node->IsOccupied() || IndustryMine::HasStockExtractor(Node)) return false;
   Node->SetIsOccupied(true);
   if (!Node->IsOccupied()) return false;
+ }
+ if(Replacement){
+  // Only commit after the new node is secured. ServiceDrill runs on the
+  // authority game thread and HasCharge blocks the mismatched factory job.
+  if(!Same)ReleaseDrill(false);
+  const int32 Paid=FPlatformAtomics::InterlockedExchange(&ChargeInDrill,ParkedOre.FindRef(Replacement));
+  if(Paid>0&&BoreJob)ParkedOre.Add(BoreJob,Paid);
+  ParkedOre.Remove(Replacement);
+  BoreJob=Replacement;
+  ScanAfter=0.;
  }
  bSingleItemCycle = IsCompact() && BoreJob && IndustryMine::Debit(BoreJob->GetDefaultObject<UFGRecipe>(), true) == 1;
  OreNode = Node;
@@ -268,7 +293,7 @@ void AIndustryMineMachine::RestoreCompactNode(ULevel* Level, UWorld* World)
  }
 }
 
-AFGResourceNode* AIndustryMineMachine::SelectSeam(UClass* Kind,int32 Charge) const
+AFGResourceNode* AIndustryMineMachine::SelectSeam(UClass* Kind,int32 Charge,bool NewSelection) const
 {
  const FVector Here=GetActorLocation();
  AFGResourceNode* Best=nullptr;
@@ -277,10 +302,11 @@ AFGResourceNode* AIndustryMineMachine::SelectSeam(UClass* Kind,int32 Charge) con
   auto* N=*It;
   const double D=FVector::DistSquared(Here,N->GetActorLocation());
   if(IsCompact()&&!InCompactReach(Here,N->GetActorLocation(),MachineFrame()==EIndustryFrame::FieldDrill))continue;
-  if(D>Limit||N->GetResourceClass().Get()!=Kind||(!(MachineFrame()==EIndustryFrame::FieldDrill)&&N->IsOccupied())||
+  const bool Own=NewSelection&&N==OreNode.Get();
+  if(D>Limit||N->GetResourceClass().Get()!=Kind||(MachineFrame()!=EIndustryFrame::FieldDrill&&!Own&&N->IsOccupied())||
      !N->CanBecomeOccupied()||!N->CanPlaceResourceExtractor())continue;
-  if(HasSeam&&!N->GetActorLocation().Equals(SeamLocation,2.))continue;
-  if(!ReservedOre()&&!IndustryMine::Enough(N,Charge))continue;
+  if(!NewSelection&&HasSeam&&!N->GetActorLocation().Equals(SeamLocation,2.))continue;
+  if(Charge>0&&(NewSelection||!ReservedOre())&&!IndustryMine::Enough(N,Charge))continue;
   // When loading several heads, a waiting head must not steal the seam
   // of a saved neighbour whose first service timer has not fired yet.
   if((MachineFrame()==EIndustryFrame::FieldDrill)){Best=N;Limit=D;continue;}
@@ -288,7 +314,7 @@ AFGResourceNode* AIndustryMineMachine::SelectSeam(UClass* Kind,int32 Charge) con
   for(TActorIterator<AIndustryMineMachine> Other(GetWorld());Other;++Other){
    if(*Other==this||(Other->MachineFrame()==EIndustryFrame::FieldDrill)||Other->GetIsDismantled()||!Other->HasSeam)continue;
    if(Other->SeamLocation.Equals(N->GetActorLocation(),2.)&&
-      (!HasSeam||Other->BoundOreNode()==N||Other->GetName()<GetName())){Taken=true;break;}
+      (NewSelection||!HasSeam||Other->BoundOreNode()==N||Other->GetName()<GetName())){Taken=true;break;}
   }
   if(Taken||IndustryMine::HasStockExtractor(N))continue;
   if(!Best||D<Limit||N->GetName()<Best->GetName()){Best=N;Limit=D;}
@@ -300,11 +326,15 @@ void AIndustryMineMachine::ServiceDrill()
  if(!HasAuthority()||GetIsDismantled()||GetIsPendingDismantleRemoval())return;
  const auto Job = GetCurrentRecipe();
  if (IsCompact()){
+  if(Job!=BoreJob&&!TryCompactSelection(Job))return;
   if (!OreNode.IsValid()){
    if (HeadGrade) ReleaseDrill(false);
+   if(Job&&!HasSeam&&GetWorld()->GetTimeSeconds()>=ScanAfter){
+    ScanAfter=GetWorld()->GetTimeSeconds()+1.25;
+    RestoreCompactNode(nullptr,GetWorld());
+   }
    return;
   }
-  if (Job != BoreJob) return;
  }else if (Job != BoreJob){
   ReleaseDrill(true);
   BoreJob = Job;
