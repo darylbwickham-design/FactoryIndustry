@@ -30,6 +30,8 @@ struct FACTORYINDUSTRY_API FIndustryResolvedRecipe
 
 using FIndustryClassBindings = TMap<FName, UClass*>;
 
+// Deprecated compatibility symbol. Always empty. Providers own definitions.
+// Query UIndustryProviderRegistry::GetJobs after OnProfileReady for a world.
 FACTORYINDUSTRY_API TConstArrayView<FIndustryRecipeDefinition> GetIndustryRecipeDefinitions();
 FACTORYINDUSTRY_API bool ResolveIndustryRecipe(const FIndustryRecipeDefinition& Definition,
     const FIndustryClassBindings& Bindings, FIndustryResolvedRecipe& Resolved, FString& Error);

@@ -1,8 +1,8 @@
 'use strict';
-// Reads the currently compiled table only. Optional verification reads consumer declarations without changing them.
-const path=require('node:path'),fs=require('node:fs'),assert=require('node:assert/strict');
-const moduleDir=path.resolve(__dirname,'..');
-const snapshot=fs.readFileSync(path.join(moduleDir,'Source/FactoryIndustry/Private/IndustryRecipeValues.inl'),'utf8');
+// Optional recovery of a historical table supplied on stdin. No file writes.
+const fs=require('node:fs'),assert=require('node:assert/strict');
+assert(process.argv.length===3 && process.argv[2]==='--stdin','Supply a historical IndustryRecipeValues.inl on stdin with --stdin');
+const snapshot=fs.readFileSync(0,'utf8');
 const all=[],ids=new Set();
 function items(text){
     const rows=[...text.matchAll(/\{TEXT\("([^"]+)"\),(\d+)\}/g)].map(([,id,n])=>({id,amount:Number(n)}));
@@ -21,22 +21,4 @@ for(const row of snapshot.split(/\r?\n/)){
         manualMultiplier:0.5,producers});
 }
 assert.equal(all.length,838);
-if(process.argv.includes('--verify-consumer')){
-    const consumer=path.resolve(moduleDir,'../Overtime/Source/Highwater/Private');
-    const source=f=>fs.readFileSync(path.join(consumer,f),'utf8');
-    const targets=[...source('CampaignRecipeTargets.inl').matchAll(/Targets\.Add\(TEXT\("([^"]+)"\),GetMutableDefault<(\w+)>/g)];
-    const bindings=new Set([...source('CampaignRecipeBindings.inl').matchAll(/IndustryBindings\.Add\(TEXT\("([^"]+)"/g)].map(m=>m[1]));
-    assert.equal(targets.length,all.length);
-    assert.equal(new Set(targets.map(t=>t[2])).size,all.length);
-    assert.deepEqual(new Set(targets.map(t=>t[1])),ids);
-    for(const job of all){
-        for(const key of [...job.inputs.map(x=>x.id),...job.outputs.map(x=>x.id),...job.producers])
-            assert(bindings.has(key),key);
-    }
-    console.log(targets.length+' target identities and '+bindings.size+' declared bindings checked.');
-}
-const folder=path.join(moduleDir,'.qa');fs.mkdirSync(folder,{recursive:true});
-const file=path.join(folder,'legacy-recipe-handoff.json');
-fs.writeFileSync(file,JSON.stringify(all,null,2));
-assert.deepEqual(JSON.parse(fs.readFileSync(file)),all);
-console.log(all.length+' unique records exported to '+file);
+process.stdout.write(JSON.stringify(all)+'\n');

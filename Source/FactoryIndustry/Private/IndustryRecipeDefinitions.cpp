@@ -1,14 +1,11 @@
 #include "IndustryRecipeDefinitions.h"
 
-namespace
-{
-#include "IndustryRecipeValues.inl"
-}
-
 TConstArrayView<FIndustryRecipeDefinition> GetIndustryRecipeDefinitions()
 {
-    static const TArray<FIndustryRecipeDefinition> Definitions=BuildRecipeDefinitions();
-    return MakeArrayView(Definitions);
+    // Preserve the exported function for older binaries. A global view cannot
+    // safely select a provider or a world, even on a standalone client.
+    UE_LOG(LogTemp, Warning, TEXT("Factory Industry has no global recipe catalogue. Supply a provider profile and query GetJobs on its world registry."));
+    return {};
 }
 
 bool ResolveIndustryRecipe(const FIndustryRecipeDefinition& Definition, const FIndustryClassBindings& Bindings,

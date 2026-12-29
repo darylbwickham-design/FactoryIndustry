@@ -1,5 +1,6 @@
 #include "IndustryAuditCommandlet.h"
 #include "IndustryProviderRegistry.h"
+#include "IndustryRecipeDefinitions.h"
 #include "IndustryEquipment.h"
 #include "IndustryNativeRoles.h"
 #include "IndustryWorkshop.h"
@@ -48,6 +49,7 @@ int32 UIndustryAuditCommandlet::Main(const FString& Params)
     };
     Test(Registry->Prepare(Error) && Registry->GetEffectiveProfile().Vanilla &&
         Registry->GetPlacements().Num()==20 && Registry->GetJobs().IsEmpty(),TEXT("fresh native profile with no extra jobs"));
+    Test(GetIndustryRecipeDefinitions().Num()==0,TEXT("no global production recipe catalogue"));
     Test(!IndustryNative::ByDescriptor(TEXT("Desc_GeneratorBiomass_Automated_C")),TEXT("automated biomass retains its stock presentation and unlock"));
     Test(!IndustryNative::ByDescriptor(TEXT("Desc_GeneratorBiomass_C")),TEXT("HUB burners are excluded"));
     FIndustryProfileState BadSave=Registry->GetEffectiveProfile();
