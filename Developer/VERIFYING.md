@@ -17,9 +17,9 @@ MSVC checks the actual selection, attachment, release and charge methods using s
 
 [content.json](Verification/content.json) records 2,818 packages from [the reviewed source snapshot](https://github.com/darylbwickham-design/FactoryIndustry/tree/6ce25f073aac99a1e51ad7d7cf663bcdbbbc4201/Content). Its digest is SHA-256 over compact sorted JSON mapping each Content-relative path with forward slashes to the hex SHA-256 of its file. Source uses the same method with newlines normalized to LF. Update a fingerprint only after reviewing a deliberate change. Packaging checks the base, UV, process, frame and walkway manifests in that order. The newest record wins for a repeated name across stages. Duplicate names within a layer fail.
 
-The historical 466-assertion report and 2,738-package cook predate the final art. A later report described 791 assertions but the raw logs were discarded during cleanup. Neither qualifies this source. A new check for an empty global recipe list raises the editor minimum to 792. No current editor pass or packaged result is claimed.
+The historical 466-assertion report and 2,738-package cook predate the final art. A later report described 791 assertions but the raw logs were discarded during cleanup. Neither qualifies this source. The 0.4.5-dev release audit passed all 792 assertions, including the new check for an empty global recipe list. The editor reported zero errors and 73 warnings, including the expected legacy recipe warning. See the [GitHub release](https://github.com/darylbwickham-design/FactoryIndustry/releases/tag/v0.4.5-dev) for the package and checksums. The offline receipt describes only the checks run by the verify command.
 
-## Future handoff
+## Reproducing the handoff
 
 The tools require a single existing isolated project under .qa/Author with matching SML and FactoryParts already present. They cannot provision an SDK or install a game. Stage-check validates the project without writing by default. Explicit -Content or -Build synchronizes Industry inputs only. Authoring and compilation share that project, so run them sequentially. Never use a live installation. Keep offscreen editor jobs muted. An existing cook or archive is retained and blocks a duplicate.
 

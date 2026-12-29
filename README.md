@@ -8,15 +8,15 @@ Use [the provider guide](Developer/PROVIDERS.md) for the typed profile API, regi
 
 ## Check the current checkout
 
-Run `py -3 -B Tools/package-local.py verify` with Python 3 and Node.js. This checks content, authoring inputs, mappings, ports, access and motion without installing anything or writing a test workspace. Compare the output with [the offline receipt](Developer/Verification/offline.json). [Verification and packaging](Developer/VERIFYING.md) explains the limits of these checks and the remaining editor and runtime tests.
+Run `py -3 -B Tools/package-local.py verify` with Python 3 and Node.js. This checks content, authoring inputs, mappings, ports, access and motion without installing anything or writing a test workspace. Compare the output with [the offline receipt](Developer/Verification/offline.json). [Verification and packaging](Developer/VERIFYING.md) explains the limits of these checks and the remaining runtime tests.
 
 ## Using the development branch
 
-Start with the [public wiki](https://github.com/darylbwickham-design/FactoryIndustry/wiki), [API 1.1 reference](https://github.com/darylbwickham-design/FactoryIndustry/wiki/Reference) and [setup walkthrough](https://github.com/darylbwickham-design/FactoryIndustry/wiki/Setup). The [plugin descriptor](FactoryIndustry.uplugin) gives the dependency ranges. Use this branch with a matching SDK and FactoryParts. This repository is source and uncooked content. It is not a packaged mod.
+Start with the [public wiki](https://github.com/darylbwickham-design/FactoryIndustry/wiki), [API 1.1 reference](https://github.com/darylbwickham-design/FactoryIndustry/wiki/Reference) and [setup walkthrough](https://github.com/darylbwickham-design/FactoryIndustry/wiki/Setup). The [plugin descriptor](FactoryIndustry.uplugin) gives the dependency ranges. Use this branch with a matching SDK and FactoryParts. For the packaged Windows Steam build, use [the 0.4.5-dev release](https://github.com/darylbwickham-design/FactoryIndustry/releases/tag/v0.4.5-dev). The source archives contain uncooked content. Keep pinned campaign distributions together and back up existing worlds before testing.
 
 - [Public headers](Source/FactoryIndustry/Public) and [provider implementation](Source/FactoryIndustry/Private/IndustryProviderRegistry.cpp)
 - [Settings schema](Developer/industry-settings.schema.json), [sample patch](Developer/Example.Profile.Mill.json) and [motion presets](Developer/motion-presets.json)
 - [Restore editable assets and verify the layout](Developer/AUTHORING.md)
 - [Industry editor audit](Source/FactoryIndustry/Private/IndustryAuditCommandlet.cpp)
 
-The development editor recorded 791 passing assertions. The access pass joined 62 of 73 paired galleries and preserved all 273 walkway snap positions. These are editor and offline results. In-game placement, traversal, recipes, customization, save compatibility, multiplayer, performance and visual parity still need qualification. Back up worlds and use disposable saves for testing.
+The 0.4.5-dev editor audit passed 792 assertions, including the check for an empty global recipe list. The access pass joined 62 of 73 paired galleries and preserved all 273 walkway snap positions. These are editor and offline results. In-game placement, traversal, recipes, customization, save compatibility, multiplayer, performance and visual parity still need qualification. Back up worlds and use disposable saves for testing.

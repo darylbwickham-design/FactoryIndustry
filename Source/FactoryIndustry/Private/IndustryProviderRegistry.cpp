@@ -148,10 +148,10 @@ TArray<FIndustryEquipment> UIndustryProviderRegistry::ListEquipment() const
         int32 L,W,H,MW,In,Out,PipeIn,PipeOut;
         bool Boost;
         float Rate;
-    } Specs[] = {
+    } EquipmentSpecs[] = {
 #include "IndustryEquipmentValues.inl"
     };
-    for (const auto& Spec : Specs) FindEquipment(Spec.Key,Result.AddDefaulted_GetRef());
+    for (const auto& Spec : EquipmentSpecs) FindEquipment(Spec.Key,Result.AddDefaulted_GetRef());
     for (const auto& Role : IndustryNative::Roles)
         if (!FindIndustryEquipment(Role.Key)) FindEquipment(Role.Key,Result.AddDefaulted_GetRef());
     return Result;
