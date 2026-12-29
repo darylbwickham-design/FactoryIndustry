@@ -9,7 +9,8 @@ import unreal as u
 base = Path(__file__).resolve().parents[3]
 project = Path(u.Paths.convert_relative_path_to_full(u.Paths.project_dir())).resolve()
 work = base / "IndustryGrid/ModelQA"
-assert project == (base.parent / "tmp/FitSDK").resolve()
+if project != (Path(__file__).resolve().parents[1] / ".qa/Author").resolve():
+    raise RuntimeError("Existing isolated Industry authoring project required")
 library = u.EditorAssetLibrary
 editor = u.get_editor_subsystem(u.StaticMeshEditorSubsystem) or u.get_default_object(u.StaticMeshEditorSubsystem)
 

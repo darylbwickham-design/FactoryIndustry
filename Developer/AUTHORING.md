@@ -2,6 +2,8 @@
 
 For normal plugin development, use the checked-in Source and Content trees directly. The [API wiki](https://github.com/darylbwickham-design/FactoryIndustry/wiki) covers consumers. Restoring authoring inputs is only necessary to work on the machinery itself.
 
+For routine verification use [the offline checks](VERIFYING.md). The optional reconstruction below expands the compressed source and duplicates content. Skip it for audits.
+
 ## Reconstruct a disposable workspace
 
 Use a short checkout path. Install Python 3.12 and Node.js 24. Run these PowerShell commands in the repository root with room for a few GB. Choose a destination that does not exist.
@@ -13,11 +15,10 @@ node Tools/generate_equipment.cjs
 node Tools/grid_layout.cjs full
 node Tools/process-tracks.cjs --write
 node Tools/process-tracks.cjs
-node Tools/export-handoff.cjs
-node Tools/audit-motion.cjs
+node Tools/audit-motion.cjs --check-only
 ```
 
-The first command verifies each decompressed CAD input against [GridSources.json](Authoring/GridSources.json). It writes only to the new workspace. The three generator commands rewrite files there. Compare Source and Tools/grid_layout.json to the checkout after all three steps. Ignore only platform newline differences. The test snapshot reproduced the 83 equipment classes, 80 grid assemblies, 229 belt positions and 140 pipe positions. The motion audit checked 1,129 moving parts and 359,332 packed samples. The optional legacy export produces 838 inert records. It does not activate them.
+The first command verifies each decompressed CAD input against [GridSources.json](Authoring/GridSources.json). It writes only to the new workspace. The three generator commands rewrite files there. Compare Source and Tools/grid_layout.json to the checkout after all three steps. Ignore only platform newline differences. The test snapshot reproduced the 83 equipment classes, 80 grid assemblies, 229 belt positions and 140 pipe positions. The motion audit checked 1,129 moving parts and 359,332 packed samples.
 
 ## What is preserved
 
@@ -31,4 +32,4 @@ The first command verifies each decompressed CAD input against [GridSources.json
 
 The command sequence verifies authoring inputs, code and layout. It does not recreate a full Unreal project, reimport meshes or guarantee byte-identical editor serialization. Editor-only inspection, historical comparison, import, release checks and packaging tools depend on additional local inputs. These include a matching licensed game SDK, FactoryParts sources and content, and intermediate editor readbacks. Those are intentionally excluded. The earliest module source and packages remain at [the preceding public revision](https://github.com/darylbwickham-design/FactoryIndustry/tree/e1c4efdef7e553e6f89fd206f4b3a7b5d82966a2). The isolated reconstruction is not a replacement for the wider historical authoring environment.
 
-Keep import and acceptance scripts away from a live installation. Several authoring scripts write output and enforce exact stage paths. The old cross-module recipe generator is retired. The optional verification against a separate consumer requires its sources. Use the standalone export command above for this repository. Runtime review instrumentation belongs outside Source.
+Keep import and acceptance scripts away from a live installation. Several authoring scripts write output and enforce exact stage paths. The old cross-module recipe generator is retired. Historical campaign definitions can be recovered from the [previous development snapshot](https://github.com/darylbwickham-design/FactoryIndustry/blob/6ce25f073aac99a1e51ad7d7cf663bcdbbbc4201/Source/FactoryIndustry/Private/IndustryRecipeValues.inl). The migration reader accepts that file on standard input with `node Tools/export-handoff.cjs --stdin` and sends JSON to standard output. Runtime review instrumentation belongs outside Source.

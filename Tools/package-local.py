@@ -5,17 +5,14 @@ import hashlib
 import json
 import os
 import re
-import shutil
 import subprocess
 import sys
-import time
 import zipfile
 
 name = 'FactoryIndustry'
 module = Path(__file__).resolve().parents[1]
-root = module.parents[1]
 qa = module / '.qa'
-sdk = qa / 'SDK'
+sdk = qa / 'Author'
 owner = sdk / 'Mods' / name
 project = sdk / 'FactoryGame.uproject'
 descriptor = module / (name + '.uplugin')
@@ -63,12 +60,15 @@ def stamp():
     check("IndustryPrivateReview".encode("utf-16le") not in shipping.read_bytes(), "Refusing to package test code")
     check(batch(files(module / 'Source')) == batch(files(owner / 'Source')), 'Private source differs')
     check(digest(descriptor) == digest(owner / descriptor.name), 'Plugin descriptor differs')
+    newest = max(p.stat().st_mtime_ns for p in [*files(owner / 'Source').values(), owner / descriptor.name])
+    check(min(editor.stat().st_mtime_ns, shipping.stat().st_mtime_ns) >= newest, 'Rebuild after source sync')
     for f in ('check.log', 'ShippingCheck.log'):
         check('Result: Succeeded' in (sdk / f).read_text(errors='replace')[-1500:], 'Failed ' + f)
     return {'sources': batch(files(module / 'Source')), 'descriptor': digest(descriptor),
             'shipping': digest(shipping), 'editor': digest(editor)}
 
 def validate():
+    check((stage / 'build.json').is_file(), 'No build receipt for this project')
     check(read(stage / 'build.json') == stamp(), 'Rebuild and record both targets before packaging')
     desc = read(descriptor)
     check(desc['GameVersion'] == '>=588266 <588267', 'Unexpected game version')
@@ -77,31 +77,129 @@ def validate():
     check(desc['VersionName'].removesuffix('-dev') == desc['SemVersion'], 'Version mismatch')
     return desc['VersionName']
 
+# These are chronological authoring layers, not independent copies of each mesh.
+layers = (('asset-manifest', 183), ('Verification/uv-precision', 54),
+          ('process-assets', 333), ('frame-assets', 75), ('walk-assets', 73))
+
+def approved():
+    latest = {}
+    for layer, count in layers:
+        rows = read(module / 'Developer' / (layer + '.json'))
+        check(len(rows) == len({r['name'] for r in rows}) == count, 'Incomplete or duplicate layer ' + layer)
+        for row in rows:
+            check(re.fullmatch(r'\w+', row['name']) and re.fullmatch('[0-9a-f]{64}', row['asset']),
+                  'Malformed asset in ' + layer)
+            latest['Works/' + row['name'] + '.uasset'] = row['asset']
+    check(len(latest) == 543, 'Unexpected combined asset count')
+    return latest
+
+def fingerprint(values):
+    return digest(json.dumps(values, sort_keys=True, separators=(',', ':')).encode())
+
 def inputs():
-    content = {k: v for k, v in files(module / 'Content').items() if v.stem not in archive_only}
-    checked = read(module / 'Developer/asset-manifest.json') + read(module / 'Developer/Verification/uv-precision.json')
-    check(len(checked) == len({a['name'] for a in checked}) == 237, 'Unexpected Industry import count')
-    for item in checked:
-        asset = content['Works/' + item['name'] + '.uasset']
-        check(item['asset'] == digest(asset), 'Stale asset ' + str(asset))
+    content = files(module / 'Content')
+    check(not any(p.stem in archive_only for p in content.values()), 'Retired biomass package present')
+    hashes = batch(content)
+    for key, expected in approved().items():
+        check(hashes.get(key) == expected, 'Missing or stale asset ' + key)
+    inventory = read(module / 'Developer/Verification/content.json')
+    check(len(hashes) == inventory['packages'] and fingerprint(hashes) == inventory['sha256'],
+          'Content inventory differs from the reviewed checkpoint')
     return content
+
+def verify():
+    import gzip
+    from collections import Counter
+    content = inputs()
+    dev = module / 'Developer'
+    art = dev / 'Authoring'
+    src = module / 'Source/FactoryIndustry/Private'
+    cad = read(art / 'GridSources.json')
+    check(len(cad) == 78, 'Incomplete authoring index')
+    for key, expected in cad.items():
+        check(re.fullmatch(r'SM_\w+\.json', key), 'Invalid CAD name')
+        with gzip.open(art / 'Grid' / (key + '.gz'), 'rb') as stream:
+            checksum = hashlib.sha256()
+            for block in iter(lambda: stream.read(1024 * 1024), b''):
+                checksum.update(block)
+            check(checksum.hexdigest() == expected, 'Bad CAD input ' + key)
+    plans = read(module / 'Tools/grid_layout.json')['plans']
+    expected = {}
+    for plan in plans:
+        check('Works/' + plan['name'] + '.uasset' in content, plan['name'])
+        for slot in plan['slots']:
+            expected[plan['id'], int(slot['s'] > 0), slot['j']] = (*slot['pin'], slot['yaw'])
+    check(len(expected) == sum(len(p['slots']) for p in plans), 'Duplicate grid slot')
+    check(sum(not slot['fluid'] for p in plans for slot in p['slots']) == 229, 'Belt count')
+    sockets = {}
+    for line in (src / 'WorksSockets.inl').read_text().splitlines():
+        if 'Strcmp' in line:
+            plant = line.split('"')[1]
+        if 'Idx==' in line:
+            end, index, x, y, z, yaw = map(float, re.findall(r'-?\d+(?:\.\d+)?', line))
+            key = (plant, end, index)
+            check(key not in sockets, 'Duplicate socket ' + str(key))
+            sockets[key] = (x, y, z, yaw)
+    check(sockets == expected and len(sockets) == 369, 'Socket transform mismatch')
+    routes = read(dev / 'catwalk-routes.json')
+    docks = Counter(re.findall(r'Strcmp\(Key,TEXT\("(\w+)"', (src / 'WorksAccess.inl').read_text()))
+    docks.update(re.findall(r'TEXT\("(\w+)"\)[^\n]+false\}', (src / 'IndustryCatwalks.inl').read_text()))
+    check(len(routes) == len(plans) == len({r['id'] for r in routes}) == 80 and
+          {r['id'] for r in routes} == {p['id'] for p in plans}, 'Route roster mismatch')
+    for row in routes:
+        check(docks[row['id']] == row['docks'], 'Dock count ' + row['id'])
+        if row['type'] in ('joined', 'split'):
+            check('Works/SM_FI_Walk_' + row['id'] + '.uasset' in content, 'Missing deck ' + row['id'])
+    check(sum(docks.values()) == 273, 'Attachment count')
+    roles = dict(re.findall(r'\{TEXT\("([^"]+)"\),TEXT\("([^"]+)"\)', (src / 'IndustryNativeRoles.inl').read_text()))
+    mapped = {t['vanilla_id']: t['machine_id'] for t in read(art / 'factory-building-mappings-corrected.json')
+              if t['status'] == 'mapped'}
+    check(len(mapped) == 11 and len(roles) == 20 and mapped.items() <= roles.items(), 'Native mappings')
+    utilities = {k for k in roles.values() if k.startswith('Native.')}
+    check(len(utilities) == 9 and not any('Biomass' in key for key in roles), 'Utility roster mismatch')
+    drives = dict(re.findall(r'TEXT\("(Native\.\w+)"\),TEXT\("(\w+)"\)', (src / 'IndustryNativeDrives.inl').read_text()))
+    check(drives.keys() == utilities, 'Missing utility drive binding')
+    for mesh in drives.values():
+        for suffix in ('', '_Drive'):
+            check('Works/' + mesh + suffix + '.uasset' in content, 'Missing utility asset ' + mesh + suffix)
+    check(not (src / 'IndustryRecipeValues.inl').exists(), 'Global campaign table reintroduced')
+    motion = subprocess.check_output(['node', str(module / 'Tools/audit-motion.cjs'), '--check-only'], text=True)
+    sources = {k: digest(p.read_bytes().replace(b'\r\n', b'\n')) for k,p in files(module / 'Source').items()}
+    return {'version': read(descriptor)['VersionName'], 'sourceLF': fingerprint(sources),
+            'descriptorLF': digest(descriptor.read_bytes().replace(b'\r\n', b'\n')),
+            'content': read(dev / 'Verification/content.json'), 'layeredAssets': len(approved()),
+            'authoringInputs': len(cad), 'nativeRoles': len(roles), 'sockets': len(sockets),
+            'docks': sum(docks.values()), 'routes': dict(Counter(r['type'] for r in routes)),
+            'motion': motion.strip(), 'scope': 'Offline inputs only. Editor, cook, visual and gameplay verification pending.'}
+
+def audit_rows(data):
+    rows = data.decode('utf-16' if data.startswith(b'\xff\xfe') else 'utf-8-sig').splitlines()
+    check(len(rows) >= 792 and all(line.startswith('PASS ') for line in rows) and
+          'PASS no global production recipe catalogue' in rows, 'Fresh Industry editor audit required')
+    return rows
+
+def editor_receipt():
+    # A historical report or a rebuilt DLL with old audit text is not proof.
+    validate()
+    report_path = sdk / 'Saved/IndustryAudit.txt'
+    check(report_path.stat().st_mtime_ns >= editor.stat().st_mtime_ns, 'Editor audit predates DLL')
+    log = (sdk / 'audit.log').read_text(encoding='utf-8-sig', errors='replace')
+    check(not re.search(r'CDO Constructor \(Industry.*Failed to find|LogIndustryEquipment: Error:', log),
+          'Editor reported missing assets')
+    data = report_path.read_bytes()
+    rows = audit_rows(data)
+    check(batch(files(owner / 'Content')) == batch(inputs()), 'Editor content differs from working packages')
+    check(report_path.stat().st_mtime_ns >= max(f.stat().st_mtime_ns for f in files(owner / 'Content').values()),
+          'Editor audit predates content')
+    return {'assertions': len(rows), 'sha256': digest(data), 'editor': digest(editor)}
 
 def cook():
     validate()
     expected = inputs()
     output = owner / 'Content'
-    for key, source in expected.items():
-        target = output / key
-        if target.exists() and digest(target) == digest(source):
-            continue
-        target.parent.mkdir(exist_ok=True, parents=True)
-        check(target.resolve() == target and (not target.exists() or target.stat().st_nlink == 1), str(target))
-        shutil.copyfile(source, target)
-    check(batch(files(output)) == batch(expected), 'Private cook includes unexpected packages')
-    if sandbox.exists():
-        # Retain prior private outputs for diagnosis. No recursive cleaning.
-        check(sandbox.resolve() == sandbox and sandbox.is_relative_to(owner), str(sandbox))
-        sandbox.rename(sandbox.with_name('Windows-' + str(time.time_ns())))
+    check(batch(files(output)) == batch(expected), 'Staged content differs. Sync Industry content and repeat the editor audit.')
+    check(not sandbox.exists(), 'Existing cooked output retained. Archive or clear it explicitly before another cook.')
+    report('editor.json', editor_receipt())
     report('inputs.json', batch(expected))
     run([bin_dir / 'UnrealEditor-Cmd.exe', project, '-run=cook', '-targetplatform=Windows',
          '-DLCName=' + name, '-BasedOnReleaseVersion=SMLNonExistentBasedOnReleaseVersion',
@@ -119,6 +217,7 @@ def inspect_cook():
     cooked, = sandbox.glob('**/' + name + '/Content')
     manifest, = sandbox.rglob('packagestore.manifest')
     check(read(stage / 'inputs.json') == batch(inputs()), 'Cook inputs changed')
+    check(read(stage / 'editor.json') == editor_receipt(), 'Editor verification changed after cook')
     expected = {k for k in read(stage / 'inputs.json') if k.endswith('.uasset')}
     actual = {k for k in files(cooked) if k.endswith('.uasset')}
     check(actual and actual == expected, 'Cook delta ' + repr(sorted(actual ^ expected)[:30]))
@@ -130,7 +229,7 @@ def inspect_cook():
             found.update(s for s in formats if s.encode() in data)
         shaders[item.stem] = sorted(found)
     report('cook.json', {'packages': sorted(actual), 'shaders': shaders})
-    check({'M_FI_Beam', 'M_FI_Pour', 'M_Billet9'} <= shaders.keys() and
+    check({'M_FI_Beam', 'M_FI_Pour', 'M_Billet9', 'M_FI_Bath', 'M_FI_TapStream', 'M_FI_AlloyPool'} <= shaders.keys() and
           all(set(s) == formats for s in shaders.values()), 'Missing shader formats, inspect cook.json')
     print(len(actual), 'cooked packages,', len(shaders), 'base materials in all four shader formats')
     return cooked, manifest
@@ -173,8 +272,7 @@ def pack():
     archive(name + '-' + version + '-Steam', {name + '/' + k: v for k, v in payload.items()})
 def archive(stem, payload):
     target = stage / (stem + '.zip')
-    if target.exists():
-        target = stage / (stem + '-' + str(time.time_ns()) + '.zip')
+    check(not target.exists(), 'Archive already exists. Refusing to create a second copy.')
     tmp = target.with_suffix('.partial')
     hashes = batch(payload)
     with zipfile.ZipFile(tmp, 'x', zipfile.ZIP_DEFLATED, compresslevel=2) as bundle:
@@ -192,38 +290,34 @@ def archive(stem, payload):
     report(target.stem + '.json', {'sha256': digest(target), 'files': hashes})
     print(target.name, len(hashes), digest(target))
 
-def source():
-    # Preserve original relative paths for CAD regeneration without shipping the
-    # private SDK, game, logs, credentials or any neighbouring module's code.
+def source_payload():
+    # Only reproducible inputs. No private import map, diagnostics, old workspaces or raw CAD duplicates.
+    verify()
     payload = {}
-    for stem in ('Tools', 'Source', 'Developer', 'Content'):
+    for stem in ('Tools', 'Source', 'Content', 'Developer/Authoring'):
         for key, f in files(module / stem).items():
-            if '__pycache__' not in key and f.stem not in archive_only:
-                payload[f.relative_to(root).as_posix()] = f
-    for f in list(module.glob('*.md')) + [descriptor, root / 'QA/factory-building-mappings-corrected.json']:
-        payload[f.relative_to(root).as_posix()] = f
-    art = root / 'Reference/PreGrid/mods/OvertimeDev/Tools/Art'
-    for file in ('mesh', 'finish', 'studio', 'unique-faces', 'access', 'district/siting', 'port-layout', 'hardware'):
-        p = art / (file + '.cjs')
-        payload[p.relative_to(root).as_posix()] = p
-    for row in read(qa / 'before-ultra/bodies.json'):
-        f = root / 'IndustryGrid/ModelQA/Raw' / (row['name'] + '.json')
-        check(row['sha256'] == digest(f), str(f))
-        payload[f.relative_to(root).as_posix()] = f
-    for row in read(module / 'Developer/Verification/uv-targets.json'):
-        item = qa / 'uv-backup' / (row['name'] + '.uasset')
-        check(digest(item) == row['base'], str(item))
-        payload['Modules/FactoryIndustry/.qa/uv-backup/' + item.name] = item
-        geo = item.with_suffix('.bin')
-        payload['Modules/FactoryIndustry/.qa/uv-backup/' + geo.name] = geo
-    payload['Modules/FactoryIndustry/.qa/foundry/precision.json'] = qa / 'foundry/precision.json'
-    archive(name + '-' + read(descriptor)['VersionName'] + '-Source', payload)
+            if '__pycache__' not in key and f.suffix != '.pyc':
+                payload[f.relative_to(module).as_posix()] = f
+    for key in ('art-import.json', 'editor-references.json', 'asset-manifest.json', 'process-assets.json', 'walk-assets.json', 'frame-assets.json',
+                'catwalk-routes.json', 'native-ports.json', 'motion-presets.json', 'industry-settings.schema.json',
+                'Example.Profile.Mill.json', 'AUTHORING.md', 'PROVIDERS.md', 'Verification/content.json',
+                'Verification/uv-targets.json', 'Verification/uv-precision.json', 'Verification/surfaces.json',
+                'VERIFYING.md', 'Verification/offline.json'):
+        payload['Developer/' + key] = module / 'Developer' / key
+    payload[descriptor.name] = descriptor
+    payload['README.md'] = module / 'README.md'
+    check(all(f.is_file() for f in payload.values()), 'Missing source package input')
+    return payload
+
+def source():
+    archive(name + '-' + read(descriptor)['VersionName'] + '-Source', source_payload())
 
 def review():
     # Keep just modular meshes and their local viewer. No game install,
     # cooked SDK, player profiles or private runtime logs in the package.
     check_file = module / 'Developer/Verification/evidence.json'
     verification = read(check_file)
+    check(verification.get('offline') == verify(), 'Historical review images require fresh verification')
     viewer = qa / 'inspection/index.html'
     data = {'review.html': qa / 'review.html', 'inspection/index.html': viewer}
     for row in verification['frames']:
@@ -238,12 +332,34 @@ def review():
     archive(name + '-' + read(descriptor)['VersionName'] + '-Review', data)
 
 def main():
-    check(module.name == name and os.name == 'nt' and owner.resolve() == owner, 'Wrong private stage')
-    check({d.name for d in (sdk / 'Mods').iterdir()} == {name, 'FactoryParts', 'SML'}, 'Unexpected SDK mods')
-    stage.mkdir(exist_ok=True)
-    check(stage.resolve() == stage, 'Redirected handoff')
     mode, = sys.argv[1:]
+    if mode == 'verify-handoff':
+        validate()
+        summary = verify()
+        summary['editor'] = editor_receipt()
+        check(read(stage / 'editor.json') == summary['editor'], 'Editor receipt changed')
+        check(read(stage / 'inputs.json') == batch(inputs()), 'Stale cook inputs')
+        check(sorted(read(stage / 'cook.json')['packages']) == sorted(inputs()), 'Stale cook inventory')
+        delivery = stage / (name + '-' + summary['version'] + '-Steam.zip')
+        receipt = read(delivery.with_suffix('.json'))
+        check(digest(delivery) == receipt['sha256'], 'Stale Steam archive')
+        check(receipt['files'][name + '/Binaries/Win64/' + shipping.name] == digest(shipping),
+              'Archived DLL differs from the verified build')
+        check(delivery.stat().st_mtime_ns >= (stage / 'cook.json').stat().st_mtime_ns, 'Archive predates cook')
+        print(json.dumps(summary))
+        return
+    if mode == 'verify':
+        print(json.dumps(verify(), indent=2))
+        return
+    check(mode in ('record', 'cook', 'pack', 'source', 'review'), 'Unknown package command')
+    check(qa.resolve() == qa and stage.resolve() == stage, 'Redirected handoff')
+    if mode not in ('source', 'review'):
+        check(module.name == name and os.name == 'nt' and owner.resolve() == owner, 'Wrong private stage')
+        check((sdk / 'FactoryGame.uproject').is_file(), 'Existing isolated authoring project required')
+        check({d.name for d in (sdk / 'Mods').iterdir()} == {name, 'FactoryParts', 'SML'}, 'Unexpected SDK mods')
+    stage.mkdir(parents=True, exist_ok=True)
     if mode == 'record':
+        inputs()
         report('build.json', stamp())
         print(validate(), digest(shipping))
     elif mode == 'cook':

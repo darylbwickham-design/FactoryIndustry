@@ -1,0 +1,22 @@
+{
+  "version": "0.4.5-dev",
+  "sourceLF": "658fadf2ea47053b2f10dfa166e5044e6287d895536a2a9dda9e36a29ff8633e",
+  "descriptorLF": "41a4d8ccb2ca5a39caa3193571f4c6cb44b1eb8b9018f01d201a253031cb4ce4",
+  "content": {
+    "packages": 2818,
+    "sha256": "174f472eb07e152b897926431301811b45691d8c92189b9215a0e7a87f294856"
+  },
+  "layeredAssets": 543,
+  "authoringInputs": 78,
+  "nativeRoles": 20,
+  "sockets": 369,
+  "docks": 273,
+  "routes": {
+    "joined": 62,
+    "split": 11,
+    "single": 2,
+    "none": 5
+  },
+  "motion": "80 plants, 1129 parts, 359332 packed samples checked.",
+  "scope": "Offline inputs only. Editor, cook, visual and gameplay verification pending."
+}

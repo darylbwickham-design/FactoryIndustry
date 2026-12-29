@@ -2,8 +2,7 @@ param([string]$Engine = 'D:/UECSS87/Engine')
 $ErrorActionPreference = 'Stop'
 $root = (Resolve-Path "$PSScriptRoot/..").Path
 $stage = "$root/.qa/Author"
-$binary = 'Mods/FactoryIndustry/Binaries/Win64/UnrealEditor-FactoryIndustry.dll'
-Copy-Item -LiteralPath "$root/.qa/SDK/$binary" -Destination "$stage/$binary"
+& "$PSScriptRoot/stage-authoring.ps1"
 $started = Get-Date
 $options = @(
     ('"{0}/FactoryGame.uproject"' -f $stage), '-run=IndustryAudit','-InspectGeometry',

@@ -7,7 +7,7 @@ function table(file){
     return raw.toString(raw[0]===255?'utf16le':'utf8').replace(/^\uFEFF/,'').trim().split(/\r?\n/).filter(Boolean);
 }
 const tests=table('IndustryAudit');
-assert(tests.length>=184&&tests.every(x=>x.startsWith('PASS ')),tests.filter(x=>x.startsWith('FAIL ')).join('\n'));
+assert(tests.length>=792&&tests.includes('PASS no global production recipe catalogue')&&tests.every(x=>x.startsWith('PASS ')),tests.filter(x=>x.startsWith('FAIL ')).join('\n'));
 const inventory=new Map();
 for(const line of table('IndustryFittings')){
     const [unit,part,...numbers]=line.split('|');
@@ -80,7 +80,7 @@ assert.equal(verified,20);
 assert.equal(services.length,53);
 const refits=JSON.parse(fs.readFileSync(path.join(work,'foundry/index.json')));
 const deviations=[];
-const manifest=JSON.parse(fs.readFileSync(path.join(work,'foundry/import.json')));
+const manifest=require('../Developer/asset-manifest.json');
 const revision=path.join(root,'Developer/process-assets.json');
 const overlay=new Map((fs.existsSync(revision)?JSON.parse(fs.readFileSync(revision)):[]).map(r=>[r.name,r]));
 const comparison=overlay.size?new Map(JSON.parse(fs.readFileSync(path.join(work,'early/editor-comparison.json'))).map(r=>[r.name,r])):new Map();
@@ -93,7 +93,7 @@ if(fs.existsSync(frame)){
 }
 assert.equal(manifest.length,refits.length+10);
 assert.equal(new Set(manifest.map(a=>a.name)).size,refits.length+10);
-for(const {name,asset} of new Map([...manifest,...overlay.values()].map(r=>[r.name,r])).values()){
+for(const {name,asset} of new Map([...manifest,...require('../Developer/Verification/uv-precision.json'),...overlay.values(),...require('../Developer/walk-assets.json')].map(r=>[r.name,r])).values()){
     const bytes=fs.readFileSync(path.join(root,'Content/Works',name+'.uasset'));
     assert.equal(require('node:crypto').createHash('sha256').update(bytes).digest('hex'),asset,name+' differs from stage');
 }

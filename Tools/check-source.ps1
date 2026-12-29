@@ -2,12 +2,14 @@
 param([string]$Units = "IndustryProviderRegistry", [string]$Engine = 'D:/UECSS87/Engine')
 $ErrorActionPreference = 'Stop'
 $root = (Resolve-Path "$PSScriptRoot/..").Path
-$stage = "$root/.qa/SDK"
+& "$PSScriptRoot/stage-check.ps1"
+$stage = "$root/.qa/Author"
 $work = "$root/.qa/syntax"
 $null = New-Item -ItemType Directory -Path "$work/UHT" -Force
 $manifest = Get-Content "$stage/Intermediate/Build/Win64/FactoryEditor/Development/FactoryEditor.uhtmanifest" -Raw | ConvertFrom-Json
 $unit = $manifest.Modules | Where-Object Name -eq 'FactoryIndustry'
 $src = $unit.BaseDirectory
+if ([IO.Path]::GetFullPath($src).TrimEnd('\') -ne [IO.Path]::GetFullPath("$stage/Mods/FactoryIndustry/Source/FactoryIndustry")) {throw 'Unexpected UHT source directory'}
 Copy-Item -LiteralPath "$root/Source/FactoryIndustry/Public" -Destination $src -Recurse -Force
 Copy-Item -LiteralPath "$root/Source/FactoryIndustry/Private" -Destination $src -Recurse -Force
 $unit.PublicHeaders = @(Get-ChildItem "$src/Public/" -Filter '*.h' -File | ForEach-Object FullName)

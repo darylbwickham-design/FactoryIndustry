@@ -51,6 +51,8 @@ for(const {id,name} of roster){
 }
 assert.equal(units.size,80);
 for(const unit of units.values())assert.equal(unit.drivers,1,unit.id);
-const output=path.join(root,'.qa');fs.mkdirSync(output,{recursive:true});
-fs.writeFileSync(path.join(output,'motion-audit.json'),JSON.stringify([...units.values()],null,2));
+if(!process.argv.includes('--check-only')){
+    const output=path.join(root,'.qa');fs.mkdirSync(output,{recursive:true});
+    fs.writeFileSync(path.join(output,'motion-audit.json'),JSON.stringify([...units.values()],null,2));
+}
 console.log(units.size+' plants, '+[...units.values()].reduce((sum,u)=>sum+u.tracks.length,0)+' parts, '+visited.size+' packed samples checked.');

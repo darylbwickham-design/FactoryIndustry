@@ -41,7 +41,10 @@ dev = target / "Developer"
 (dev / "Verification").mkdir(parents=True)
 for item in (module / "Developer").glob("*.json"):
     shutil.copy(item, dev)
-for name in ("uv-targets.json", "uv-precision.json", "surfaces.json"):
+for name in ("uv-targets.json", "uv-precision.json", "surfaces.json", "content.json", "offline.json"):
     shutil.copy(module / "Developer/Verification" / name, dev / "Verification")
+for doc in ("AUTHORING.md", "PROVIDERS.md", "VERIFYING.md"):
+    shutil.copy(module / "Developer" / doc, dev)
+shutil.copy(module / "README.md", target)
 shutil.copy(module / "FactoryIndustry.uplugin", target)
 print(f"Restored {len(hashes)} grid sources. Working module: {target}")

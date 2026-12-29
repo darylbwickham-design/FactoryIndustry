@@ -4,7 +4,11 @@ Development build for CL 588266, SML 3.12.1 and Factory Parts 0.4.1. This pass i
 
 The new standalone path preserves stock build entitlements and production recipes. It targets the eleven approved manufacturing roles and nine additional power and extraction roles through a world-specific presentation adapter. It does not publish a second starter production chain. The Crafting Bench, Equipment Workshop, MAM, all biomass burners and native miners remain outside the substitution table.
 
-Use [the provider guide](Developer/PROVIDERS.md) for the typed profile API, registration timing and example tuning patch. The campaign still consumes the deprecated 838-row recipe view. Full separation needs a coordinated campaign cutover. No consumer code is generated into another module.
+Use [the provider guide](Developer/PROVIDERS.md) for the typed profile API, registration timing and example tuning patch. The consuming mod supplies its own recipes and progression. The legacy global recipe function returns an empty view. Older consumers that read the built-in table must migrate before upgrading.
+
+## Check the current checkout
+
+Run `py -3 -B Tools/package-local.py verify` with Python 3 and Node.js. This checks content, authoring inputs, mappings, ports, access and motion without installing anything or writing a test workspace. Compare the output with [the offline receipt](Developer/Verification/offline.json). [Verification and packaging](Developer/VERIFYING.md) explains the limits of these checks and the remaining editor and runtime tests.
 
 ## Using the development branch
 
