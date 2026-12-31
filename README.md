@@ -6,9 +6,9 @@ The new standalone path preserves stock build entitlements and production recipe
 
 Use [the provider guide](Developer/PROVIDERS.md) for the typed profile API, registration timing and example tuning patch. The consuming mod supplies its own recipes and progression. The legacy global recipe function returns an empty view. Older consumers that read the built-in table must migrate before upgrading.
 
-## Distance rendering on the development branch
+## Distance rendering in 0.4.6-dev
 
-The [LOD and impostor pass](Developer/DISTANCE.md) targets the 80-machine roster. It uses the existing mesh LODs, additional reductions for moving parts and a paintable distant representation baked from each machine. This work follows the 0.4.5-dev release. The published Steam ZIP predates it.
+The [LOD and impostor pass](Developer/DISTANCE.md) targets the 80-machine roster. It uses the existing mesh LODs, additional reductions for moving parts and a paintable distant representation baked from each machine. The 0.4.6-dev Steam ZIP includes 80 paintable impostors and 272 updated meshes. The provider API remains at 1.1.
 
 ## Check the current checkout
 
@@ -16,11 +16,11 @@ Run `py -3 -B Tools/package-local.py verify` with Python 3 and Node.js. This che
 
 ## Using the development branch
 
-Start with the [public wiki](https://github.com/darylbwickham-design/FactoryIndustry/wiki), [API 1.1 reference](https://github.com/darylbwickham-design/FactoryIndustry/wiki/Reference) and [setup walkthrough](https://github.com/darylbwickham-design/FactoryIndustry/wiki/Setup). The [plugin descriptor](FactoryIndustry.uplugin) gives the dependency ranges. Use this branch with a matching SDK and FactoryParts. For the packaged Windows Steam build, use [the 0.4.5-dev release](https://github.com/darylbwickham-design/FactoryIndustry/releases/tag/v0.4.5-dev). The source archives contain uncooked content. Keep pinned campaign distributions together and back up existing worlds before testing.
+Start with the [public wiki](https://github.com/darylbwickham-design/FactoryIndustry/wiki), [API 1.1 reference](https://github.com/darylbwickham-design/FactoryIndustry/wiki/Reference) and [setup walkthrough](https://github.com/darylbwickham-design/FactoryIndustry/wiki/Setup). The [plugin descriptor](FactoryIndustry.uplugin) gives the dependency ranges. Use this branch with a matching SDK and FactoryParts. For the packaged Windows Steam build, use [the 0.4.6-dev release](https://github.com/darylbwickham-design/FactoryIndustry/releases/tag/v0.4.6-dev). The source archives contain uncooked content. Keep pinned campaign distributions together and back up existing worlds before testing.
 
 - [Public headers](Source/FactoryIndustry/Public) and [provider implementation](Source/FactoryIndustry/Private/IndustryProviderRegistry.cpp)
 - [Settings schema](Developer/industry-settings.schema.json), [sample patch](Developer/Example.Profile.Mill.json) and [motion presets](Developer/motion-presets.json)
 - [Restore editable assets and verify the layout](Developer/AUTHORING.md)
 - [Industry editor audit](Source/FactoryIndustry/Private/IndustryAuditCommandlet.cpp)
 
-The 0.4.5-dev editor audit passed 792 assertions, including the check for an empty global recipe list. The access pass joined 62 of 73 paired galleries and preserved all 273 walkway snap positions. These are editor and offline results. In-game placement, traversal, recipes, customization, save compatibility, multiplayer, performance and visual parity still need qualification. Back up worlds and use disposable saves for testing.
+The distance audit covers 875 assertions, including the model, material and view checks for the 80-machine roster. The access pass joined 62 of 73 paired galleries and preserved all 273 walkway snap positions. These are editor and offline results. In-game placement, traversal, recipes, customization, save compatibility, multiplayer, performance and visual parity still need qualification. Back up worlds and use disposable saves for testing.
