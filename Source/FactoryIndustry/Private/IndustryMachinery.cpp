@@ -505,6 +505,7 @@ namespace IndustryPortLight
   Part->SetGenerateOverlapEvents(false);Part->SetCanEverAffectNavigation(false);
   Part->SetCastShadow(false);Part->SetStaticMesh(Model);
   Part->SetupAttachment(Port);
+  Part->ComponentTags.AddUnique(TEXT("IndustryDetail"));
   if(const FVector* Offset=Owner->BeltTrimOffsets.Find(Port->GetFName()))
    Part->SetRelativeLocation(*Offset);
   Part->RegisterComponent();

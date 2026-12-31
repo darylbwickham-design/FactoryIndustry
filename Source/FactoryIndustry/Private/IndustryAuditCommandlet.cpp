@@ -8,6 +8,9 @@
 #include "Engine/StaticMesh.h"
 #if WITH_EDITOR
 #include "StaticMeshResources.h"
+#include "IndustryDistance.h"
+#include "Engine/Texture2D.h"
+#include "Materials/MaterialInstanceConstant.h"
 #include "Serialization/MemoryWriter.h"
 #endif
 #include "Engine/BlueprintGeneratedClass.h"
@@ -109,6 +112,29 @@ int32 UIndustryAuditCommandlet::Main(const FString& Params)
         { Test(false,TEXT("geometry write ")+Mesh->GetName()); return; }
         Written.Add(Mesh->GetFName());
     };
+    const bool InspectDistance=FParse::Param(*Params,TEXT("InspectDistance"));
+    TArray<FString> DistanceReport;
+    int32 VerifiedModels=0;
+    if (InspectDistance)
+    {
+        auto* Panel=LoadObject<UStaticMesh>(nullptr,TEXT("/FactoryIndustry/Works/SM_FI_DistanceCard.SM_FI_DistanceCard"));
+        Test(Panel && Panel->GetNumLODs()==1 && Panel->GetNumTriangles(0)==2 &&
+            Panel->GetBoundingBox().GetSize().Equals(FVector(0,100,100),.02),TEXT("distance card geometry"));
+        bool Orientations=true;
+        for (int32 V=0;V<128;++V)
+        {
+            const auto Direction=IndustryDistance::Rotation(V).Vector();
+            const int32 Chosen=IndustryDistance::Capture(Direction);
+            Orientations&=Direction.Equals(IndustryDistance::Rotation(Chosen).Vector(),.001);
+        }
+        using Band=IndustryDistance::EBand;
+        Test(Orientations && IndustryDistance::Select(.024,Band::Detail)==Band::Card &&
+            IndustryDistance::Select(.030,Band::Card)==Band::Card &&
+            IndustryDistance::Select(.030,Band::Reduced)==Band::Reduced &&
+            IndustryDistance::Select(.080,Band::Reduced)==Band::Reduced &&
+            IndustryDistance::Select(.080,Band::Detail)==Band::Detail &&
+            IndustryDistance::Select(.091,Band::Card)==Band::Detail,TEXT("distance directions and hysteresis"));
+    }
     const auto List=Registry->ListEquipment();
     Test(List.Num()==92,TEXT("83 reusable classes and 9 native service roles"));
     for (const auto& Item : List)
@@ -141,6 +167,9 @@ int32 UIndustryAuditCommandlet::Main(const FString& Params)
                  Widget->LoadSynchronous(),TEXT("Boiler native manufacturer widget resolves"));
         }
         bool Body=false;
+        int64 FullCount=0,ReducedCount=0;
+        bool DetailValid=true;
+        const auto* Model=InspectDistance?IndustryDistance::Find(FName(*Key)):nullptr;
         int32 Drivers=0;
         for (auto* Obj : Components)
         {
@@ -156,6 +185,21 @@ int32 UIndustryAuditCommandlet::Main(const FString& Params)
                 if (UStaticMesh* Shape=Mesh->GetStaticMesh())
                 {
                     Inspect(Key,Mesh->GetName(),Shape,Mesh->GetRelativeTransform());
+                    if (Model && Shape->GetOutermost()->GetName().StartsWith(TEXT("/FactoryIndustry/Works/")))
+                    {
+                        const int32 N=Shape->GetNumLODs();
+                        const int32 Full=N?Shape->GetNumTriangles(0):0;
+                        const int32 Low=N?Shape->GetNumTriangles(N-1):0;
+                        FullCount+=Full;
+                        ReducedCount+=Low;
+                        const bool Frame=Mesh->GetFName()==TEXT("HighwaterBody") || Mesh->GetFName()==TEXT("AccessExtension");
+                        const bool Valid=Low>0 && Low<=Full && (N>1 || Full<192) && (!Frame || N>=4);
+                        DetailValid&=Valid;
+                        if (!Valid) UE_LOG(LogTemp,Warning,TEXT("Industry LOD mismatch %s %d %d %d"),*Shape->GetName(),N,Full,Low);
+                        FString Counts;
+                        for (int32 I=0;I<N;++I) Counts+=FString::Printf(TEXT("|%d"),Shape->GetNumTriangles(I));
+                        DistanceReport.Add(Key+TEXT("|")+Shape->GetName()+Counts);
+                    }
                     const auto Local=Shape->GetBoundingBox();
                     Shapes.Add(FString::Printf(TEXT("%s|%s|%s|%.4f|%.4f|%.4f|%.4f|%.4f|%.4f|%d"),
                         *Key,*Mesh->GetName(),*Shape->GetName(),Local.Min.X,Local.Min.Y,Local.Min.Z,
@@ -217,8 +261,27 @@ int32 UIndustryAuditCommandlet::Main(const FString& Params)
             }
         }
         Test((Docks>0)==(Ladders>0) && Original==(Docks>0) && Extension==(Docks>1),Key+TEXT(" deck paired with climb access"));
+        if (Model)
+        {
+            ++VerifiedModels;
+            const FString Name=TEXT("MI_FI_Distance_")+Key;
+            auto* Finish=LoadObject<UMaterialInstanceConstant>(nullptr,*(TEXT("/FactoryIndustry/Works/")+Name+TEXT(".")+Name));
+            UTexture* Texture=nullptr;
+            if (Finish) Finish->GetTextureParameterValue(FMaterialParameterInfo(TEXT("Atlas")),Texture);
+            auto* Sheet=Cast<UTexture2D>(Texture);
+            Test(Body && Drivers==1 && DetailValid && FullCount>ReducedCount && Model->Span>0 &&
+                Sheet && Sheet->GetName()==TEXT("T_FI_Distance_")+Key && !Sheet->SRGB &&
+                Sheet->Source.GetSizeX()==1024 && Sheet->Source.GetSizeY()==1024 &&
+                Sheet->CompressionSettings==TC_BC7 && Finish->GetBlendMode()==BLEND_Masked,
+                TEXT("distance mesh and impostor ")+Key);
+        }
         Test(Body && (Drivers==1 || Key.StartsWith(TEXT("Field"))),
             FString::Printf(TEXT("%s ports=%d status drivers=%d"),*Key,Item.Ports.Num(),Drivers));
+    }
+    if (InspectDistance)
+    {
+        Test(VerifiedModels==80,TEXT("80 distance assemblies"));
+        if (!FFileHelper::SaveStringArrayToFile(DistanceReport,*(FPaths::ProjectSavedDir()/TEXT("IndustryDistance.txt")))) return 2;
     }
     Test(ServicePorts==10,TEXT("10 native service connections in provider inventory"));
     Test(Ports==369,FString::Printf(TEXT("factory CDO connection count %d"),Ports));

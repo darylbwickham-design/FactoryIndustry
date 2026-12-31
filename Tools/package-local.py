@@ -79,7 +79,7 @@ def validate():
 
 # These are chronological authoring layers, not independent copies of each mesh.
 layers = (('asset-manifest', 183), ('Verification/uv-precision', 54),
-          ('process-assets', 333), ('frame-assets', 75), ('walk-assets', 73))
+          ('process-assets', 333), ('frame-assets', 75), ('walk-assets', 73), ('distance-assets', 434))
 
 def approved():
     latest = {}
@@ -89,8 +89,11 @@ def approved():
         for row in rows:
             check(re.fullmatch(r'\w+', row['name']) and re.fullmatch('[0-9a-f]{64}', row['asset']),
                   'Malformed asset in ' + layer)
-            latest['Works/' + row['name'] + '.uasset'] = row['asset']
-    check(len(latest) == 543, 'Unexpected combined asset count')
+            key = 'Works/' + row['name'] + '.uasset'
+            if layer == 'distance-assets' and key in latest:
+                check(row.get('original') == latest[key], 'Wrong reduction predecessor ' + key)
+            latest[key] = row['asset']
+    check(len(latest) == 802, 'Unexpected combined asset count')
     return latest
 
 def fingerprint(values):
@@ -151,6 +154,28 @@ def verify():
         if row['type'] in ('joined', 'split'):
             check('Works/SM_FI_Walk_' + row['id'] + '.uasset' in content, 'Missing deck ' + row['id'])
     check(sum(docks.values()) == 273, 'Attachment count')
+    distance = read(dev / 'Verification/distance.json')
+    models = {r['id']: r for r in distance['assemblies']}
+    check(len(models) == len(distance['assemblies']) == 80 and set(models) == {r['id'] for r in routes},
+          'Distance model roster mismatch')
+    check(distance['views'] == 128 and distance['cardTriangles'] == 2, 'Distance layout mismatch')
+    lookup = (src / 'IndustryDistanceModels.inl').read_text()
+    check(lookup.count('FVector(') == 80, 'Distance model count')
+    for key, spec in models.items():
+        for prefix in ('T_FI_Distance_', 'MI_FI_Distance_'):
+            check('Works/' + prefix + key + '.uasset' in content, 'Missing distance package ' + key)
+        check(spec['minimumViewCoverage'] > 3 and 0 < spec['lastLOD'] < spec['componentTriangles'],
+              'Invalid distance evidence ' + key)
+        entry = re.search(r'TEXT\("' + re.escape(key) + r'"\),FVector\(([^)]+)\),([\d.]+)', lookup)
+        check(entry and list(map(float,entry.group(1).split(','))) == spec['center']
+              and float(entry.group(2)) == spec['span'], 'Distance transform mismatch ' + key)
+    reduced = [r for r in read(dev/'distance-assets.json') if 'original' in r]
+    check(len(reduced) == 272, 'Incomplete reduction pass')
+    for row in reduced:
+        for prop in ('triangles', 'screens'):
+            values = row[prop]
+            check(len(values) == len(row['screens']) >= 2 and values[-1] > 0 and
+                  all(a > b for a, b in zip(values, values[1:])), 'Invalid LOD chain ' + row['name'])
     roles = dict(re.findall(r'\{TEXT\("([^"]+)"\),TEXT\("([^"]+)"\)', (src / 'IndustryNativeRoles.inl').read_text()))
     mapped = {t['vanilla_id']: t['machine_id'] for t in read(art / 'factory-building-mappings-corrected.json')
               if t['status'] == 'mapped'}
@@ -170,11 +195,12 @@ def verify():
             'content': read(dev / 'Verification/content.json'), 'layeredAssets': len(approved()),
             'authoringInputs': len(cad), 'nativeRoles': len(roles), 'sockets': len(sockets),
             'docks': sum(docks.values()), 'routes': dict(Counter(r['type'] for r in routes)),
-            'motion': motion.strip(), 'scope': 'Offline inputs only. Editor, cook, visual and gameplay verification pending.'}
+            'distanceModels': len(models), 'distanceViews': distance['views']*len(models), 'reducedMeshes': len(reduced),
+            'motion': motion.strip(), 'scope': 'Offline input checks only. No runtime or performance measurements.'}
 
 def audit_rows(data):
     rows = data.decode('utf-16' if data.startswith(b'\xff\xfe') else 'utf-8-sig').splitlines()
-    check(len(rows) >= 792 and all(line.startswith('PASS ') for line in rows) and
+    check(len(rows) >= 875 and 'PASS 80 distance assemblies' in rows and all(line.startswith('PASS ') for line in rows) and
           'PASS no global production recipe catalogue' in rows, 'Fresh Industry editor audit required')
     return rows
 
@@ -229,7 +255,7 @@ def inspect_cook():
             found.update(s for s in formats if s.encode() in data)
         shaders[item.stem] = sorted(found)
     report('cook.json', {'packages': sorted(actual), 'shaders': shaders})
-    check({'M_FI_Beam', 'M_FI_Pour', 'M_Billet9', 'M_FI_Bath', 'M_FI_TapStream', 'M_FI_AlloyPool'} <= shaders.keys() and
+    check({'M_FI_Distance', 'M_FI_Beam', 'M_FI_Pour', 'M_Billet9', 'M_FI_Bath', 'M_FI_TapStream', 'M_FI_AlloyPool'} <= shaders.keys() and
           all(set(s) == formats for s in shaders.values()), 'Missing shader formats, inspect cook.json')
     print(len(actual), 'cooked packages,', len(shaders), 'base materials in all four shader formats')
     return cooked, manifest
@@ -301,6 +327,7 @@ def source_payload():
     for key in ('art-import.json', 'editor-references.json', 'asset-manifest.json', 'process-assets.json', 'walk-assets.json', 'frame-assets.json',
                 'catwalk-routes.json', 'native-ports.json', 'motion-presets.json', 'industry-settings.schema.json',
                 'Example.Profile.Mill.json', 'AUTHORING.md', 'PROVIDERS.md', 'Verification/content.json',
+                'distance-assets.json', 'Verification/distance.json', 'DISTANCE.md',
                 'Verification/uv-targets.json', 'Verification/uv-precision.json', 'Verification/surfaces.json',
                 'VERIFYING.md', 'Verification/offline.json'):
         payload['Developer/' + key] = module / 'Developer' / key

@@ -6,6 +6,10 @@ The new standalone path preserves stock build entitlements and production recipe
 
 Use [the provider guide](Developer/PROVIDERS.md) for the typed profile API, registration timing and example tuning patch. The consuming mod supplies its own recipes and progression. The legacy global recipe function returns an empty view. Older consumers that read the built-in table must migrate before upgrading.
 
+## Distance rendering on the development branch
+
+The [LOD and impostor pass](Developer/DISTANCE.md) targets the 80-machine roster. It uses the existing mesh LODs, additional reductions for moving parts and a paintable distant representation baked from each machine. This work follows the 0.4.5-dev release. The published Steam ZIP predates it.
+
 ## Check the current checkout
 
 Run `py -3 -B Tools/package-local.py verify` with Python 3 and Node.js. This checks content, authoring inputs, mappings, ports, access and motion without installing anything or writing a test workspace. Compare the output with [the offline receipt](Developer/Verification/offline.json). [Verification and packaging](Developer/VERIFYING.md) explains the limits of these checks and the remaining runtime tests.

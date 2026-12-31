@@ -58,6 +58,7 @@ namespace IndustryNative
         Part->SetMobility(EComponentMobility::Movable);
         Part->SetStaticMesh(Mesh);
         Part->SetupAttachment(Parent);
+        Part->ComponentTags.AddUnique(TEXT("IndustryDetail"));
         Part->SetRelativeLocation(Location);
         Part->SetGenerateOverlapEvents(false);
         Part->SetCanEverAffectNavigation(false);

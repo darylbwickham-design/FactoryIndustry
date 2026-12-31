@@ -5,7 +5,7 @@ $stage = "$root/.qa/Author"
 & "$PSScriptRoot/stage-authoring.ps1"
 $started = Get-Date
 $options = @(
-    ('"{0}/FactoryGame.uproject"' -f $stage), '-run=IndustryAudit','-InspectGeometry',
+    ('"{0}/FactoryGame.uproject"' -f $stage), '-run=IndustryAudit','-InspectGeometry','-InspectDistance',
     ('-AbsLog="{0}/audit.log"' -f $stage), '-Unattended','-NullRHI','-NoSplash','-NoSound','-NoAudio',
     '-NoCrashDialog','-NoLiveCoding','-NoAnalytics','-NoP4','-NoZenAutoLaunch','-ddc=InstalledNoZenLocalFallback',
     '-NoAssetRegistryCache','-NoWriteLocalCache','-NoSaveConfig','-NoShaderCompile','-NoLoadingScreen','-stdout','-FullStdOutLogOutput'

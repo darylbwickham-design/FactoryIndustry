@@ -181,6 +181,9 @@ class UIndustryMachineMotion : public UStaticMeshComponent
 
 public:
     UIndustryMachineMotion();
+    virtual void EndPlay(const EEndPlayReason::Type Reason) override;
+    bool UpdateDistance(AFGBuildableFactory* Plant,FName Name,APlayerController* PC);
+    TSharedPtr<struct FIndustryDistanceState> Distance;
     static void Fit(AActor* Plant, USceneComponent* Frame, const TCHAR* Key);
     virtual void TickComponent(float dt, ELevelTick TickType, FActorComponentTickFunction* TickFunction) override;
     UPROPERTY() FVector Origin = FVector::ZeroVector;

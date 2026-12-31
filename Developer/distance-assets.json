@@ -1,0 +1,4674 @@
+[
+  {
+    "name": "MI_FI_Distance_Accelerator",
+    "asset": "2bf4f517b92332d2930a422867bdc8a30356997a397f4b158e48400ffabd3533"
+  },
+  {
+    "name": "MI_FI_Distance_Alloypot",
+    "asset": "d04671912b4b30a9b0ae390258f5031a6d2279e6d25d78cb3b69f06e40b3a001"
+  },
+  {
+    "name": "MI_FI_Distance_Boiler",
+    "asset": "4075903aaae851101201505597616e1b3fc197c053f99c276fdc75f6f51ec886"
+  },
+  {
+    "name": "MI_FI_Distance_Breaker",
+    "asset": "d7b55313cab8ce5b02ae8b6fbd6838a7cccb05f9dd60eb8677eec9c4d4fa7d5b"
+  },
+  {
+    "name": "MI_FI_Distance_Castingwheel",
+    "asset": "358ef4da6a18c6a336904a42868af479ed335f25a9b1b854e0cd594a3ac2b6bf"
+  },
+  {
+    "name": "MI_FI_Distance_Cleanbench",
+    "asset": "ca7e571282d95db01abc0d2a41736f2540c4555f694442d93603269c25ffef55"
+  },
+  {
+    "name": "MI_FI_Distance_Cylindermill",
+    "asset": "da37d195eedc64cc5a5042cb6e04f092301e0f88bb0744d8f8597b27ddcbd6af"
+  },
+  {
+    "name": "MI_FI_Distance_DPAcidPlant",
+    "asset": "0f74c92455af5a84dd302ef2a54ee76f4cb6ac5f0eb63bd0d73b2c7ceb6c94a6"
+  },
+  {
+    "name": "MI_FI_Distance_DPAirCompressor",
+    "asset": "40bd8544b6f6dccd203c8a9943c1d369d5af3236b60e3fbcff15ffef165571d9"
+  },
+  {
+    "name": "MI_FI_Distance_DPAirCondenser",
+    "asset": "86f243142b15dc3f1defa2bebedc1fecd4d976c31cab1947c3335b0515a580c8"
+  },
+  {
+    "name": "MI_FI_Distance_DPAnnealingLehr",
+    "asset": "0da48aef73088c4e97dd4c1e0f80f40a65791c4a0f5437d866e9f0943eeb207d"
+  },
+  {
+    "name": "MI_FI_Distance_DPBlastFurnace",
+    "asset": "8fede179e6dddc87c0048c7945a810b845619e540f33325282d5eabb43fa2b67"
+  },
+  {
+    "name": "MI_FI_Distance_DPCalibrationBench",
+    "asset": "1bcf7204c3cdffee48a9088799a126e031afe0fb6787efa58b3b22cb9a8eb509"
+  },
+  {
+    "name": "MI_FI_Distance_DPCementMill",
+    "asset": "436a2d1ff0043163b8d6e346fbe35bb07e116b23eb13ffd27cc97c1c3a071dfb"
+  },
+  {
+    "name": "MI_FI_Distance_DPClinkerCooler",
+    "asset": "042fdce55813ecc3daff7a96581860b3fa9c566ec1ff5e9989a252a55c894343"
+  },
+  {
+    "name": "MI_FI_Distance_DPCoilWinder",
+    "asset": "5acd720e3703f9a4e690d03a4452230f2d25e0f5de2df08a92c1881ef85ed581"
+  },
+  {
+    "name": "MI_FI_Distance_DPCokeOvenBattery",
+    "asset": "488ab590fb13f396406a72f5c5918fc2cffda1937230d16f66a14c34b3ea9a1b"
+  },
+  {
+    "name": "MI_FI_Distance_DPContinuousCaster",
+    "asset": "2204c9bc1c1e7ec4b966ca50c70fa9652cf423a3613ac516a1b101d1f20c80c3"
+  },
+  {
+    "name": "MI_FI_Distance_DPCoolingTower",
+    "asset": "67c70e659f5598f5f5c30da12f3674128f60344397d9018392a3cafe7c36eadd"
+  },
+  {
+    "name": "MI_FI_Distance_DPCopperConverter",
+    "asset": "529171ea1f8d03f031243dc633451c306e666361abb720cd0fd426a17ee2c25e"
+  },
+  {
+    "name": "MI_FI_Distance_DPElectrolyticRecoveryCell",
+    "asset": "d600a8a2cdedf3cb8bfbde4a5e7e346f34cb5cc45e0bd9b09cf7d4c68c7a883b"
+  },
+  {
+    "name": "MI_FI_Distance_DPEtchingLine",
+    "asset": "452cf742e4e80ea3e899f861f06c85334c4233268ad9b339b33b587f8c34e297"
+  },
+  {
+    "name": "MI_FI_Distance_DPFeedHeater",
+    "asset": "392d5a9a7f4a6a2ace72071099060161e62532ad18390f2984519d5e44e1a27b"
+  },
+  {
+    "name": "MI_FI_Distance_DPFibreBushing",
+    "asset": "99f1223d1174c111b3ee1baaccff640674f6e694d6cab74eddc6854627fbd038"
+  },
+  {
+    "name": "MI_FI_Distance_DPFibreGrader",
+    "asset": "3f0b5a9f755f20d23059441d247d2d93c38a75e4ca8ff0a2ddec150d0d5f8f3f"
+  },
+  {
+    "name": "MI_FI_Distance_DPFilterPress",
+    "asset": "8892154ebaccdcab1c2c1070e983eda434df0ae4ef2987c8954f81b8ba2ce6ac"
+  },
+  {
+    "name": "MI_FI_Distance_DPFloatBath",
+    "asset": "03acf0413f867e92fcdb58f34e21e80f086571574a3bb68ffab2ed24ca75d434"
+  },
+  {
+    "name": "MI_FI_Distance_DPForgingHammer",
+    "asset": "5917bad4f7a11c3e112e352b2d4970da53205487e6be51c161d0e18954937c29"
+  },
+  {
+    "name": "MI_FI_Distance_DPFractionatingColumn",
+    "asset": "3fe3417147f626e668c34c8f45afbcc397adc17e2a468634407201c106fb0311"
+  },
+  {
+    "name": "MI_FI_Distance_DPGasScrubber",
+    "asset": "ada9eb7c32b43b88f1d9cafbed230ed6b29cf546d8dd61b96ed607a7b6888aeb"
+  },
+  {
+    "name": "MI_FI_Distance_DPGlassFurnace",
+    "asset": "40b47380733ce8bc7f90ee07ff3446cae0b3138dbdedc9e709454af11da2f785"
+  },
+  {
+    "name": "MI_FI_Distance_DPLimeSlaker",
+    "asset": "dbb46189c0d557a0655147558480647e9d74d9315b8a1af2ceeefda202e82845"
+  },
+  {
+    "name": "MI_FI_Distance_DPMatteSmelter",
+    "asset": "09479721eea733b1712ef5ec525e2739334cfe0b3687424ce408bcbc6d43b533"
+  },
+  {
+    "name": "MI_FI_Distance_DPMechanicalAssembler",
+    "asset": "20242cc9a859df854f06db5dd96cd1be787cd62b13f8d5fef1b61db6569936b9"
+  },
+  {
+    "name": "MI_FI_Distance_DPPaperMill",
+    "asset": "2d7c5f22671f3d45855ed59ffb81002f130ff375354cf796c7c2bc4d847a10e5"
+  },
+  {
+    "name": "MI_FI_Distance_DPPrecastBed",
+    "asset": "6eaf0c506b07a2b7731682d044ceb1693c9b719e69e0a02d4a470d719ad929dd"
+  },
+  {
+    "name": "MI_FI_Distance_DPPrecisionAssembler",
+    "asset": "152d1393e12f20dbfa95ef6691b8134d2af22701f6b181a82da86f7a09520295"
+  },
+  {
+    "name": "MI_FI_Distance_DPPressureSwingSeparator",
+    "asset": "0b62b74328675c715e176a718402d8ac7349c1884d841ed47c8cdb79e5a55355"
+  },
+  {
+    "name": "MI_FI_Distance_DPProcessReactor",
+    "asset": "2f13ebd0071635b99ade389da8c2a9c96fd27df89455f809fce531fe435721f9"
+  },
+  {
+    "name": "MI_FI_Distance_DPPropagationNursery",
+    "asset": "5d035bde86bd9a29987956a038d61d827d179691407b6393a0a473f1a1692ddc"
+  },
+  {
+    "name": "MI_FI_Distance_DPPulpDigester",
+    "asset": "85f0c5a8861beca3b76895a78a482fa06802b62b3b80dfe46e5f94280d79aedf"
+  },
+  {
+    "name": "MI_FI_Distance_DPRailServiceDepot",
+    "asset": "e3070875c70392758601c560033ccbdc6d8131ca6ce169d305d820ba1a883b1c"
+  },
+  {
+    "name": "MI_FI_Distance_DPRecoveryBoiler",
+    "asset": "91cf05feea3b54d3891c7fff9580b0d36d4f1dab3831b991e3ff1c8a0c9807a4"
+  },
+  {
+    "name": "MI_FI_Distance_DPRubberCalender",
+    "asset": "00d696eb8008e6dd6d5cdd1d1586edd2b3bf68fd995e8dc55b3c5c7c3c188b8d"
+  },
+  {
+    "name": "MI_FI_Distance_DPSettlingTank",
+    "asset": "23b19dbed9320d05d170f2618568878ffe5e57bcd9d9c65df704b89d942510ad"
+  },
+  {
+    "name": "MI_FI_Distance_DPSlagGranulator",
+    "asset": "543c3a9105cc25433c9665b8cee3515540b9a2988494693d1851e9e4410ac526"
+  },
+  {
+    "name": "MI_FI_Distance_DPSolventStill",
+    "asset": "3df622bd4d258f90d41c3370ea995cf3efbb3f975b2825448f530d4768bee449"
+  },
+  {
+    "name": "MI_FI_Distance_DPSteelConverter",
+    "asset": "7663c87a3816819e1cb28b10aa480c738123fb9b513d1695eb855f2655feb448"
+  },
+  {
+    "name": "MI_FI_Distance_DPSurfaceCondenser",
+    "asset": "a1fd804416f3d746499d773bdab8fae4f3002ceb2ad975cb20504859c0408385"
+  },
+  {
+    "name": "MI_FI_Distance_DPTarStill",
+    "asset": "82912398848218946cd6f43052a6dba0b572ad58036f349d45f5ea37fae4837e"
+  },
+  {
+    "name": "MI_FI_Distance_DPTimberSplitter",
+    "asset": "b404c9bc1c9cd13496b5c736febef13028db3420089d6b671fcd7891502a5630"
+  },
+  {
+    "name": "MI_FI_Distance_DPTransportWorkshop",
+    "asset": "7196c03a998fd5f4fd0207613de75de793bc46226f364b50f3ea5a6adf8838b4"
+  },
+  {
+    "name": "MI_FI_Distance_DPTunnelKiln",
+    "asset": "cc917ee9c44832fb2de29989411bd08b312818009a6e504229b54f3ae11e4027"
+  },
+  {
+    "name": "MI_FI_Distance_DPWheelLathe",
+    "asset": "65bbed3a06b04d1cefa2931407fa2c42b48be7ef9591ccc1bb67a56d0fdaf229"
+  },
+  {
+    "name": "MI_FI_Distance_DPWorkshopBench",
+    "asset": "0c8a2e52eadb95f27cf82f7610be5911c7ddc452f74aa69681fbafa3e064b1c5"
+  },
+  {
+    "name": "MI_FI_Distance_Filler",
+    "asset": "e66800582b4b9c2055d45e0c7a8e5a7dd8d157d227eb56dfe069251ada4054c2"
+  },
+  {
+    "name": "MI_FI_Distance_Fittingtable",
+    "asset": "4b7dd20a8c438934db6bf4cece0bdbc859201c556ab558f6024b5b030fe365ac"
+  },
+  {
+    "name": "MI_FI_Distance_Fractionator",
+    "asset": "c6a524a7924efdc0f182b6e867e3c1db64c0e6ba6b2f56a5c1d6c71531f7dd99"
+  },
+  {
+    "name": "MI_FI_Distance_Gantry",
+    "asset": "9c557893731d6792f9dfbd0d18b91ace0946199e3e14f0d9dbed2e0dd35b2868"
+  },
+  {
+    "name": "MI_FI_Distance_Hearth",
+    "asset": "915e6c00ac6002de12eb0926583b531e68b102b96bb92a9098c8b9496daf444b"
+  },
+  {
+    "name": "MI_FI_Distance_HighMast",
+    "asset": "40e675d94566d13f2ad2bdb77b384aa289c741ed8d54aa9a885f4c51e1b58d42"
+  },
+  {
+    "name": "MI_FI_Distance_Imprinter",
+    "asset": "5cd21b801ad98e7454884334b94e4e09616e45c12d47f872fec6c06344cb64e7"
+  },
+  {
+    "name": "MI_FI_Distance_Kiln",
+    "asset": "748a54546801d7bbdd85118f92b6c74cbed434bb934c5b85ddcfe38dfd1c874f"
+  },
+  {
+    "name": "MI_FI_Distance_Melttower",
+    "asset": "5150a31f1788cf28c7b59bce3d6a55a273a51342dcca6656b60e61787bb3ba3a"
+  },
+  {
+    "name": "MI_FI_Distance_MineHead",
+    "asset": "752ea8af8b9ec9b07354721e283742c910912adc9b662fec7f77bf731de3d9db"
+  },
+  {
+    "name": "MI_FI_Distance_Mixer",
+    "asset": "2e594b3f86d5c994b959649943587067fb51d8de5820b644a6244e1f5b516a6b"
+  },
+  {
+    "name": "MI_FI_Distance_OilMill",
+    "asset": "62eecb5e93b5322d69e278a00aa1d196d71c1f0703672bdebc334ada5a704d3f"
+  },
+  {
+    "name": "MI_FI_Distance_Preheater",
+    "asset": "eeaa7b323000fbccaa565e76acb88deef74dc5b5dd47acd678aad9d9dcfaa008"
+  },
+  {
+    "name": "MI_FI_Distance_Reactor",
+    "asset": "233b1503dab2087a2513180e6d6aa73d5b27a4b71a91c6c85a48cc4e03762e75"
+  },
+  {
+    "name": "MI_FI_Distance_RidgeRotor",
+    "asset": "c44aa291c6fa9c785e636fa6937ea6b4feb1ffd98024577aacabaae85673c3af"
+  },
+  {
+    "name": "MI_FI_Distance_Rollstand",
+    "asset": "94c69d83cef03086189756d2366d81b6da76108fb8c85f34aea4c2c932832e01"
+  },
+  {
+    "name": "MI_FI_Distance_Ropeway",
+    "asset": "9a3d226dbc570ee6edbac238f97cd9a1722127b279e279a692d1ca5d4d498c8c"
+  },
+  {
+    "name": "MI_FI_Distance_Settler",
+    "asset": "780dbaf742a2a4f4d51d8de67912ad9655e33a6b349890f04510c8bcce1426fd"
+  },
+  {
+    "name": "MI_FI_Distance_Shaker",
+    "asset": "c66664e781a122ecdefcb9d94af48ef0b4612cb1f37969b4b815e6b1b6cd0c3f"
+  },
+  {
+    "name": "MI_FI_Distance_SteamTurbine",
+    "asset": "04913f46b21c83aa5e340843af60c1e881062f0a0be6d74e40c276dab68d2f66"
+  },
+  {
+    "name": "MI_FI_Distance_Still",
+    "asset": "57c2e888dcef55f7bf7bec0fa958c1bb509786d375d700857cbe163fb7a9c7c5"
+  },
+  {
+    "name": "MI_FI_Distance_Toolbench",
+    "asset": "6c49579e17a874580c770c26bb24fe4bed3dafb13c3eb1dd08c74e41a9ba9757"
+  },
+  {
+    "name": "MI_FI_Distance_Transmuter",
+    "asset": "8c07f2021fa0182cc7a63ddbde94c0aa032ac14f7abde63c60807b8d7f2415ed"
+  },
+  {
+    "name": "MI_FI_Distance_Washdeck",
+    "asset": "09878f46626268986faa3dbc259b64c32015fb4952aed4af91fe6b792e0ffc1b"
+  },
+  {
+    "name": "MI_FI_Distance_Wetassembly",
+    "asset": "001d03bc6a28f02bf12bc963c764aaed291abd0f04431c4b099b3c2699fa35df"
+  },
+  {
+    "name": "M_FI_Distance",
+    "asset": "f44a1f1b5871d237797964e32c5f4baded52ec52cfc43d117c0f999a19fe6748"
+  },
+  {
+    "name": "SM_Drive_Accelerator_10",
+    "asset": "658b7859f6502a168e84e36a4007430396c2b4cdf307bbbfd88cde8ce43ef5e6",
+    "original": "0995a433d6ec44515907de9e57c6d375f742bb7c7e8fd063fd8f4dc52fb56aaa",
+    "triangles": [
+      3840,
+      1996,
+      806,
+      326
+    ],
+    "screens": [
+      1.0,
+      0.085,
+      0.034,
+      0.013
+    ]
+  },
+  {
+    "name": "SM_Drive_Accelerator_7",
+    "asset": "da4a0f86b43e34383b77ddfe5ac108ee019881f563b1c7b391e6b6bae337d1e5",
+    "original": "feda4d4914a81f322ab8aca9bea0c2d6d11878d5e30e4b56dd0e5d0c64031c6a",
+    "triangles": [
+      3840,
+      1996,
+      806,
+      326
+    ],
+    "screens": [
+      1.0,
+      0.085,
+      0.034,
+      0.013
+    ]
+  },
+  {
+    "name": "SM_Drive_Accelerator_8",
+    "asset": "151cd8d0ecd1bda349584b4221a0d3fc738c1829ffd0bc057d58c9929e9d321a",
+    "original": "55ca49d04c76e532e9671c10e8fc57d15bc72ecef98b6c4c648ea597ef7a7f6f",
+    "triangles": [
+      3840,
+      1996,
+      806,
+      326
+    ],
+    "screens": [
+      1.0,
+      0.085,
+      0.034,
+      0.013
+    ]
+  },
+  {
+    "name": "SM_Drive_Accelerator_9",
+    "asset": "ec6a4eb2b2552759566e7411243f04b9fd56f7d9a384ed59aee12cd5d77ec9be",
+    "original": "7f6fac454ac561c841eedbb780ed0f38ddfa5196af0d33e86b7642195ebb5031",
+    "triangles": [
+      3840,
+      1996,
+      806,
+      326
+    ],
+    "screens": [
+      1.0,
+      0.085,
+      0.034,
+      0.013
+    ]
+  },
+  {
+    "name": "SM_Drive_Alloypot_11",
+    "asset": "7d713f87e54ab08f0a77ea8a734000a5ba5b3262b128133f205a203caff8f8c5",
+    "original": "2af383d9f14572311ba5c262ecdba670d9d1fc7c9d7f8ae3d874d683cdf67854",
+    "triangles": [
+      1188,
+      522,
+      190
+    ],
+    "screens": [
+      1.0,
+      0.061,
+      0.02
+    ]
+  },
+  {
+    "name": "SM_Drive_Alloypot_19",
+    "asset": "610e44c2403206a44744de35184b9bff84da1e858c24775b6d4325e4a7f804b5",
+    "original": "6b0a4722b5f2a428626b5ecff8d298d2444af1a8becdbfc91f3cffe97281b625",
+    "triangles": [
+      1188,
+      522,
+      190
+    ],
+    "screens": [
+      1.0,
+      0.061,
+      0.02
+    ]
+  },
+  {
+    "name": "SM_Drive_Alloypot_22",
+    "asset": "73207d9a7ee1c7b61f6f373e13c9527f5780bdd59f33032420874c9097407edb",
+    "original": "57fda2b754966295a96b06eda113062d2dee6848e12270fadabe05e38f92270a",
+    "triangles": [
+      1188,
+      522,
+      191
+    ],
+    "screens": [
+      1.0,
+      0.061,
+      0.02
+    ]
+  },
+  {
+    "name": "SM_Drive_Alloypot_8",
+    "asset": "ec439f8f95f8b66de395b00a5a99fe159d0ff3ff2567af26d33bc2289b4d8dc3",
+    "original": "8150333f4a45bd4218a5353f1b6813641c389e3d7e09a0395a80827aa08ba41a",
+    "triangles": [
+      1188,
+      522,
+      191
+    ],
+    "screens": [
+      1.0,
+      0.061,
+      0.02
+    ]
+  },
+  {
+    "name": "SM_Drive_Boiler_10",
+    "asset": "730371366a21bc5a273b189ea1ed2ad56aad95f0583c9502d171f990f3631f46",
+    "original": "5217fde54fa869f7cf176f2cb4b81daa260b9a310ec338b8c4169d6a71d7b502",
+    "triangles": [
+      196,
+      64
+    ],
+    "screens": [
+      1.0,
+      0.032
+    ]
+  },
+  {
+    "name": "SM_Drive_Boiler_9",
+    "asset": "69843bcfc521c48674df732e4e86b3b3219d29a2dbba3fb16e372fb3370612eb",
+    "original": "edbc4c7dbec0f5c55c9b467ada30d88c1c3da196daabcea01c1a6d6c2eef32c4",
+    "triangles": [
+      7208,
+      3748,
+      1514,
+      612
+    ],
+    "screens": [
+      1.0,
+      0.085,
+      0.034,
+      0.013
+    ]
+  },
+  {
+    "name": "SM_Drive_Breaker_10",
+    "asset": "71459e99ee3f813127b893aefeda263723c2b0529fef2b91d33dfc652bf3ceea",
+    "original": "3af51efb7b9d09db274b4902cc5573686b1eff8b519915d96142b8728f999aa5",
+    "triangles": [
+      220,
+      72
+    ],
+    "screens": [
+      1.0,
+      0.032
+    ]
+  },
+  {
+    "name": "SM_Drive_Breaker_11",
+    "asset": "a7d23df1497e58e5a6815ae0cf41b4599d2975fe26ff4703859724e9e690c99a",
+    "original": "77eb8425612eadd912aa89bf85384bcc5ae1b7b3a9c0211dcef07744315af4b6",
+    "triangles": [
+      220,
+      72
+    ],
+    "screens": [
+      1.0,
+      0.032
+    ]
+  },
+  {
+    "name": "SM_Drive_Breaker_4",
+    "asset": "1e4a9884df079794478f9fee84be60f675f637033bcf580bbe0d716ef1ac36b5",
+    "original": "a88f298dbdb9b49c6887bd00be2d73ffb7e3cb2f5ad505affc40af16a146947d",
+    "triangles": [
+      348,
+      114
+    ],
+    "screens": [
+      1.0,
+      0.032
+    ]
+  },
+  {
+    "name": "SM_Drive_Breaker_5",
+    "asset": "17dc2ed67954adbc9bf10c7d24dd866a60d9c18d999a213f66bdc2604ab69c56",
+    "original": "2c239e9ce9f505881874e5bf059241087d7e1d60cf0b2fc21aa2b536f74361af",
+    "triangles": [
+      348,
+      114
+    ],
+    "screens": [
+      1.0,
+      0.032
+    ]
+  },
+  {
+    "name": "SM_Drive_Breaker_7",
+    "asset": "8ad5dc958920ba24f05fc9607c4014f429ec51b5a44ecac0fe354607ae400cf4",
+    "original": "d1187063bf5a7d7bc393bb593e5f3154ef7697fbbb41d11d141dcde599b55966",
+    "triangles": [
+      220,
+      72
+    ],
+    "screens": [
+      1.0,
+      0.032
+    ]
+  },
+  {
+    "name": "SM_Drive_Breaker_8",
+    "asset": "8d302210dcc40ffa243e3b65b123337e184efd28605c9ccd154b57fe7c7f4d42",
+    "original": "cbc82663fcb2d23a071019335bdd16485fd7bc6e1dcab19bd896a668844b0e2d",
+    "triangles": [
+      220,
+      72
+    ],
+    "screens": [
+      1.0,
+      0.032
+    ]
+  },
+  {
+    "name": "SM_Drive_Castingwheel_17",
+    "asset": "40fe84d242c72798a7e7068a2a907ab7b05a3dbe583ce47dc8d1a0d3eefeb11e",
+    "original": "afdde8051f8ef47a947b116076cbe52e7a512ed1d016872333a5a2c57a501efb",
+    "triangles": [
+      212,
+      70
+    ],
+    "screens": [
+      1.0,
+      0.032
+    ]
+  },
+  {
+    "name": "SM_Drive_Castingwheel_3",
+    "asset": "75e23847e8046c0e905632cb4a9bced002a81a376f07979efb465ce81b9e2f5e",
+    "original": "eb9505d797e68223415aa17a967b23fb847e87970b5509afd9948ffaae14bbf2",
+    "triangles": [
+      684,
+      226
+    ],
+    "screens": [
+      1.0,
+      0.032
+    ]
+  },
+  {
+    "name": "SM_Drive_Cleanbench_11",
+    "asset": "98b6ef437c1bcddd976795011ff01c84315e5e122b955e6a40ad7f38e8d47444",
+    "original": "6a1d1538ea61c2445b4c4e81ec83f9ac01de32d43a27f4b07596813aaf1d5b10",
+    "triangles": [
+      220,
+      72
+    ],
+    "screens": [
+      1.0,
+      0.032
+    ]
+  },
+  {
+    "name": "SM_Drive_Cleanbench_12",
+    "asset": "1b6ac77ea47900f953fff9cb9f16469bd21a5dc23af74baeacf7f33288578395",
+    "original": "9234bbd636bf66729efe048a709d05815d903e3fed1b6e304caf0f1ea19ed653",
+    "triangles": [
+      280,
+      92
+    ],
+    "screens": [
+      1.0,
+      0.032
+    ]
+  },
+  {
+    "name": "SM_Drive_Cleanbench_15",
+    "asset": "cfd8cb8110bda1cbf7c0754c954b0c8ace7f2e79b971565c3630568994bb4c5c",
+    "original": "db2cbfe0254e9a1adaeb313951cd56300d92d7e819bb30476cc49a45b2285059",
+    "triangles": [
+      4080,
+      2122,
+      856,
+      346
+    ],
+    "screens": [
+      1.0,
+      0.085,
+      0.034,
+      0.013
+    ]
+  },
+  {
+    "name": "SM_Drive_Cleanbench_17",
+    "asset": "448e5b2644cc3701b0987ab2795639c04b9520283af4dd4b958e981086fd844b",
+    "original": "18d5820f4765d17914cdb3c13252e825b6e2ece6594aa5dfcb35758457dc64e5",
+    "triangles": [
+      4080,
+      2122,
+      856,
+      346
+    ],
+    "screens": [
+      1.0,
+      0.085,
+      0.034,
+      0.013
+    ]
+  },
+  {
+    "name": "SM_Drive_Cleanbench_2",
+    "asset": "8d41a3337278a2c487e3a9cca133f865ebe89a19910e7f662759c8fdaca51ea8",
+    "original": "ababa39533694c6cb1354d99d8768e43f5d37841976922734e713a30b2f52ba1",
+    "triangles": [
+      3652,
+      1899,
+      766,
+      310
+    ],
+    "screens": [
+      1.0,
+      0.085,
+      0.034,
+      0.013
+    ]
+  },
+  {
+    "name": "SM_Drive_Cleanbench_3",
+    "asset": "4ca4b4a8882bb011dd14b1c333f3bbb7a1b55bcf79a49e2174adc79bb1b49461",
+    "original": "888c2e3dc50b301067d9daafd3dea9748b827dd37a54ea255f2135d81281f34a",
+    "triangles": [
+      5984,
+      3112,
+      1256,
+      508
+    ],
+    "screens": [
+      1.0,
+      0.085,
+      0.034,
+      0.013
+    ]
+  },
+  {
+    "name": "SM_Drive_Cleanbench_5",
+    "asset": "175e99e2bd4f3372ece2f842304b89bafe40bc13310a7ce5fe7c7501ca1afb9f",
+    "original": "8b3151af37472d4fedffc046f3568911373441845286ba5afb7e215eb8173da2",
+    "triangles": [
+      864,
+      380,
+      136
+    ],
+    "screens": [
+      1.0,
+      0.061,
+      0.02
+    ]
+  },
+  {
+    "name": "SM_Drive_Cleanbench_8",
+    "asset": "a74064ce87a9a91ee523afb5b2f94787390ec63ec6cf423c90d17e2e9b42baeb",
+    "original": "b6ed6ab0e599e26d9229fe28e8baf98300582ac7aa047835093d8c6a1b12b9c3",
+    "triangles": [
+      220,
+      72
+    ],
+    "screens": [
+      1.0,
+      0.032
+    ]
+  },
+  {
+    "name": "SM_Drive_Cylindermill_14",
+    "asset": "a1e1278bd4251a52ab1ea9d9ceb8762665695b19f6eb6c9f9bfcc0950c23d99f",
+    "original": "a225cc2ceda7ee40b2aea2c7102e3c3c13e4d1c85bef1321e9a861cc1a3c272c",
+    "triangles": [
+      352,
+      116
+    ],
+    "screens": [
+      1.0,
+      0.032
+    ]
+  },
+  {
+    "name": "SM_Drive_Cylindermill_15",
+    "asset": "bd96e3a7cef5e1c2fd54589c47462ac34f385ff211e958cf0957a67cd1544031",
+    "original": "75983c52cee5bb547986f7c3f59fc09a6edab84622816a66e5c17e20ce8b98c9",
+    "triangles": [
+      352,
+      116
+    ],
+    "screens": [
+      1.0,
+      0.032
+    ]
+  },
+  {
+    "name": "SM_Drive_Cylindermill_16",
+    "asset": "f7f37a478151fe2112b67f8311659c00dae71cfd9a8f2bc9339997328e0ed7e8",
+    "original": "2f602a58c5d2b5b8b773269864396760ffc62118fc5016b3e5e6cd134b0e3de8",
+    "triangles": [
+      352,
+      116
+    ],
+    "screens": [
+      1.0,
+      0.032
+    ]
+  },
+  {
+    "name": "SM_Drive_Cylindermill_17",
+    "asset": "a0e179a7b16d24b4faa076ca8e64b0aacf75a133b85204759cc449e76ba1054c",
+    "original": "bfe0abcad8c3a478504250f7b83fc8e3a9adcb537fd50b6ee15574c8f46bd936",
+    "triangles": [
+      352,
+      116
+    ],
+    "screens": [
+      1.0,
+      0.032
+    ]
+  },
+  {
+    "name": "SM_Drive_Cylindermill_18",
+    "asset": "690f0dbdb303a018f9b0616ed4966abf05100cca4abee62cd7c518d0374eaf4f",
+    "original": "73814b6d4bbf76e411869d6294331a9e9ef1a6ad74fc066d8bf659a8114ee32a",
+    "triangles": [
+      352,
+      116
+    ],
+    "screens": [
+      1.0,
+      0.032
+    ]
+  },
+  {
+    "name": "SM_Drive_Cylindermill_19",
+    "asset": "42c53c670f91cae342a2484c3c544a0b0c5738fe6e0272e38dd93b2df89fcc45",
+    "original": "8e16de415d74da937fa1b56aff4606e4f03c89fb053eee5a9ba348036422952a",
+    "triangles": [
+      352,
+      116
+    ],
+    "screens": [
+      1.0,
+      0.032
+    ]
+  },
+  {
+    "name": "SM_Drive_Cylindermill_20",
+    "asset": "0adcde3f74804b1934c6ec322f70af9c204472af2cda9ca5d9368881709fc781",
+    "original": "efb2349229427c732b2f5b44aca64925749da0fa7441c0a295e57753bb4d66f3",
+    "triangles": [
+      352,
+      116
+    ],
+    "screens": [
+      1.0,
+      0.032
+    ]
+  },
+  {
+    "name": "SM_Drive_Cylindermill_21",
+    "asset": "9d2e7144bb7e50d3a759a8c0103935e9cd089398b1a9d8589ce9a03a050cdd63",
+    "original": "1f87b4d1585eb40bc0dbac2773020f035a23264d9eaf132b37099c0544e957f7",
+    "triangles": [
+      352,
+      116
+    ],
+    "screens": [
+      1.0,
+      0.032
+    ]
+  },
+  {
+    "name": "SM_Drive_Cylindermill_22",
+    "asset": "af376e09cba98e2fc656026c74c86c58aa1aff8a552c6a6d6b9ab9fac5cff06d",
+    "original": "cbcfc87213eeae9040127353d37c4fa5e73fb5dea24d3b4fa34efdcd979c85f8",
+    "triangles": [
+      352,
+      116
+    ],
+    "screens": [
+      1.0,
+      0.032
+    ]
+  },
+  {
+    "name": "SM_Drive_Cylindermill_7",
+    "asset": "82b698872b56e6b317cbd4e570144ebc2adb1a5bcec0aa280676a61ed5abeb73",
+    "original": "84a2d676c21f1dd913bd812553b9d0e9a016996175b370cb235a968a58151f54",
+    "triangles": [
+      6908,
+      3592,
+      1450,
+      588
+    ],
+    "screens": [
+      1.0,
+      0.085,
+      0.034,
+      0.013
+    ]
+  },
+  {
+    "name": "SM_Drive_Cylindermill_8",
+    "asset": "3ea41b804539e8591fc00c3ab90a7714d47874864460fa114de8991ae1f5b178",
+    "original": "a0f448eaa3044c8211b3b901605d1846dfff58e36ca592942363e4a1b0d2001b",
+    "triangles": [
+      6908,
+      3592,
+      1450,
+      588
+    ],
+    "screens": [
+      1.0,
+      0.085,
+      0.034,
+      0.013
+    ]
+  },
+  {
+    "name": "SM_Drive_Cylindermill_9",
+    "asset": "12dfdbe12c648dfeb4eca7f891193f7e24c3ee0a5a1969f5549021d7ede81d7f",
+    "original": "49b089a322e966097b7347183ee89e4e33d10c605b2adc94a667fe0530709045",
+    "triangles": [
+      208,
+      68
+    ],
+    "screens": [
+      1.0,
+      0.032
+    ]
+  },
+  {
+    "name": "SM_Drive_DPAirCompressor_5",
+    "asset": "dd48740b8a3df4bbcea1e61b8eac9ea3ed2f9739d3c42c6c72aaac1634bb97ce",
+    "original": "6d8458b7f2369563aabea6ae3ce9818b9f34151f3822c733b44b03649f302605",
+    "triangles": [
+      3656,
+      1902,
+      768,
+      310
+    ],
+    "screens": [
+      1.0,
+      0.085,
+      0.034,
+      0.013
+    ]
+  },
+  {
+    "name": "SM_Drive_DPAirCompressor_6",
+    "asset": "462a32de4555a024f16990ab0ee14093d64c03fcc5d5ad590b7ec1207d074afd",
+    "original": "e115dea2edc02553ca896188d20e308c2a14ec793a049b22dc3584cba348d2dc",
+    "triangles": [
+      3656,
+      1902,
+      768,
+      310
+    ],
+    "screens": [
+      1.0,
+      0.085,
+      0.034,
+      0.013
+    ]
+  },
+  {
+    "name": "SM_Drive_DPAirCompressor_7",
+    "asset": "f6af3a8cd96bd4c34adde5984c3d21790d04ffd117b86a13f121034ad9d8851c",
+    "original": "dbdfc8c38c1a552d3ad26269eeb3cfd92b253bc2ecafea5e6ab04c71f973afb5",
+    "triangles": [
+      3656,
+      1902,
+      768,
+      310
+    ],
+    "screens": [
+      1.0,
+      0.085,
+      0.034,
+      0.013
+    ]
+  },
+  {
+    "name": "SM_Drive_DPAirCondenser_4",
+    "asset": "43f975f4d3cba16d758f25f901e76638b3389a03af1375f19c68f59a0c38ded9",
+    "original": "740d913824248649b5ef6583ba3a203e5b72c03232b7b7b840df2a0e79ffc626",
+    "triangles": [
+      6708,
+      3488,
+      1408,
+      570
+    ],
+    "screens": [
+      1.0,
+      0.085,
+      0.034,
+      0.013
+    ]
+  },
+  {
+    "name": "SM_Drive_DPAirCondenser_5",
+    "asset": "1fad00b34576cb304d0fafdb136db1061043b38d0439ceec80f95b8f924bb0ab",
+    "original": "baaee27d463862502b97cee80ac66d547ba6e15c8ca5982862da59b2245b91db",
+    "triangles": [
+      6708,
+      3488,
+      1408,
+      570
+    ],
+    "screens": [
+      1.0,
+      0.085,
+      0.034,
+      0.013
+    ]
+  },
+  {
+    "name": "SM_Drive_DPAirCondenser_6",
+    "asset": "b847dd83b3923579927bcdcf2b3682c2ae4478ca94a63b235b69be132288efc3",
+    "original": "35146d2b44ce09f5e2e59564d1f60e721d92dd86d3afe193d29fe4ee9e1f3e03",
+    "triangles": [
+      6708,
+      3488,
+      1408,
+      570
+    ],
+    "screens": [
+      1.0,
+      0.085,
+      0.034,
+      0.013
+    ]
+  },
+  {
+    "name": "SM_Drive_DPAirCondenser_7",
+    "asset": "9b4163daac4e71186f29f95f219af1a4d72e9030210f2eefd4b6b4c976416431",
+    "original": "11f92f97986fd6d3968f29a01f5976dcfba784475049cca63d7a1e12428942b5",
+    "triangles": [
+      6708,
+      3488,
+      1408,
+      570
+    ],
+    "screens": [
+      1.0,
+      0.085,
+      0.034,
+      0.013
+    ]
+  },
+  {
+    "name": "SM_Drive_DPAnnealingLehr_4",
+    "asset": "963f80daf507df51a2bea8267a526828fed33efffa728500a739c3d4487b202a",
+    "original": "65acdb5b24ea6a40a756e2aafa07a9e0ff93f7b97c53fe515b700ede23516d7c",
+    "triangles": [
+      2436,
+      1072,
+      390
+    ],
+    "screens": [
+      1.0,
+      0.061,
+      0.02
+    ]
+  },
+  {
+    "name": "SM_Drive_DPAnnealingLehr_7",
+    "asset": "bf5d6cf228b91a11c821fc68d982351e8d822b693b17a0811c4ac87e4032fc7f",
+    "original": "d3824baf1cb2f61ecdba35ebb8049ce0a02abb0322696cbebd40ce3e7c96db46",
+    "triangles": [
+      6320,
+      3286,
+      1328,
+      538
+    ],
+    "screens": [
+      1.0,
+      0.085,
+      0.034,
+      0.013
+    ]
+  },
+  {
+    "name": "SM_Drive_DPBlastFurnace_4",
+    "asset": "e7b1985317baf161ca4fc47af1d24abf4cf579ab4c5c7d30b26539ed3a145638",
+    "original": "7502725676c4f3432a316c06236dcd0cd378888cefc5d7485dc694e1e52f034c",
+    "triangles": [
+      1004,
+      442,
+      160
+    ],
+    "screens": [
+      1.0,
+      0.061,
+      0.02
+    ]
+  },
+  {
+    "name": "SM_Drive_DPBlastFurnace_5",
+    "asset": "7fd09ea13408ce6a6bb719069132c0ae065d4c09179c5a05fec3311bc2eb302e",
+    "original": "c470446dfa4e5e8bb281786150b883a47e4a7d4e569a43ce69b336796f964944",
+    "triangles": [
+      1268,
+      558,
+      202
+    ],
+    "screens": [
+      1.0,
+      0.061,
+      0.02
+    ]
+  },
+  {
+    "name": "SM_Drive_DPBlastFurnace_6",
+    "asset": "8757261c3526c014b05d115ec076785c0835350aeb2872308389b64a9eed2ac1",
+    "original": "fb312046e4cb8db2cc0d9b154cfca4078ee338213428aecdde612b6479e7151c",
+    "triangles": [
+      260,
+      86
+    ],
+    "screens": [
+      1.0,
+      0.032
+    ]
+  },
+  {
+    "name": "SM_Drive_DPBlastFurnace_8",
+    "asset": "f4abd3d320f835ad79a489307f379c190278afdb832bd39352db3acffd9c1009",
+    "original": "dd334e292e2c88032c653958530a4d0c79531dc7cee7737c0faf9fc21782c759",
+    "triangles": [
+      232,
+      76
+    ],
+    "screens": [
+      1.0,
+      0.032
+    ]
+  },
+  {
+    "name": "SM_Drive_DPCalibrationBench_10",
+    "asset": "d255b02fe9f3f7c8edcbea8072657e1bf2af453069cb5cf6a472676e0d8b0377",
+    "original": "46fd7bc7d042dad49bfba04a81461d4181587ebbb5feaa46ca1d4374fa7360c2",
+    "triangles": [
+      784,
+      344,
+      126
+    ],
+    "screens": [
+      1.0,
+      0.061,
+      0.02
+    ]
+  },
+  {
+    "name": "SM_Drive_DPCalibrationBench_11",
+    "asset": "cd3de302e925d2750cc7a89de7936384269e0a6522aa1ab96289cd7f68ea69d2",
+    "original": "5faf1ab54adaa08e23fb22c3a73856f27389d7b65fe8a26481e2a29783e103ce",
+    "triangles": [
+      784,
+      344,
+      126
+    ],
+    "screens": [
+      1.0,
+      0.061,
+      0.02
+    ]
+  },
+  {
+    "name": "SM_Drive_DPCalibrationBench_4",
+    "asset": "26dca46dc6879f6aebf968897ab1b30691ebac5b780657a8998659a8bc35eec1",
+    "original": "ae3fe97983d55108ba01d863407170be37c5fc4f89075759856d8ebc781af949",
+    "triangles": [
+      3108,
+      1616,
+      652,
+      264
+    ],
+    "screens": [
+      1.0,
+      0.085,
+      0.034,
+      0.013
+    ]
+  },
+  {
+    "name": "SM_Drive_DPCalibrationBench_5",
+    "asset": "24f59f9350becc75e7a2b3a507e902d9dd76a9dbc19da6bc5f292114e30fa71c",
+    "original": "b0735b3862a1ca5be9d607f54a3d9ab9ef9a9eec3e6dde4e3abff15d3e926405",
+    "triangles": [
+      376,
+      124
+    ],
+    "screens": [
+      1.0,
+      0.032
+    ]
+  },
+  {
+    "name": "SM_Drive_DPCalibrationBench_6",
+    "asset": "64e20480357150ff99fe0f79d4cbb1c74edae279dd24e59606879f7b0cd651ef",
+    "original": "2152529ddd8765a62fc9f731e3720239ed5ed5b8b60f37a06b124f681f4dffb7",
+    "triangles": [
+      420,
+      138
+    ],
+    "screens": [
+      1.0,
+      0.032
+    ]
+  },
+  {
+    "name": "SM_Drive_DPCalibrationBench_7",
+    "asset": "910a8fad1137aa36edd29b6753172977e15286262614f364b3cfeaace7f6b2d8",
+    "original": "398f0c1be380b1bdf4687fbd7c3a6a38dc771330cfb505768e4eb13db071e639",
+    "triangles": [
+      376,
+      124
+    ],
+    "screens": [
+      1.0,
+      0.032
+    ]
+  },
+  {
+    "name": "SM_Drive_DPCalibrationBench_8",
+    "asset": "313dbc757af09ff9f802dc1f4d15974743b725cd32870f8fcda133bcd32cfd76",
+    "original": "f1628f9eee2b3df5ddcab95caa036310ae06e87ca996e12845a3e018bfecc44b",
+    "triangles": [
+      730,
+      240
+    ],
+    "screens": [
+      1.0,
+      0.032
+    ]
+  },
+  {
+    "name": "SM_Drive_DPCalibrationBench_9",
+    "asset": "7d163e55dff1153ce98794ca8f2c5247eaf5c53f61dada9d64bfaec7eb67d2ab",
+    "original": "3b74e3fbed0c5ce5ce887ae9a5924d8b315e5e1bba06f0294c15e6195aee6fe7",
+    "triangles": [
+      2432,
+      1070,
+      390
+    ],
+    "screens": [
+      1.0,
+      0.061,
+      0.02
+    ]
+  },
+  {
+    "name": "SM_Drive_DPCementMill_4",
+    "asset": "93155555dbe5c0a034f55407417ae6613bb45723856ff77ab2abe7c02b5c4945",
+    "original": "fcae7c38f3e7f898365fc2b553b54de4048d37b69c8316123552602ffcb7a77f",
+    "triangles": [
+      3836,
+      1994,
+      806,
+      326
+    ],
+    "screens": [
+      1.0,
+      0.085,
+      0.034,
+      0.013
+    ]
+  },
+  {
+    "name": "SM_Drive_DPClinkerCooler_5",
+    "asset": "bd6ada1fdef1c1c3e999008a9b504234a40ad1ad308cc6d023164f12e6bad627",
+    "original": "0f9d28f944b0b9ed3ecbba30d95439431fbfc620254b1c1bf371964208d07a30",
+    "triangles": [
+      6764,
+      3518,
+      1420,
+      574
+    ],
+    "screens": [
+      1.0,
+      0.085,
+      0.034,
+      0.013
+    ]
+  },
+  {
+    "name": "SM_Drive_DPClinkerCooler_6",
+    "asset": "af5690b0f753211ea984d7004689d4a2b856571e072235b21704b3474b99fa33",
+    "original": "9a15a87903be6d9ff2c919bba54f1f6cf45e09a2025829629c38238a9efb6f50",
+    "triangles": [
+      6764,
+      3518,
+      1420,
+      574
+    ],
+    "screens": [
+      1.0,
+      0.085,
+      0.034,
+      0.013
+    ]
+  },
+  {
+    "name": "SM_Drive_DPClinkerCooler_7",
+    "asset": "d9cc6bd1ca8bcde697847d14bca1f4928ecc4ed90daaafa4e70f9edba4605d4a",
+    "original": "fe5e978c495447e2cf12d1d70f2ea086afa25335eccc13d8e4eb1925294f6ab6",
+    "triangles": [
+      3604,
+      1874,
+      756,
+      306
+    ],
+    "screens": [
+      1.0,
+      0.085,
+      0.034,
+      0.013
+    ]
+  },
+  {
+    "name": "SM_Drive_DPCoilWinder_5",
+    "asset": "8c13f4c3404bbfb4be47f2a867085b11d794471fe197671194e2c72291082bde",
+    "original": "b623b22a9853b7be24b13769f307cc615501db78726fadc88a8d3e3be07fce46",
+    "triangles": [
+      6532,
+      3396,
+      1372,
+      556
+    ],
+    "screens": [
+      1.0,
+      0.085,
+      0.034,
+      0.013
+    ]
+  },
+  {
+    "name": "SM_Drive_DPCokeOvenBattery_4",
+    "asset": "c0d2c90dbe0076f4ec61e0eedcee28a6a06f3cb71da0bfe42ccfebb7dd8265e3",
+    "original": "d9b2d939f41e403570db0db7a791c7e278916fae188bd9215507a0911ffe042f",
+    "triangles": [
+      1800,
+      792,
+      288
+    ],
+    "screens": [
+      1.0,
+      0.061,
+      0.02
+    ]
+  },
+  {
+    "name": "SM_Drive_DPCokeOvenBattery_5",
+    "asset": "95571f77943ee7b4c2800db913bbe3853d9010fbd81fef87c2215a1a9cc4c058",
+    "original": "3601f3c533fe234947402e173c91480bb83bcd3a7e4cf950c900442b65a145b9",
+    "triangles": [
+      1800,
+      792,
+      288
+    ],
+    "screens": [
+      1.0,
+      0.061,
+      0.02
+    ]
+  },
+  {
+    "name": "SM_Drive_DPCokeOvenBattery_6",
+    "asset": "294bea5630e9a0c84b6bbd8dcd2eb96474b8e2d971aac79816ddfa9a11701d3a",
+    "original": "a0c9bfb1df1e980083cb6fc9055733d37838dd9b6d14a8783c137696ba042726",
+    "triangles": [
+      1800,
+      792,
+      288
+    ],
+    "screens": [
+      1.0,
+      0.061,
+      0.02
+    ]
+  },
+  {
+    "name": "SM_Drive_DPCokeOvenBattery_7",
+    "asset": "13ae1e8e473939c6be2591222dde3124794e5df37193e01fde7534f724f6fa5d",
+    "original": "c2356deb8047bff9f77dc25884d44b83e0a9b34e9f63c6e19ddc96ee14c3bd26",
+    "triangles": [
+      1800,
+      792,
+      288
+    ],
+    "screens": [
+      1.0,
+      0.061,
+      0.02
+    ]
+  },
+  {
+    "name": "SM_Drive_DPCokeOvenBattery_8",
+    "asset": "0a9af819a5842b366418e497fe21d968982e59ea7cbcf04ff458ba6a805229b4",
+    "original": "b43fb79dddb9d80a6e9ce613fd81a74734745db78dee18500cdd7160856633ae",
+    "triangles": [
+      1800,
+      792,
+      288
+    ],
+    "screens": [
+      1.0,
+      0.061,
+      0.02
+    ]
+  },
+  {
+    "name": "SM_Drive_DPContinuousCaster_4",
+    "asset": "eb3fdabdba5932883596cf7fcb41a1bbaf16ec8686773db9fc4df1d1a9ca4f07",
+    "original": "b5792a8919168f9caac3fe74a9a473d6c4781f862d8772bf89ec887099f4dd5a",
+    "triangles": [
+      488,
+      162
+    ],
+    "screens": [
+      1.0,
+      0.032
+    ]
+  },
+  {
+    "name": "SM_Drive_DPContinuousCaster_5",
+    "asset": "93d478b7d75b97d48a151f2b1aad0b5745260fb5380e1b80cd79d2f98ff10cc3",
+    "original": "d2a0c373894222a586e8a6a4437c3944f242583a6c8b9ce693a3041d79d05365",
+    "triangles": [
+      264,
+      88
+    ],
+    "screens": [
+      1.0,
+      0.032
+    ]
+  },
+  {
+    "name": "SM_Drive_DPCopperConverter_4",
+    "asset": "2e4c813c9a5dad037b7860ca8c8c885b44f16123854d313fe0e4235829130919",
+    "original": "801d6bf5c6b30467e144459e1bb6f45a7977e0f1168fbac6738ebc2eae9059a6",
+    "triangles": [
+      8008,
+      4164,
+      1682,
+      680
+    ],
+    "screens": [
+      1.0,
+      0.085,
+      0.034,
+      0.013
+    ]
+  },
+  {
+    "name": "SM_Drive_DPCopperConverter_5",
+    "asset": "5523387c62b42eb37d3fa5f22166a9408c7cd7eefe0fd5aec02753d9d10a411c",
+    "original": "4419b9e9941612bcabfb721832ea18dad1f78543e99b4e03c971ec2d577e5288",
+    "triangles": [
+      864,
+      380,
+      138
+    ],
+    "screens": [
+      1.0,
+      0.061,
+      0.02
+    ]
+  },
+  {
+    "name": "SM_Drive_DPCopperConverter_6",
+    "asset": "21b440f68aec35a9bda2f9104f7f7ce0b2dba1d16b86bd16fc0f29cad3905f27",
+    "original": "f46e6e4b4ce06bd493ddc83fc2aff1b3d1cdde523acc2939cda324cae8693244",
+    "triangles": [
+      568,
+      188
+    ],
+    "screens": [
+      1.0,
+      0.032
+    ]
+  },
+  {
+    "name": "SM_Drive_DPCopperConverter_7",
+    "asset": "1c08f7f7652127038ea69c92874830516ee6994609bd7a5f1d4167971f712565",
+    "original": "75c0c9a7ef283b70affa795c535ad7d1d61877c250e67d19091d9546397fe30f",
+    "triangles": [
+      276,
+      92
+    ],
+    "screens": [
+      1.0,
+      0.032
+    ]
+  },
+  {
+    "name": "SM_Drive_DPCopperConverter_8",
+    "asset": "911546ca8e595028028c998f5aacb1f6efe83b8f955f4ca8664e73fe451707b0",
+    "original": "9cb92f816fb56dc13cac6b0d5cafb981df6d116b8a784f10b63de589eb9ca8a4",
+    "triangles": [
+      728,
+      240
+    ],
+    "screens": [
+      1.0,
+      0.032
+    ]
+  },
+  {
+    "name": "SM_Drive_DPElectrolyticRecoveryCell_4",
+    "asset": "f166a04a9beb7a43b9a460b78d201a4037ffe8f03e35ec049c545120fbd9a419",
+    "original": "30b5b13fbdcf6d86f285ab199bc13787447873765e94d9ce38359964167bb675",
+    "triangles": [
+      2100,
+      924,
+      336
+    ],
+    "screens": [
+      1.0,
+      0.061,
+      0.02
+    ]
+  },
+  {
+    "name": "SM_Drive_DPElectrolyticRecoveryCell_5",
+    "asset": "dd06824022dfe893f80d0c830ae0fb47be8e95583154e8c685fcd8a68e3b1b34",
+    "original": "d3db975665a708e2f318966d43e3780b7e2479288cb268dfe0785d3bb0c92c20",
+    "triangles": [
+      376,
+      124
+    ],
+    "screens": [
+      1.0,
+      0.032
+    ]
+  },
+  {
+    "name": "SM_Drive_DPElectrolyticRecoveryCell_6",
+    "asset": "0fb9685957b53767cff426e25795d9a579848eb8d0dfbe58cac6ac63514950f4",
+    "original": "555d5ef257622f511efbcf485add566e39908c03a64eac2e73d4f5a25cd44fc6",
+    "triangles": [
+      1980,
+      872,
+      316
+    ],
+    "screens": [
+      1.0,
+      0.061,
+      0.02
+    ]
+  },
+  {
+    "name": "SM_Drive_DPEtchingLine_4",
+    "asset": "482f13985aafb20a536b2543a22feda9785de211adcebab163c5868a32241f11",
+    "original": "74380e8d8a891402bcfa84600e3d24a15893a5cd3fadaf57724cb9c3ccb5159a",
+    "triangles": [
+      2100,
+      924,
+      336
+    ],
+    "screens": [
+      1.0,
+      0.061,
+      0.02
+    ]
+  },
+  {
+    "name": "SM_Drive_DPEtchingLine_5",
+    "asset": "d367e6fce2d9e31639f213ab1624dca86483a16dc2b0cc18e31c4c6881d0000a",
+    "original": "aa03a48897b834f370c1ae98a760a92969475f5ce4b122915789a99dd69b547d",
+    "triangles": [
+      376,
+      124
+    ],
+    "screens": [
+      1.0,
+      0.032
+    ]
+  },
+  {
+    "name": "SM_Drive_DPEtchingLine_6",
+    "asset": "7e67a276a95ae1ebe0df4c1b9e661079c873a19e0a31467e24a9694a409791bf",
+    "original": "e8061c14b4736a6220f91ab64473b04f41208a0726eaa714a9e59657130ed0a2",
+    "triangles": [
+      13548,
+      7044,
+      2846,
+      1152
+    ],
+    "screens": [
+      1.0,
+      0.085,
+      0.034,
+      0.013
+    ]
+  },
+  {
+    "name": "SM_Drive_DPFibreBushing_4",
+    "asset": "5e944ae02fae94d06042685242e31a0e9a67673b9f3bc901f978392c42d4544c",
+    "original": "355c2083eb475689aab09af8131ffc07a8d0426a827b6295a666cfc5689ad80b",
+    "triangles": [
+      4320,
+      2246,
+      908,
+      368
+    ],
+    "screens": [
+      1.0,
+      0.085,
+      0.034,
+      0.013
+    ]
+  },
+  {
+    "name": "SM_Drive_DPFibreBushing_5",
+    "asset": "1a1cff05cafa10eab58b1cdc33b624a129eb9a96692844778694cdd8314d953b",
+    "original": "d0cf7837cb1622296dc2f2697b61a5929966c410ead6a1247dc35b58b8fe0a70",
+    "triangles": [
+      8540,
+      4438,
+      1794,
+      726
+    ],
+    "screens": [
+      1.0,
+      0.085,
+      0.034,
+      0.013
+    ]
+  },
+  {
+    "name": "SM_Drive_DPFibreBushing_6",
+    "asset": "eb3a68e2831bf78f651b7b17fd5360de1719cf1cbca53b154ce589a25f583f99",
+    "original": "3da0cb4f4a53b1eea8595c4ba898a035e8b52fcc0573024bb9baefbe057af7e9",
+    "triangles": [
+      2452,
+      1078,
+      393
+    ],
+    "screens": [
+      1.0,
+      0.061,
+      0.02
+    ]
+  },
+  {
+    "name": "SM_Drive_DPFibreGrader_4",
+    "asset": "33c34484eefadc94b0dfaeff53087ca1ac6380e4b272f90446da93f2e2501b23",
+    "original": "94aaeaecc4e49b5ed24c8aa97d120bbe7214faac0629395a4947bec227d2621a",
+    "triangles": [
+      13584,
+      7064,
+      2852,
+      1154
+    ],
+    "screens": [
+      1.0,
+      0.085,
+      0.034,
+      0.013
+    ]
+  },
+  {
+    "name": "SM_Drive_DPFibreGrader_5",
+    "asset": "58829df974b073e764cc2fbf84615dd26a34b31884d203ca573c65c1efa2fcad",
+    "original": "c9206d22455f7d97cead776bb94316ba16613dfc8360c553c3a1f1be6e648f76",
+    "triangles": [
+      5676,
+      2952,
+      1192,
+      482
+    ],
+    "screens": [
+      1.0,
+      0.085,
+      0.034,
+      0.013
+    ]
+  },
+  {
+    "name": "SM_Drive_DPFibreGrader_6",
+    "asset": "f543e2eadec9b69a6a5d3ef58fadc8eef2c093b1622acad1e7c185859d8bc399",
+    "original": "888a8c1e05b3e449993b4d15181bfb5ca27e930b83ea00379ec7c18dfb4b6fa7",
+    "triangles": [
+      1496,
+      658,
+      240
+    ],
+    "screens": [
+      1.0,
+      0.061,
+      0.02
+    ]
+  },
+  {
+    "name": "SM_Drive_DPFibreGrader_7",
+    "asset": "d21215067cb2b3cf817c3e65b675135d6247fa6f60981531c1f6ee2fc02cf02a",
+    "original": "c15004adcd2e1ea432790b4556c70d6d328fd62b733f1076614fd23c2473ff8c",
+    "triangles": [
+      1292,
+      568,
+      206
+    ],
+    "screens": [
+      1.0,
+      0.061,
+      0.02
+    ]
+  },
+  {
+    "name": "SM_Drive_DPFibreGrader_8",
+    "asset": "4bf6fdfed85d3975611a4cab30aa86f135d6e02758e712a9616952969befadb8",
+    "original": "ae3b76e1f0b1b439978f1208f4aa0e1da651abc59b599871e0496a275598fca6",
+    "triangles": [
+      1088,
+      478,
+      172
+    ],
+    "screens": [
+      1.0,
+      0.061,
+      0.02
+    ]
+  },
+  {
+    "name": "SM_Drive_DPFilterPress_13",
+    "asset": "ea374273966a89fcc912a432a57a0898511ce69076209d8322d0ca8286042f9a",
+    "original": "085b8a880df4a4859b148fe1818e2529c7e46ec2883e34edce9a67762dee6754",
+    "triangles": [
+      2856,
+      1256,
+      456
+    ],
+    "screens": [
+      1.0,
+      0.061,
+      0.02
+    ]
+  },
+  {
+    "name": "SM_Drive_DPFloatBath_4",
+    "asset": "a5ff15baf21184960c8259e71d40ef50c4114e5c3adf1006aff5e243a7eaf81e",
+    "original": "d7b7cd3e7b8bc50a37f66ed3c0537503a5955c52c7f5d9f82177b79b9e818cc8",
+    "triangles": [
+      3668,
+      1908,
+      770,
+      312
+    ],
+    "screens": [
+      1.0,
+      0.085,
+      0.034,
+      0.013
+    ]
+  },
+  {
+    "name": "SM_Drive_DPForgingHammer_4",
+    "asset": "30ab9d1760777a11778bfd19dd6dbb01a361d4aec25c8035c5e0a487d85c4fc8",
+    "original": "74033c4f199ce414ac3df960c2f0c81b34a15946be363d2750ee31aa340f295b",
+    "triangles": [
+      4692,
+      2440,
+      986,
+      398
+    ],
+    "screens": [
+      1.0,
+      0.085,
+      0.034,
+      0.013
+    ]
+  },
+  {
+    "name": "SM_Drive_DPForgingHammer_5",
+    "asset": "9593da0603bd27b79e746ee6c05d9e27dbabc27f66f1b4b8cda5c9cea11fb639",
+    "original": "5694a6f7346ca8375006e558e7f320f339e24f2b759030c4eacce838b72027e8",
+    "triangles": [
+      1628,
+      716,
+      260
+    ],
+    "screens": [
+      1.0,
+      0.061,
+      0.02
+    ]
+  },
+  {
+    "name": "SM_Drive_DPGlassFurnace_5",
+    "asset": "9d0732479146d4981a5c7ee88993d162c5d595ba0d67377ae551bdb64c75f4b5",
+    "original": "ee5ed11dd75bdab6764ec9a829748019f1d536256fd7b47228ae55b8216dc35e",
+    "triangles": [
+      1004,
+      442,
+      160
+    ],
+    "screens": [
+      1.0,
+      0.061,
+      0.02
+    ]
+  },
+  {
+    "name": "SM_Drive_DPGlassFurnace_6",
+    "asset": "1ef289a3ce33a89908555c41c5f6809b7eca11588381fa2db010a9a880d9cf38",
+    "original": "0597751038c66689a42c6905da38c7d6171c131aad1f22f45e0d04238fcb062e",
+    "triangles": [
+      1268,
+      558,
+      202
+    ],
+    "screens": [
+      1.0,
+      0.061,
+      0.02
+    ]
+  },
+  {
+    "name": "SM_Drive_DPLimeSlaker_6",
+    "asset": "976b7ae102294d1507a0d30fb1f50a659b37c8bab07b30faf311fa82fb77ffab",
+    "original": "0a6b56d1e470653af37452f8dc70fbb240b5eef3590fac225df80582c4cc5904",
+    "triangles": [
+      8064,
+      4194,
+      1694,
+      686
+    ],
+    "screens": [
+      1.0,
+      0.085,
+      0.034,
+      0.013
+    ]
+  },
+  {
+    "name": "SM_Drive_DPMatteSmelter_4",
+    "asset": "b12252da7c2d4ee533a4bbc0244bf48487251dc682ae776036e30973a4a5ed14",
+    "original": "bb526b4c99c2dc74a4bc27afc14e80f1d24cdee4b6c4b7315132b0d379c19853",
+    "triangles": [
+      1004,
+      442,
+      160
+    ],
+    "screens": [
+      1.0,
+      0.061,
+      0.02
+    ]
+  },
+  {
+    "name": "SM_Drive_DPMatteSmelter_5",
+    "asset": "d6fb50724b4027505a7809dc76638f92e52730519553deda01a4d86165238bf6",
+    "original": "2b5df94a97df7af0df5695501523b8f00c90a2b310314fe3485ac693d156419c",
+    "triangles": [
+      1268,
+      558,
+      202
+    ],
+    "screens": [
+      1.0,
+      0.061,
+      0.02
+    ]
+  },
+  {
+    "name": "SM_Drive_DPMatteSmelter_6",
+    "asset": "09e759a9e24d86aa105231e30f787c84adc8e359c6445944e77dd75a5b6bf72c",
+    "original": "0d6a08105543abb9366eafaf2087eae4f139e343b0b96b974d75383d667161d5",
+    "triangles": [
+      260,
+      86
+    ],
+    "screens": [
+      1.0,
+      0.032
+    ]
+  },
+  {
+    "name": "SM_Drive_DPMatteSmelter_8",
+    "asset": "a7e88b7de08cdde5f5a742459380a81d5a307c394df6335c75c24f0a80275890",
+    "original": "95da9cf939662bea67b988bf4bf9ab1d74c89d145cee0464382c4ccc7e1d4fe8",
+    "triangles": [
+      232,
+      76
+    ],
+    "screens": [
+      1.0,
+      0.032
+    ]
+  },
+  {
+    "name": "SM_Drive_DPMechanicalAssembler_4",
+    "asset": "d658f8aae21d7d2bf4e04e602be1fabc8e80a26c35ad119774be44509eb4525f",
+    "original": "a9154fd0e3acf6e98cbbb6703658fdab89a14021adc72af71c79f3a592945ce8",
+    "triangles": [
+      948,
+      418,
+      152
+    ],
+    "screens": [
+      1.0,
+      0.061,
+      0.02
+    ]
+  },
+  {
+    "name": "SM_Drive_DPMechanicalAssembler_7",
+    "asset": "ca041fecda11b65ed2968de9fdcd25da6cca38b6a440a0fb76634a8719a07fb7",
+    "original": "d1b85eeaf7ed882b0e65d0f00a733f7d11fc746b46e6b0b32d30dd935bac1166",
+    "triangles": [
+      274,
+      90
+    ],
+    "screens": [
+      1.0,
+      0.032
+    ]
+  },
+  {
+    "name": "SM_Drive_DPMechanicalAssembler_8",
+    "asset": "b883a28cfcd60118648b5de7b378d4258b852cc02f53c3f007ec60a155725da3",
+    "original": "a9b6d354893a1316fc886c698696beb087c35df20a98c7f2265b942c847f674b",
+    "triangles": [
+      3040,
+      1580,
+      638,
+      258
+    ],
+    "screens": [
+      1.0,
+      0.085,
+      0.034,
+      0.013
+    ]
+  },
+  {
+    "name": "SM_Drive_DPPaperMill_4",
+    "asset": "80725464d61b2d86045d6fd77791022f6b89b1301589feee1f4b518748618afd",
+    "original": "69579c723f1549755562255078057d677681a0d54789c2ddc589f1db629d5e16",
+    "triangles": [
+      8580,
+      4462,
+      1802,
+      730
+    ],
+    "screens": [
+      1.0,
+      0.085,
+      0.034,
+      0.013
+    ]
+  },
+  {
+    "name": "SM_Drive_DPPaperMill_7",
+    "asset": "b01513cb54fda39a749053d6364d8cc0a9dda045cf9ae1490924135f680bfaff",
+    "original": "3d32d90bb34422850dbf639673756f8a138282fb023892e4a7e3260f04331cb3",
+    "triangles": [
+      696,
+      230
+    ],
+    "screens": [
+      1.0,
+      0.032
+    ]
+  },
+  {
+    "name": "SM_Drive_DPPrecastBed_4",
+    "asset": "cc60426d7ea84a9be470c823a133efd6034a2200c38b4a8b334aec1534d77c34",
+    "original": "c3704cdc72e7d355e0bee2c6a77d2b15486643a3c71bb9fecd368769faf42edf",
+    "triangles": [
+      8204,
+      4266,
+      1722,
+      698
+    ],
+    "screens": [
+      1.0,
+      0.085,
+      0.034,
+      0.013
+    ]
+  },
+  {
+    "name": "SM_Drive_DPPrecastBed_5",
+    "asset": "0093ac1e1dc3520c1b0251236316874a897d7a8b4a7e6b3061a2465912442cef",
+    "original": "59e2cd1ccaa5ded7d698af5c26eff5f2414276036db703a90619c3a67a59a618",
+    "triangles": [
+      1716,
+      756,
+      274
+    ],
+    "screens": [
+      1.0,
+      0.061,
+      0.02
+    ]
+  },
+  {
+    "name": "SM_Drive_DPPrecisionAssembler_10",
+    "asset": "f9af5800bcd0c34aa68ef0ed1cdae854e7f78f72af062afcc9e62f6e30defbfe",
+    "original": "220c7e2e7dc90853086a7422e856e449b35c22fcffe8a8f09ab1cc1b88d081ab",
+    "triangles": [
+      784,
+      344,
+      126
+    ],
+    "screens": [
+      1.0,
+      0.061,
+      0.02
+    ]
+  },
+  {
+    "name": "SM_Drive_DPPrecisionAssembler_11",
+    "asset": "d9e2a9812002285af3ca491c482546ae7b6a15ad351dd6789ed9b87e0bbbfe63",
+    "original": "3165d71579978bd024dd7212fb87efbb24e56584a351e5bf27970916c41b7068",
+    "triangles": [
+      784,
+      344,
+      126
+    ],
+    "screens": [
+      1.0,
+      0.061,
+      0.02
+    ]
+  },
+  {
+    "name": "SM_Drive_DPPrecisionAssembler_4",
+    "asset": "9981ea7c58e13efa143f8ed05bec9f21817ccdd437b3838448f8bf462aaf5d9b",
+    "original": "de75880b704b104a339fd2ce62f2fe1e4dd406285b28ed1688a9745739b575bb",
+    "triangles": [
+      6860,
+      3568,
+      1440,
+      584
+    ],
+    "screens": [
+      1.0,
+      0.085,
+      0.034,
+      0.013
+    ]
+  },
+  {
+    "name": "SM_Drive_DPPrecisionAssembler_5",
+    "asset": "3f1303457b32698e78d1b34eb5bfe91705fbe5c003674ea28f17f53043e281b3",
+    "original": "881d57970db2626fcef836ec5edcace15964a7d7bd56e917197b4efd583e2264",
+    "triangles": [
+      1048,
+      462,
+      168
+    ],
+    "screens": [
+      1.0,
+      0.061,
+      0.02
+    ]
+  },
+  {
+    "name": "SM_Drive_DPPrecisionAssembler_6",
+    "asset": "7cf3ad46f25597217d4e30e05ad741599adaab33e81e370f03b784cb487850bb",
+    "original": "c946fda7bf161d23a84e4104cf0c55c0b3955ae4beb286573074069b9a312e1c",
+    "triangles": [
+      1048,
+      462,
+      168
+    ],
+    "screens": [
+      1.0,
+      0.061,
+      0.02
+    ]
+  },
+  {
+    "name": "SM_Drive_DPPrecisionAssembler_7",
+    "asset": "0a5c91f3565f0dc07272fecc3b16d6b763a04140688e0f4669e7d20eabb745dc",
+    "original": "0a2762449adbd2089088e2374f020a8ccb216cfb81ef7442201ca0f56b29b0f5",
+    "triangles": [
+      1048,
+      462,
+      168
+    ],
+    "screens": [
+      1.0,
+      0.061,
+      0.02
+    ]
+  },
+  {
+    "name": "SM_Drive_DPPrecisionAssembler_8",
+    "asset": "6903a9a78d87692a9538cc72f09263bee74ad0a90065644c8ba8ccc631acadfe",
+    "original": "cc9697e769e029023e22defce4bba57913d7636e4eb2158e77e7ca4613dbe4b5",
+    "triangles": [
+      730,
+      240
+    ],
+    "screens": [
+      1.0,
+      0.032
+    ]
+  },
+  {
+    "name": "SM_Drive_DPPrecisionAssembler_9",
+    "asset": "44664612aa17fd9970fa103fb921f5b416dc23ee4d5991ee7b09c5e670709b1c",
+    "original": "1b0e6f99b9c2018bef30afeae0acda3c641310f45f2b35181cf0f844d358e70f",
+    "triangles": [
+      1744,
+      768,
+      280
+    ],
+    "screens": [
+      1.0,
+      0.061,
+      0.02
+    ]
+  },
+  {
+    "name": "SM_Drive_DPProcessReactor_6",
+    "asset": "10f030c67c00374ca844173365688174f1d56caaf487593e3d475d18757cbb8c",
+    "original": "64d9a00500581fe487a3d29543102e6ca33ed299c3a5eb28548108c4ac9a9ba3",
+    "triangles": [
+      7776,
+      4044,
+      1632,
+      660
+    ],
+    "screens": [
+      1.0,
+      0.085,
+      0.034,
+      0.013
+    ]
+  },
+  {
+    "name": "SM_Drive_DPPropagationNursery_10",
+    "asset": "ab516d0d1c404f6dc2f04f356fec0e95085c062e52fbee4b30b378782fc8cdd6",
+    "original": "ac4abaf0aa9b49ceaffe742ad2ae87835b77b30aaf6e5245fef596cb7ab517d8",
+    "triangles": [
+      244,
+      80
+    ],
+    "screens": [
+      1.0,
+      0.032
+    ]
+  },
+  {
+    "name": "SM_Drive_DPPropagationNursery_11",
+    "asset": "6d8f6031e5051b2fbf24775296c8b79148a6d5e8993741810d90cb0fe18a0d7a",
+    "original": "c7fe623cff2be52e34036c8cff0953b6afb488deb249e0241577056b0f7a6e15",
+    "triangles": [
+      244,
+      80
+    ],
+    "screens": [
+      1.0,
+      0.032
+    ]
+  },
+  {
+    "name": "SM_Drive_DPPropagationNursery_12",
+    "asset": "38cdf1a8d1359690d0cb4fa9a7b5cbf9b0b9c99325d375e4a2ffea0a2cafd2f0",
+    "original": "2aa7a09c983267debc8659821a493f7fef03a03b61b43b70be00db84a1b627b8",
+    "triangles": [
+      244,
+      80
+    ],
+    "screens": [
+      1.0,
+      0.032
+    ]
+  },
+  {
+    "name": "SM_Drive_DPPropagationNursery_13",
+    "asset": "33e523f69e03c716a9b71a612f83cf13f231cb27fe078b3875812b7a4b9d0287",
+    "original": "72109bf60f28d6a5eafe5e6e22e72b3f4b25701745d906764ae2b026858a4f43",
+    "triangles": [
+      244,
+      80
+    ],
+    "screens": [
+      1.0,
+      0.032
+    ]
+  },
+  {
+    "name": "SM_Drive_DPPropagationNursery_14",
+    "asset": "7b2fab89d5f4c1ef6210e33a21a0496f8eabbeda481f68c77aa0cc1ce60343f8",
+    "original": "c25849ff7ee77073b22fd2e7fc20bd47d4dc57dc5d1a271adea1439b41e029f5",
+    "triangles": [
+      244,
+      80
+    ],
+    "screens": [
+      1.0,
+      0.032
+    ]
+  },
+  {
+    "name": "SM_Drive_DPPropagationNursery_15",
+    "asset": "89c040c4dc4e52a5fb28a7d622aa40961c516fa039b8317d504864c18a5af0cb",
+    "original": "9d433ff68ad8094297da978be1f90be8574502329543baeb106aff1b59062772",
+    "triangles": [
+      244,
+      80
+    ],
+    "screens": [
+      1.0,
+      0.032
+    ]
+  },
+  {
+    "name": "SM_Drive_DPPropagationNursery_16",
+    "asset": "3a64839e38301d653c2fff44d78f4b7b4236d1c9907eabbe598394edf2feee24",
+    "original": "bb013c0d8bb7c30c0fc5eb449956a63c976b9ba383b21a462225c4a6583746e4",
+    "triangles": [
+      244,
+      80
+    ],
+    "screens": [
+      1.0,
+      0.032
+    ]
+  },
+  {
+    "name": "SM_Drive_DPPropagationNursery_17",
+    "asset": "1d30646bb284012ccc4a34dfa8c01f7333734c0894406f12e275454b2a7f53a5",
+    "original": "c2a02147745cacad30b815794cb44a4bd48d2ab838afe3bd8c75bc9ccc08b9a5",
+    "triangles": [
+      244,
+      80
+    ],
+    "screens": [
+      1.0,
+      0.032
+    ]
+  },
+  {
+    "name": "SM_Drive_DPPropagationNursery_18",
+    "asset": "053e30d0492e00bae451e63907cb4766df1f436da89bdcfceeff43127a68d8e4",
+    "original": "8e92c89c46e776dbb8f3cbbda40c3174c10cbc50b73c4baf74c7a33a1fed78a8",
+    "triangles": [
+      3172,
+      1650,
+      666,
+      270
+    ],
+    "screens": [
+      1.0,
+      0.085,
+      0.034,
+      0.013
+    ]
+  },
+  {
+    "name": "SM_Drive_DPPropagationNursery_4",
+    "asset": "1f4d650414562e6999ffe43ba4c3b47498d8942428d74b889d1cb7f4366543f4",
+    "original": "409d74a5358857048e56eed345877db2e3bb7819640fdc5c3cb2b2849af8e2be",
+    "triangles": [
+      244,
+      80
+    ],
+    "screens": [
+      1.0,
+      0.032
+    ]
+  },
+  {
+    "name": "SM_Drive_DPPropagationNursery_5",
+    "asset": "c09b337a90b88d47bc03b1131eba005e3f777e0b6f5e6ec2f75b165f21a9ee31",
+    "original": "737c4dd9ae85e8d8901be4bef5bdca08cbcbb8c919a2260d0ae5db101ac63cc2",
+    "triangles": [
+      244,
+      80
+    ],
+    "screens": [
+      1.0,
+      0.032
+    ]
+  },
+  {
+    "name": "SM_Drive_DPPropagationNursery_6",
+    "asset": "8e3e164964ebdf7d1f59ebf17f1706aeae97f0e0c480d6a56f7bfdc6b3438103",
+    "original": "75e609dd61aef8ff10420102afac5479e398e2273887c7ec7454528dde61e8b6",
+    "triangles": [
+      244,
+      80
+    ],
+    "screens": [
+      1.0,
+      0.032
+    ]
+  },
+  {
+    "name": "SM_Drive_DPPropagationNursery_7",
+    "asset": "3520b37edcf5603c41d06fbe14d1deca75f78f195e5abdd8f11c2c0b735678a2",
+    "original": "8caf2b858d741c1225d935794a828ca31087b1b28465f5f67eeb7a2ced6df5d8",
+    "triangles": [
+      244,
+      80
+    ],
+    "screens": [
+      1.0,
+      0.032
+    ]
+  },
+  {
+    "name": "SM_Drive_DPPropagationNursery_8",
+    "asset": "4c7839135de93ceaffb519edbf0a2f0dedf2f9525e136f4df0391390f0f8b911",
+    "original": "d60cefb456de83867b6aaee57c62e0536b38cbe8290d376a432a06b85e229920",
+    "triangles": [
+      244,
+      80
+    ],
+    "screens": [
+      1.0,
+      0.032
+    ]
+  },
+  {
+    "name": "SM_Drive_DPPropagationNursery_9",
+    "asset": "cc5f813bc8ffdb609cd36dd6ecf7fc565caf0989a02e3459866fdbfff8817908",
+    "original": "3a39fd33b954b2e7116a570eea0b85be3f413dcbb021fb58248e8f30958ccd38",
+    "triangles": [
+      244,
+      80
+    ],
+    "screens": [
+      1.0,
+      0.032
+    ]
+  },
+  {
+    "name": "SM_Drive_DPRailServiceDepot_10",
+    "asset": "1d19de1d6aa7caea7d66e859eebcf6332bbcf92a69fc0b741692b7b0342da04b",
+    "original": "f506d04c31b996e82adfc58381c7e5a45ebcafd81d34a3ad24f6e99363aceed0",
+    "triangles": [
+      8928,
+      4642,
+      1874,
+      758
+    ],
+    "screens": [
+      1.0,
+      0.085,
+      0.034,
+      0.013
+    ]
+  },
+  {
+    "name": "SM_Drive_DPRailServiceDepot_5",
+    "asset": "f4a89c7914bba044beb76430686738db241181b0ddf68cbaab81e981386396df",
+    "original": "c875fa5f43c673aafdc195ff44ead123a453f146550891f7870a44926ad06316",
+    "triangles": [
+      264,
+      88
+    ],
+    "screens": [
+      1.0,
+      0.032
+    ]
+  },
+  {
+    "name": "SM_Drive_DPRailServiceDepot_6",
+    "asset": "0de1c226fa30df3f3e12cd80296c7f8684044cf826ca42b4749d623c0b105294",
+    "original": "1d4288722c385514c1a59dc0cfd639ff70c03c1ad87fccbd6aad1dab0b1b3fe9",
+    "triangles": [
+      264,
+      88
+    ],
+    "screens": [
+      1.0,
+      0.032
+    ]
+  },
+  {
+    "name": "SM_Drive_DPRailServiceDepot_9",
+    "asset": "27a8a128a449d81a244bd2775cc9f9edd1fe28345067fc546353db251fd9b246",
+    "original": "bbcca8adb93318c23ccc73f02ddb82fd3acc08543de492b6a600dbc11c0abca2",
+    "triangles": [
+      3606,
+      1876,
+      758,
+      306
+    ],
+    "screens": [
+      1.0,
+      0.085,
+      0.034,
+      0.013
+    ]
+  },
+  {
+    "name": "SM_Drive_DPRubberCalender_10",
+    "asset": "427b81efb8cdddcd71865cbe21f1580782dcff1d73f8289b8e4d50a27d75ba9c",
+    "original": "be5cbb2508606512b93eb25b884de1b2858e4848dd432355bde562ed6f10d8f6",
+    "triangles": [
+      916,
+      404,
+      146
+    ],
+    "screens": [
+      1.0,
+      0.061,
+      0.02
+    ]
+  },
+  {
+    "name": "SM_Drive_DPRubberCalender_4",
+    "asset": "e1e836d98f0d1c5c3e82175899729ee15c2385f6d99377c594518964785904b3",
+    "original": "01ac158449a520eaa1a6fa7e396b4503142230bfe0ad5a6ef7aa04d614fda696",
+    "triangles": [
+      2436,
+      1072,
+      390
+    ],
+    "screens": [
+      1.0,
+      0.061,
+      0.02
+    ]
+  },
+  {
+    "name": "SM_Drive_DPRubberCalender_6",
+    "asset": "28ebb291ebc38c50333fcb5fb4efd78be8cd90f08e363f52d460c755e0ffd938",
+    "original": "b6dd2fdc57329857b163024e7500c2e3a3cfecdcbbd934c890cb7894893f1082",
+    "triangles": [
+      2436,
+      1072,
+      390
+    ],
+    "screens": [
+      1.0,
+      0.061,
+      0.02
+    ]
+  },
+  {
+    "name": "SM_Drive_DPRubberCalender_7",
+    "asset": "15e40fb2d7d45edcb03a11f1f09de598fef3cc1f153fd5cdd62b38ecc0d51c13",
+    "original": "806dca383f2b6ec06ea929af1944bf19dd06d5082ffc9bdc3ebb40e71bc3f078",
+    "triangles": [
+      4324,
+      2248,
+      908,
+      368
+    ],
+    "screens": [
+      1.0,
+      0.085,
+      0.034,
+      0.013
+    ]
+  },
+  {
+    "name": "SM_Drive_DPRubberCalender_9",
+    "asset": "28c7d951773d4a922bfd2301a5de359f9b410f104df3637ea752e31f9346f84d",
+    "original": "b3f0137a35633050f5adee212767abcfeb78a25036bafa9619c9033d9b512d17",
+    "triangles": [
+      916,
+      404,
+      146
+    ],
+    "screens": [
+      1.0,
+      0.061,
+      0.02
+    ]
+  },
+  {
+    "name": "SM_Drive_DPSettlingTank_6",
+    "asset": "e513d78a41776bda955f39457e7bbeefbdc0b46dcf3734c83ac2e6a8c56dd91b",
+    "original": "959f7107415ebc371d33e07dc58e0950002a33ff5403f3f1b07904d6e9bd70b2",
+    "triangles": [
+      5488,
+      2854,
+      1152,
+      466
+    ],
+    "screens": [
+      1.0,
+      0.085,
+      0.034,
+      0.013
+    ]
+  },
+  {
+    "name": "SM_Drive_DPSteelConverter_4",
+    "asset": "71d40380e275981a170b29b0d9eec6ebc9beefa7cad34a021e81468e4e9d922a",
+    "original": "975914aeb18e80daf2d2bd662d93090a583400754fa2c06ba9e72e2bdd3faf75",
+    "triangles": [
+      8824,
+      4588,
+      1854,
+      750
+    ],
+    "screens": [
+      1.0,
+      0.085,
+      0.034,
+      0.013
+    ]
+  },
+  {
+    "name": "SM_Drive_DPSteelConverter_5",
+    "asset": "9467b1a56c375159d96400c27f16112c82227f9bc7b136673f640a3f073f2445",
+    "original": "76a942451568f0eb2cff362a066dcc78a5bda75398466e8b7b106a4359e1a3a9",
+    "triangles": [
+      1616,
+      712,
+      258
+    ],
+    "screens": [
+      1.0,
+      0.061,
+      0.02
+    ]
+  },
+  {
+    "name": "SM_Drive_DPSteelConverter_6",
+    "asset": "28c04921be4a33dd55fb2b409982ba15e70267beca7e2aea977b046144d6a69c",
+    "original": "c61ca2f1fdd21c6b4962f65ef11d142fea7608d30796330a3485c075776c10d8",
+    "triangles": [
+      568,
+      188
+    ],
+    "screens": [
+      1.0,
+      0.032
+    ]
+  },
+  {
+    "name": "SM_Drive_DPSteelConverter_7",
+    "asset": "f1d6e2fab9b57762a4523c731219110827c9ca088f9bfdb4fcfa1ccb91821467",
+    "original": "6762b4c2ec39becbb19387ed138866fc89cf4cbdf6881a7402f7245d672fc468",
+    "triangles": [
+      276,
+      92
+    ],
+    "screens": [
+      1.0,
+      0.032
+    ]
+  },
+  {
+    "name": "SM_Drive_DPSteelConverter_8",
+    "asset": "a9414f749ab83a6c4fa9d1a21e845ab329fd927a4e85674e59ba18895ae628dd",
+    "original": "160af8ee3bf536eefaf1d57e456baeeb98b2122f58467289c72e9663877ce56e",
+    "triangles": [
+      728,
+      240
+    ],
+    "screens": [
+      1.0,
+      0.032
+    ]
+  },
+  {
+    "name": "SM_Drive_DPTimberSplitter_4",
+    "asset": "f05557da045ebfa2a22bfc25c99f6f877ce2965cea20616b93c51c4ac18a0916",
+    "original": "72daa8f2afb205f577beae2359dc838f7ca5b56178becef6d0774d380c6949b4",
+    "triangles": [
+      8016,
+      4168,
+      1684,
+      682
+    ],
+    "screens": [
+      1.0,
+      0.085,
+      0.034,
+      0.013
+    ]
+  },
+  {
+    "name": "SM_Drive_DPTimberSplitter_5",
+    "asset": "2f062a34e0db92d476de57a1bee825218037d1174361c3860935f195d1f603f2",
+    "original": "3a740784737840c3d84780e5089a162f0637cf10f33188c2d2c77c30d760964f",
+    "triangles": [
+      672,
+      222
+    ],
+    "screens": [
+      1.0,
+      0.032
+    ]
+  },
+  {
+    "name": "SM_Drive_DPTimberSplitter_6",
+    "asset": "5b6697e68d0d413dd9567b56e0518470bf3161040ab4f8b6a70c727063e95b2e",
+    "original": "06fe8a0d5f2ddc9972480e99ad47d3f81881cb8e08052ba1acd2873482fb4d94",
+    "triangles": [
+      672,
+      222
+    ],
+    "screens": [
+      1.0,
+      0.032
+    ]
+  },
+  {
+    "name": "SM_Drive_DPTransportWorkshop_10",
+    "asset": "1f22f1bb26c3ec653e13de3a3960363521b5eb99f730e56f9d7e0dce31684df5",
+    "original": "db737135fd3a73da2bbbd4f22e10bfaa48ee8f63dd7efe79bbe699dc83b08b51",
+    "triangles": [
+      6032,
+      3136,
+      1266,
+      510
+    ],
+    "screens": [
+      1.0,
+      0.085,
+      0.034,
+      0.013
+    ]
+  },
+  {
+    "name": "SM_Drive_DPTransportWorkshop_5",
+    "asset": "c2d92cbd4c9f9130e0093420767724eccf530e59791a383490798c464a742696",
+    "original": "347b066a8ea5c25a0f598589fc4f5504f847bcc27a3ce58d0d242da5fd8a0db0",
+    "triangles": [
+      264,
+      88
+    ],
+    "screens": [
+      1.0,
+      0.032
+    ]
+  },
+  {
+    "name": "SM_Drive_DPTransportWorkshop_6",
+    "asset": "75ddd95bdb38ba256f1730c8c99f3e53b773d0dd972abfe28425a6109b1966ff",
+    "original": "67d34bea2b04afb3f850be46c0cbaeae48fb43285f9deca83b45c463b5541410",
+    "triangles": [
+      264,
+      88
+    ],
+    "screens": [
+      1.0,
+      0.032
+    ]
+  },
+  {
+    "name": "SM_Drive_DPTransportWorkshop_9",
+    "asset": "a7dd8a0115cf0b5f61683e9dbf7b3aa487f9bdb97795e4e9d65766be36c6a044",
+    "original": "13b42fe9dd8e9cbdd4ab1254961d6bb5ed2f5787af0f1304b4f72f09a9c5f4a8",
+    "triangles": [
+      3606,
+      1876,
+      758,
+      306
+    ],
+    "screens": [
+      1.0,
+      0.085,
+      0.034,
+      0.013
+    ]
+  },
+  {
+    "name": "SM_Drive_DPTunnelKiln_4",
+    "asset": "7660f6b24984170ef018a5c033c2a55ae88ca09afcf232192ab2c7ee66e43265",
+    "original": "dd73e662ce2bd3c0a7e2a83443387c380a82789ea3ab8f9f8470db818a699654",
+    "triangles": [
+      354,
+      116
+    ],
+    "screens": [
+      1.0,
+      0.032
+    ]
+  },
+  {
+    "name": "SM_Drive_DPTunnelKiln_5",
+    "asset": "1cb8d7c0eeca43b5a1cfd315311ccff221e4fa8d2d2741ccbc8364032cdf934f",
+    "original": "b4bdfeeb42f6bb2ff0bb9e431f254819c90f8d42a871e3e90536e32a516e7190",
+    "triangles": [
+      3652,
+      1900,
+      766,
+      310
+    ],
+    "screens": [
+      1.0,
+      0.085,
+      0.034,
+      0.013
+    ]
+  },
+  {
+    "name": "SM_Drive_DPWheelLathe_4",
+    "asset": "f778e2861d2d54b51457747977db1c8e9648f79bcc99ea311d050ff9bdd89129",
+    "original": "f3368f17c56b6748a6c4501d1108bbb6ffc539b4aa482f95da0cc4fa62394b28",
+    "triangles": [
+      6760,
+      3516,
+      1420,
+      572
+    ],
+    "screens": [
+      1.0,
+      0.085,
+      0.034,
+      0.013
+    ]
+  },
+  {
+    "name": "SM_Drive_DPWheelLathe_5",
+    "asset": "b848951319347d2cbafa08a120c0db29f2bac7b07c32dc0131875df492a339ab",
+    "original": "4226291060d95b7a8727f8d0890b84ed9fd31f684cb38e6becf342cfc204bdc3",
+    "triangles": [
+      608,
+      200
+    ],
+    "screens": [
+      1.0,
+      0.032
+    ]
+  },
+  {
+    "name": "SM_Drive_DPWheelLathe_6",
+    "asset": "a0c381ecc82e24fdb09c94397651746caa33bb9e3c3d42909b6b79cc9f11a2f5",
+    "original": "8d2c74d9451c7e0ade416982ff3f421691a05f360015f82fdbe6494898c126b5",
+    "triangles": [
+      1136,
+      500,
+      182
+    ],
+    "screens": [
+      1.0,
+      0.061,
+      0.02
+    ]
+  },
+  {
+    "name": "SM_Drive_DPWorkshopBench_7",
+    "asset": "afa737fb67637c568094ec05053cb5c3f4a1a250c099109c42403a7d764eba15",
+    "original": "2fc2590e2fdcef4e78c4621d2ed21dfc7519a9092cc0c3afd02bbe170b3b1f74",
+    "triangles": [
+      274,
+      90
+    ],
+    "screens": [
+      1.0,
+      0.032
+    ]
+  },
+  {
+    "name": "SM_Drive_DPWorkshopBench_8",
+    "asset": "16d8223633586e3940a20cbac34a1803bec291dcbc52b00ccd9eeb98a39c9beb",
+    "original": "bd0a9b5d8ce7ab6f36dee04663f83a8aab9159fc18cb4386623b6257b47ebc1a",
+    "triangles": [
+      2996,
+      1318,
+      480
+    ],
+    "screens": [
+      1.0,
+      0.061,
+      0.02
+    ]
+  },
+  {
+    "name": "SM_Drive_Filler_2",
+    "asset": "d9fe12ff7f86f73a8a1c9ceb72b6a9691502f27a5f280bf48d7b86da1ca7cc89",
+    "original": "0c49030e9b81a7099357839ecb88be7f33e67e9a178fad25e2aabcb55cc6425f",
+    "triangles": [
+      3320,
+      1726,
+      698,
+      282
+    ],
+    "screens": [
+      1.0,
+      0.085,
+      0.034,
+      0.013
+    ]
+  },
+  {
+    "name": "SM_Drive_Filler_3",
+    "asset": "c53db64662df41f00a330302bc27693851a25886f1c1cf4c560b09b9033e62a4",
+    "original": "acdb98f1fd822ee149e0d5b22cd96cfb8e4fd98f766f85044c4fee07a2d7a171",
+    "triangles": [
+      784,
+      344,
+      126
+    ],
+    "screens": [
+      1.0,
+      0.061,
+      0.02
+    ]
+  },
+  {
+    "name": "SM_Drive_Filler_4",
+    "asset": "46c6a128f2cf140783761902ed363194ccf50be4e93d0cf72b53d2571686f84d",
+    "original": "49ae175a20972fffae2ddcd75123a80e46e1fc538abc7aafccd68617a6fc9f74",
+    "triangles": [
+      784,
+      344,
+      126
+    ],
+    "screens": [
+      1.0,
+      0.061,
+      0.02
+    ]
+  },
+  {
+    "name": "SM_Drive_Fittingtable_17",
+    "asset": "be09784049d2e94de5e3845632eff39a00779bea3792938c8b2efc2dd1873d7a",
+    "original": "8a8efdb31d14ee1716702dcb7789a7b12db5d4ae7243232d2f3fae832fbff2a1",
+    "triangles": [
+      308,
+      102
+    ],
+    "screens": [
+      1.0,
+      0.032
+    ]
+  },
+  {
+    "name": "SM_Drive_Fittingtable_2",
+    "asset": "705a8cf71019059ce2af2d567329154b065c196e8f47ee1f44be42d68fb00e9d",
+    "original": "5ce2769faa3b83a6e92987cf3e89b5aa7f55dbf0a3318a7ab2d87f2967551249",
+    "triangles": [
+      3788,
+      1970,
+      796,
+      322
+    ],
+    "screens": [
+      1.0,
+      0.085,
+      0.034,
+      0.013
+    ]
+  },
+  {
+    "name": "SM_Drive_Fittingtable_3",
+    "asset": "6b7600ceee191993db0c4786dbe74a2b9604d8ab96a8ba0db52b84fda077bc60",
+    "original": "653d6117c4c3789747c63061ffc4aa28297520741ccb9f18fb3d251bc2586461",
+    "triangles": [
+      324,
+      106
+    ],
+    "screens": [
+      1.0,
+      0.032
+    ]
+  },
+  {
+    "name": "SM_Drive_Fractionator_2",
+    "asset": "5f2117fc18976757d7dbd8bb631e239d5273b7e54c3f68b4d90d70faff144811",
+    "original": "8005b585bea6b8b0282787445838d40fd0043cd1f1d215592004ecc566652a4f",
+    "triangles": [
+      888,
+      390,
+      142
+    ],
+    "screens": [
+      1.0,
+      0.061,
+      0.02
+    ]
+  },
+  {
+    "name": "SM_Drive_Fractionator_3",
+    "asset": "7d02bc03c2ab416b2b0ceacbc74601242fbe7c80951e7ea8171bdebc2ac0195b",
+    "original": "5e807ac1457140aea1e9085fc24a5e76f6cce3156328c28cc436a7e9e8695b35",
+    "triangles": [
+      888,
+      390,
+      142
+    ],
+    "screens": [
+      1.0,
+      0.061,
+      0.02
+    ]
+  },
+  {
+    "name": "SM_Drive_Fractionator_4",
+    "asset": "dc6352c97003b416501d0393dd6382b01394060d15be54b8d766b5d10842f664",
+    "original": "1d1b081ac14d44942144525d48e253fec31e8be45723896909661af1499d39c2",
+    "triangles": [
+      888,
+      390,
+      142
+    ],
+    "screens": [
+      1.0,
+      0.061,
+      0.02
+    ]
+  },
+  {
+    "name": "SM_Drive_Fractionator_5",
+    "asset": "8693cb0a2a5e6d3eb0664929415d0a24e3d92705c1703a0890111cb7a6a9f3e6",
+    "original": "6169129889e1556aab94cec5a02e13a39d727d14689bc7432c81b57e5870d2f9",
+    "triangles": [
+      888,
+      390,
+      142
+    ],
+    "screens": [
+      1.0,
+      0.061,
+      0.02
+    ]
+  },
+  {
+    "name": "SM_Drive_Fractionator_6",
+    "asset": "eb8aa706bdc107529eed64b54749a1c13e48ab062e354e49290411a3d5fa3a13",
+    "original": "527eae5ab46c7177f38885a7979138fd4263c1be4202ab7e9b16e93357a0f114",
+    "triangles": [
+      888,
+      390,
+      142
+    ],
+    "screens": [
+      1.0,
+      0.061,
+      0.02
+    ]
+  },
+  {
+    "name": "SM_Drive_Fractionator_7",
+    "asset": "d5d5c586b178b371cb7de2d094ad2dbceb2d31ed2914cbc2d7395deea2a190f9",
+    "original": "cf54c9fd9f5a88af0f097ac62c07aaf6d50a3b67f56e9e179b6ec1dafd93fa35",
+    "triangles": [
+      888,
+      390,
+      142
+    ],
+    "screens": [
+      1.0,
+      0.061,
+      0.02
+    ]
+  },
+  {
+    "name": "SM_Drive_Fractionator_8",
+    "asset": "888ac9536b1d4d55fdca8c029060b79636459733f80c6afb93b3f0caa26511a9",
+    "original": "250d8dcad421dcad2e535b6543c8fd40589aa94be09ebf337bd00c82a78b403d",
+    "triangles": [
+      888,
+      390,
+      142
+    ],
+    "screens": [
+      1.0,
+      0.061,
+      0.02
+    ]
+  },
+  {
+    "name": "SM_Drive_Gantry_16",
+    "asset": "650a747e233b413256a2cc8a65f7403cdcec133970eabf6bf90bd51bece62b05",
+    "original": "ae74cb0f4402c2be053b7f2312391f1ef1c38fac7d0c1d884926437b675c0d9f",
+    "triangles": [
+      242,
+      80
+    ],
+    "screens": [
+      1.0,
+      0.032
+    ]
+  },
+  {
+    "name": "SM_Drive_Gantry_17",
+    "asset": "9a89c1a5cff1e1406627083811b5cf3d7cebf3c82e44101327a3dc911a874550",
+    "original": "dcb3525b4b01d1db5fc1707e37b7ce337591a6b6d32e4e6c298b0e5efc188f07",
+    "triangles": [
+      242,
+      79
+    ],
+    "screens": [
+      1.0,
+      0.032
+    ]
+  },
+  {
+    "name": "SM_Drive_Gantry_22",
+    "asset": "455fc65dc72d23039bfd832edbf6862693d222b2d9c6b688f1b6a65be6fdca1d",
+    "original": "bd048e0814c1a53de437e7345f8829d2075bdb8442a8d3fdf6627bd3522651d9",
+    "triangles": [
+      3802,
+      1978,
+      798,
+      324
+    ],
+    "screens": [
+      1.0,
+      0.085,
+      0.034,
+      0.013
+    ]
+  },
+  {
+    "name": "SM_Drive_Gantry_23",
+    "asset": "8e632ac2f03b2078ff5d736f9b0230dd3c0e71b02d1b48a35e73e61304aac6e7",
+    "original": "ab052f91390fea22ea6f713e8647a8e44ef9f6aa1de80c11fa6406733fc42e8b",
+    "triangles": [
+      3802,
+      1978,
+      798,
+      324
+    ],
+    "screens": [
+      1.0,
+      0.085,
+      0.034,
+      0.013
+    ]
+  },
+  {
+    "name": "SM_Drive_Hearth_16",
+    "asset": "6cd880340bcdbf6b8bc778a6733e702721af69842de80c688a1643befcdf9f70",
+    "original": "b4c66d9bb773ceb04c8102bd8aa46e57f0df9efda41d641a2feb4107f9d51ed0",
+    "triangles": [
+      336,
+      110
+    ],
+    "screens": [
+      1.0,
+      0.032
+    ]
+  },
+  {
+    "name": "SM_Drive_Hearth_3",
+    "asset": "5ef03cfb2dbd6a701058b8b0f2ff41b482797fafee2b2fbb8b8a114c69f6346f",
+    "original": "d399886b1676bfc5f8e7952a519c1b37bd0299c463acde2b18b466a813d9edff",
+    "triangles": [
+      6764,
+      3518,
+      1420,
+      574
+    ],
+    "screens": [
+      1.0,
+      0.085,
+      0.034,
+      0.013
+    ]
+  },
+  {
+    "name": "SM_Drive_Hearth_4",
+    "asset": "4c19ed72314aab871798dd38d3404ea86ff77b785e7dbef745a9b858b0da2ea7",
+    "original": "322c93abab1c7db9d46ee1da52dc24272c1466657688d2642a71221dd0d90fbd",
+    "triangles": [
+      196,
+      64
+    ],
+    "screens": [
+      1.0,
+      0.032
+    ]
+  },
+  {
+    "name": "SM_Drive_Hearth_5",
+    "asset": "2c98d40b2dbbccde34c55bcc371e173a7d3ab92088c9c864d861d38fd5703445",
+    "original": "f62df689cd5041403c299330235067ec63a79217c4479990581a824af418200b",
+    "triangles": [
+      196,
+      64
+    ],
+    "screens": [
+      1.0,
+      0.032
+    ]
+  },
+  {
+    "name": "SM_Drive_Hearth_6",
+    "asset": "b97918fb8592633570a9e51ad6841ced3504af37d07460aae10fccefb1ea5e60",
+    "original": "2c005aae7f27f2c146e5f4ca9298cb1e5f30c7720aadf9526932ff737d049175",
+    "triangles": [
+      3836,
+      1994,
+      806,
+      326
+    ],
+    "screens": [
+      1.0,
+      0.085,
+      0.034,
+      0.013
+    ]
+  },
+  {
+    "name": "SM_Drive_Hearth_8",
+    "asset": "90fb7055e0d42d27bec411547484d8697243fc039a68e7738b08f6378085d9ca",
+    "original": "9eb6060adfedf794ce507428b5ceb7b654ae9860e02cb208d41a3660a2dd082d",
+    "triangles": [
+      560,
+      184
+    ],
+    "screens": [
+      1.0,
+      0.032
+    ]
+  },
+  {
+    "name": "SM_Drive_Kiln_10",
+    "asset": "9d1946b5a8b9e7d8233ebd506c2cfdf03cd790bb26d66c92d2266becaa3a57eb",
+    "original": "2c3f6db0cf0e761016e38f9b69fdce201e64f080a9b5288eee2773e1688b4701",
+    "triangles": [
+      264,
+      88
+    ],
+    "screens": [
+      1.0,
+      0.032
+    ]
+  },
+  {
+    "name": "SM_Drive_Kiln_11",
+    "asset": "f4c8de66cf68503619eb7af06323f703c2e7037abfb0ae1d8e68496a000c78de",
+    "original": "48fcca41b23cd38cf20fa9d63b7469c24c8ea2f1d569f60ba37f653b4a5fb19b",
+    "triangles": [
+      264,
+      88
+    ],
+    "screens": [
+      1.0,
+      0.032
+    ]
+  },
+  {
+    "name": "SM_Drive_Kiln_18",
+    "asset": "cf1ee04a07ef9ef5a32b6c9cfac1a7f8b5a9038d327c7bb4440673997986cd2d",
+    "original": "530e41c262ec76067f23ac0ffd074a7917901a6430f6dc92482749848a4c1d58",
+    "triangles": [
+      240,
+      80
+    ],
+    "screens": [
+      1.0,
+      0.032
+    ]
+  },
+  {
+    "name": "SM_Drive_Kiln_19",
+    "asset": "81d78eba6f4a03a2228a9c743ef1968a1321138c2d90bed4cd1ad7e57d56e46f",
+    "original": "dad7bcf3b9ee114f6d754230cccfad7b779dc34d5cd43a2c244dabc435111301",
+    "triangles": [
+      240,
+      80
+    ],
+    "screens": [
+      1.0,
+      0.032
+    ]
+  },
+  {
+    "name": "SM_Drive_Kiln_4",
+    "asset": "bdf1ba1e4dcac79ac29e4c7bd68ca3a4216519f8a2de8976c4e8f402a593cd8a",
+    "original": "aadb7a24c04cb6aa7f46058a6f57153b36c7e30dbfb046fe3bc2342337d91436",
+    "triangles": [
+      264,
+      88
+    ],
+    "screens": [
+      1.0,
+      0.032
+    ]
+  },
+  {
+    "name": "SM_Drive_Melttower_10",
+    "asset": "99f9a0542966aa59245aef4745a4e1666d382c121b4970bdf4098eee366739af",
+    "original": "12cdd07ff77cedc8d81f7306e4e110cf3a38dda768f8d98f9d476fc2597561cc",
+    "triangles": [
+      280,
+      92
+    ],
+    "screens": [
+      1.0,
+      0.032
+    ]
+  },
+  {
+    "name": "SM_Drive_Melttower_8",
+    "asset": "54d064989dffb71d445818877f7613488b7ef258715b48f9fe677f4a470de68b",
+    "original": "58c4b2fe7e7ff7cd6a75bf40635ad23771a3a3fd9b15cce89eb75ee782dd26b4",
+    "triangles": [
+      280,
+      92
+    ],
+    "screens": [
+      1.0,
+      0.032
+    ]
+  },
+  {
+    "name": "SM_Drive_Melttower_9",
+    "asset": "41c41b4468aad4c90b6370965cff60d03e0ae565c24346929b40091453263054",
+    "original": "9e15af664c1054d1c8eb8a9aca06fc6822f79edeeff34573ed86afbdc3c5d654",
+    "triangles": [
+      280,
+      92
+    ],
+    "screens": [
+      1.0,
+      0.032
+    ]
+  },
+  {
+    "name": "SM_Drive_Mixer_3",
+    "asset": "2eb6d29922a6c21ea5b7584e870ae23a8948cd25f020164ad1219cc8074be35d",
+    "original": "e7e1622c9941a9a0f86e72daeaab7c782f2878cfcff53ef463a4ceeca4f23ecc",
+    "triangles": [
+      3996,
+      2078,
+      840,
+      340
+    ],
+    "screens": [
+      1.0,
+      0.085,
+      0.034,
+      0.013
+    ]
+  },
+  {
+    "name": "SM_Drive_Mixer_6",
+    "asset": "e7f0bf0a20b782d7085be7dd1089c5b880670bf864ce01b5186e63118ac16e10",
+    "original": "012bc5710cc9bd088f5ea14b631ba497bd9f9079a37ef7313ff8c8b5af8b5283",
+    "triangles": [
+      236,
+      78
+    ],
+    "screens": [
+      1.0,
+      0.032
+    ]
+  },
+  {
+    "name": "SM_Drive_OilMill_2",
+    "asset": "01f9a1a3cc705cf39fc27ffe7907daaf12a1ecdc4416035b7ba5d188c65e5e2a",
+    "original": "bf4914dd5eceef2b2cae91bc89c81a0b040613ad35aca8055d68f770167b92e9",
+    "triangles": [
+      264,
+      88
+    ],
+    "screens": [
+      1.0,
+      0.032
+    ]
+  },
+  {
+    "name": "SM_Drive_OilMill_7",
+    "asset": "1db89a3712a8f60bb832380f84f16b21b737e7e6e2d53fbbfa0ba175b93ba2cd",
+    "original": "6ea899b99e69bd7708630c01d3225150adc0b93e1cd7f562017185814b94183e",
+    "triangles": [
+      4488,
+      2334,
+      942,
+      382
+    ],
+    "screens": [
+      1.0,
+      0.085,
+      0.034,
+      0.013
+    ]
+  },
+  {
+    "name": "SM_Drive_Preheater_10",
+    "asset": "7fdf331876516893666f66636e162bd3357fba92f05a6b8c33fb2cc73cec973e",
+    "original": "828a15420c3095312faeac4fc7b114c80e57e44a82066d7125cf31a2ea9cc07b",
+    "triangles": [
+      600,
+      198
+    ],
+    "screens": [
+      1.0,
+      0.032
+    ]
+  },
+  {
+    "name": "SM_Drive_Preheater_11",
+    "asset": "56a4ebfc5d9216a38a46d0370000074649b192bc34a99ee55388bd23d6306a8c",
+    "original": "30e91e569eb05ad65b8c298c424a6e3a31426d5b991e5238d014654d97cb471f",
+    "triangles": [
+      600,
+      198
+    ],
+    "screens": [
+      1.0,
+      0.032
+    ]
+  },
+  {
+    "name": "SM_Drive_Preheater_12",
+    "asset": "fa90016bc78959740d235ffc0a92a2f195ec40ef09273214a20cee84d73acda6",
+    "original": "254378fa6d2b03ca1126688a65f720ff7718e9f16ace175b00ac0d543978e518",
+    "triangles": [
+      600,
+      198
+    ],
+    "screens": [
+      1.0,
+      0.032
+    ]
+  },
+  {
+    "name": "SM_Drive_Preheater_13",
+    "asset": "96617fffb403dc35d6f4aced34bf6a92ddc74e92054a38c474a9522d8ab8a3d4",
+    "original": "a669f552ef74e2e14798f0b7f9a4a2b66040e9f6eeb2cb2eed37e746c28098ca",
+    "triangles": [
+      600,
+      198
+    ],
+    "screens": [
+      1.0,
+      0.032
+    ]
+  },
+  {
+    "name": "SM_Drive_Preheater_2",
+    "asset": "4952692c330dadca4be35481156b37c078db1a66e4ed936cad38cce421e24ae4",
+    "original": "3b880d2ae57c32a62573b58bc221010a3a2a12764f11e812ec0307cbdab73508",
+    "triangles": [
+      600,
+      198
+    ],
+    "screens": [
+      1.0,
+      0.032
+    ]
+  },
+  {
+    "name": "SM_Drive_Preheater_3",
+    "asset": "3d1a527082ea6108531bd0d39d53a335fd191f691fdb2a526949602dc5ef56dc",
+    "original": "12b54fdf1cb5a9bc923c80711ed275b3bcb6f25f20097fa562a23cafb3018d13",
+    "triangles": [
+      600,
+      198
+    ],
+    "screens": [
+      1.0,
+      0.032
+    ]
+  },
+  {
+    "name": "SM_Drive_Preheater_4",
+    "asset": "aa41fcf0a1ca05de44288b10cc75fb66dd3848b42f51924e0f3c4b962fa03e62",
+    "original": "1bfa29882a2205e9e5254d4547c4c1ea0e8b2aa77a9a848ea213f4932c27cfb4",
+    "triangles": [
+      600,
+      198
+    ],
+    "screens": [
+      1.0,
+      0.032
+    ]
+  },
+  {
+    "name": "SM_Drive_Preheater_5",
+    "asset": "36d00a8afbd02ec09870097e6d98c4b28d00eab2ecd6c28cfed157c1479bfcd7",
+    "original": "2cfa7d16f36a4acc8b0444e34e285305f42ff5d4bbe3dcb855743fa32c00d041",
+    "triangles": [
+      600,
+      198
+    ],
+    "screens": [
+      1.0,
+      0.032
+    ]
+  },
+  {
+    "name": "SM_Drive_Preheater_6",
+    "asset": "3b4df68796f9dc5f84900d76b9939133519bca5d2a1287e02d97b2b29db5f352",
+    "original": "cc5516821de201b84ec6e611d73315353622e1e1529c4c6c25781a16f3b80c6e",
+    "triangles": [
+      600,
+      198
+    ],
+    "screens": [
+      1.0,
+      0.032
+    ]
+  },
+  {
+    "name": "SM_Drive_Preheater_7",
+    "asset": "85dc9f20c47e100a1b7103090c5c8217789b9efa8fb23dfd98a1e72b60c2a164",
+    "original": "698ebe4b0900ab8436c96cfe1fa42fa047912ced41c1182e6b836337a4dc5665",
+    "triangles": [
+      600,
+      198
+    ],
+    "screens": [
+      1.0,
+      0.032
+    ]
+  },
+  {
+    "name": "SM_Drive_Preheater_8",
+    "asset": "4fb4e711a4c850180e9cc0a6e910b83c6151db64153c8a363b4ccb9742502649",
+    "original": "7d2014b70f2e6bab5f24a2fd2bcaf1f37d9af572a7fa52592a4cd0381826db08",
+    "triangles": [
+      600,
+      198
+    ],
+    "screens": [
+      1.0,
+      0.032
+    ]
+  },
+  {
+    "name": "SM_Drive_Preheater_9",
+    "asset": "0c2657e4c5a7530c1f7b42c1195586895e060ca8d15aef82912d21d7b50070a0",
+    "original": "2134b1e9cf91f6a5df029ca1dc9c7f78289a78a4871b894bb9d9d4504e218b8f",
+    "triangles": [
+      600,
+      198
+    ],
+    "screens": [
+      1.0,
+      0.032
+    ]
+  },
+  {
+    "name": "SM_Drive_Reactor_4",
+    "asset": "eed184f4755859e77256ae55dbe6b9e212de3bb92f1567dfea9246eca424df30",
+    "original": "dbde4440fe4bea62de8db70791c710cc85b3ed763b0f96786fa03e852a0506c5",
+    "triangles": [
+      7744,
+      4026,
+      1626,
+      658
+    ],
+    "screens": [
+      1.0,
+      0.085,
+      0.034,
+      0.013
+    ]
+  },
+  {
+    "name": "SM_Drive_Rollstand_12",
+    "asset": "131f757262bdd04b5ebe770d27aaeb07202b1b9b4570de1d229b7e6caaefb4e3",
+    "original": "fe9d3954087a17657c4595794bbc620955e43d382b551ff695d31646776b1beb",
+    "triangles": [
+      4916,
+      2557,
+      1032,
+      418
+    ],
+    "screens": [
+      1.0,
+      0.085,
+      0.034,
+      0.013
+    ]
+  },
+  {
+    "name": "SM_Drive_Rollstand_2",
+    "asset": "a9e040f8e187d3a7256c031f5b7705e322fc5ca42d93eaba8097e0b27b06a3d0",
+    "original": "a0609acbfc158b5bf669fdbc04a07a9306c2fc32c5b7bf33ac2df29b17464899",
+    "triangles": [
+      3580,
+      1862,
+      752,
+      304
+    ],
+    "screens": [
+      1.0,
+      0.085,
+      0.034,
+      0.013
+    ]
+  },
+  {
+    "name": "SM_Drive_Rollstand_23",
+    "asset": "b49a637304a108ce48d6e748fc319f1177b49b06a380e171f8a8f7693850d6ef",
+    "original": "4f87b9975c37a4f715ee51d37217eb71d35f1e4b4d046b7b56dc6696272047af",
+    "triangles": [
+      240,
+      80
+    ],
+    "screens": [
+      1.0,
+      0.032
+    ]
+  },
+  {
+    "name": "SM_Drive_Rollstand_3",
+    "asset": "3b734f522663981259278f6ecdf3dc84f04a84fbcbdef1c0fe6331a9132dd3a8",
+    "original": "b61b0fd3cec49b74d77c8efcb2d98a55d97d81119a77b9ba2f4f93bca0c29711",
+    "triangles": [
+      3580,
+      1862,
+      752,
+      304
+    ],
+    "screens": [
+      1.0,
+      0.085,
+      0.034,
+      0.013
+    ]
+  },
+  {
+    "name": "SM_Drive_Rollstand_31",
+    "asset": "ca5bddc00a9280c47f260a643264a5b933f079e060558dfae330d1710e166488",
+    "original": "28e8f66c1de5989aeac33fba3c155cfde054fe288c7e45eb29e660e040a31bc9",
+    "triangles": [
+      240,
+      80
+    ],
+    "screens": [
+      1.0,
+      0.032
+    ]
+  },
+  {
+    "name": "SM_Drive_Rollstand_32",
+    "asset": "143decaa45f0a7d960e0106a25a7cbe56f029fafea290ff89f7da5387370ebff",
+    "original": "f14be73b7965e50fc10e8099a7d63e8f8ade3be264b512dd41af8c015cbcb9f0",
+    "triangles": [
+      828,
+      364,
+      132
+    ],
+    "screens": [
+      1.0,
+      0.061,
+      0.02
+    ]
+  },
+  {
+    "name": "SM_Drive_Rollstand_35",
+    "asset": "8fb9885f26b0ae58aa34847d1daa07abcfc3fc6ec79302988ede3514b2ce1ed3",
+    "original": "de13a9a312e618ab7f66d9bd55490d28c3c66815fd6e7be3853594ec73ea9c10",
+    "triangles": [
+      4916,
+      2557,
+      1032,
+      418
+    ],
+    "screens": [
+      1.0,
+      0.085,
+      0.034,
+      0.013
+    ]
+  },
+  {
+    "name": "SM_Drive_Rollstand_4",
+    "asset": "451d46e85644f16e3bec5ad7ee284b274a897ce5f525e0486bc2e7ab1193d904",
+    "original": "5517cb59c2556589d906a792602102db9ed7d557b1f4ce1f1a76250e36a0727b",
+    "triangles": [
+      3580,
+      1862,
+      752,
+      304
+    ],
+    "screens": [
+      1.0,
+      0.085,
+      0.034,
+      0.013
+    ]
+  },
+  {
+    "name": "SM_Drive_Rollstand_49",
+    "asset": "6c780ede22a9d16a27361b66eb64198460b53528c1f1247d60a592f8fa26a557",
+    "original": "7e10b51d34537f8f7cbfe7d53c1e770a2eed473cda0f6e611720b47879616f2c",
+    "triangles": [
+      472,
+      156
+    ],
+    "screens": [
+      1.0,
+      0.032
+    ]
+  },
+  {
+    "name": "SM_Drive_Rollstand_5",
+    "asset": "600dde5052e30597737f6a18a582fa5f6c0156d502bf91c788d0c222023d80d1",
+    "original": "31088167d2e45c40feb6dd2894d82d26964c2f65739fabb0c2b78508ed58bb1f",
+    "triangles": [
+      3580,
+      1862,
+      752,
+      304
+    ],
+    "screens": [
+      1.0,
+      0.085,
+      0.034,
+      0.013
+    ]
+  },
+  {
+    "name": "SM_Drive_Rollstand_83",
+    "asset": "7db7000098095c1a611a68f7ae697ffe6e7010608cf1cd865eee71820c380fb0",
+    "original": "4f2414a403ab61a649ddb9820b7fe5b92fb98459f41175fa9fdbfea9b3f1d779",
+    "triangles": [
+      660,
+      218
+    ],
+    "screens": [
+      1.0,
+      0.032
+    ]
+  },
+  {
+    "name": "SM_Drive_Rollstand_84",
+    "asset": "8baf195965f4f7be800ab5013c124b364481155f9147d32d54c814ac3b2d56ee",
+    "original": "79e24f08d952620b3b45afc2f7516adaacbfac9c5215211f7869a35ba1733fb6",
+    "triangles": [
+      9240,
+      4804,
+      1940,
+      786
+    ],
+    "screens": [
+      1.0,
+      0.085,
+      0.034,
+      0.013
+    ]
+  },
+  {
+    "name": "SM_Drive_Rollstand_9",
+    "asset": "1a2a2daeee03c0786c13379649dbf95e81bd427f0d8cc00944765d5e183e2cf3",
+    "original": "c9248bee7e817a49f670ac71179525020e849f8c005cf907cddf17a1ef2e29d2",
+    "triangles": [
+      696,
+      230
+    ],
+    "screens": [
+      1.0,
+      0.032
+    ]
+  },
+  {
+    "name": "SM_Drive_Ropeway_3",
+    "asset": "f385a7ac5017e42ce02eb4e1dc5c17236b7f042e77e511ff241dd5ae95b813ae",
+    "original": "e36a671dda9a2669a5900575536d1f73b9a9df048a4bdedcfc1be7f223f5f8cd",
+    "triangles": [
+      8888,
+      4622,
+      1866,
+      756
+    ],
+    "screens": [
+      1.0,
+      0.085,
+      0.034,
+      0.013
+    ]
+  },
+  {
+    "name": "SM_Drive_Ropeway_4",
+    "asset": "cdb2873bc96ba5b49ba5de7724588a7b66535fd7e568c5c4a8140cca97e4cabb",
+    "original": "edfce6b9c90de2e3372bf2493630ae8fe2ca13d24260973b8085ccc3e85f80f6",
+    "triangles": [
+      3216,
+      1672,
+      676,
+      274
+    ],
+    "screens": [
+      1.0,
+      0.085,
+      0.034,
+      0.013
+    ]
+  },
+  {
+    "name": "SM_Drive_Ropeway_5",
+    "asset": "ad54788a583e78f54f642e16b6720f3cae68bec4efca02fa3bde6917f2b359df",
+    "original": "cbb05d528bb63fdc66f85ec739c2f4fa7b9b818f457d81be4dafef03637f4a94",
+    "triangles": [
+      284,
+      94
+    ],
+    "screens": [
+      1.0,
+      0.032
+    ]
+  },
+  {
+    "name": "SM_Drive_Settler_6",
+    "asset": "6ead55d6dd38c942a624878cd7246ba6edadde45c34ebdc87fbf4e8a103ad510",
+    "original": "de36a70f84a4eb503207ba18ed276498d358d7c22a550ce30913e802502033b7",
+    "triangles": [
+      364,
+      120
+    ],
+    "screens": [
+      1.0,
+      0.032
+    ]
+  },
+  {
+    "name": "SM_Drive_Shaker_19",
+    "asset": "40cb1e3577ebbe787f6e641e3a7412a80d46aa701e36f2ccb7d3080008062314",
+    "original": "5acadd02bb01da8ca475d1654ca6fffb72d45c35b86d30b30625135df57a3b08",
+    "triangles": [
+      3588,
+      1866,
+      754,
+      304
+    ],
+    "screens": [
+      1.0,
+      0.085,
+      0.034,
+      0.013
+    ]
+  },
+  {
+    "name": "SM_Drive_Shaker_3",
+    "asset": "123af964d49a33d3c8742e76b5f2cd15939e1ea187173a5876c8b49baaaddd3c",
+    "original": "ed7f136d810bea0a03f30d10a8c74e28c69bdc1a815dfb415a15cea1d994c430",
+    "triangles": [
+      3100,
+      1612,
+      650,
+      264
+    ],
+    "screens": [
+      1.0,
+      0.085,
+      0.034,
+      0.013
+    ]
+  },
+  {
+    "name": "SM_Drive_Shaker_4",
+    "asset": "18f9850253b2cea9142c196b58d82c9aa9ff27fe8d204c10b4b2f71be4d23db0",
+    "original": "3e57086c28e40953fb611e6aa3e40bf7ceffbaa76f6fe164959fd9e0a2bd9352",
+    "triangles": [
+      308,
+      102
+    ],
+    "screens": [
+      1.0,
+      0.032
+    ]
+  },
+  {
+    "name": "SM_Drive_SteamTurbine_3",
+    "asset": "cd677f9d9d30a2b84a8e8d6a27e076eaf72fa347fc14eda8513083f30203406b",
+    "original": "cfa0c6e154e8dfcc8ba0cef7f82f91dd56cb8ae014cfb62c65d568e5f6fecb08",
+    "triangles": [
+      8096,
+      4210,
+      1700,
+      688
+    ],
+    "screens": [
+      1.0,
+      0.085,
+      0.034,
+      0.013
+    ]
+  },
+  {
+    "name": "SM_Drive_SteamTurbine_5",
+    "asset": "334ceb722338ce0a4b8b102060388758d4d8bcbe63bf63b614c574653eb12347",
+    "original": "266baa001e177bc849d4d6a671660bb493a54ba726ca9103f37f1c4b666c7f54",
+    "triangles": [
+      3072,
+      1598,
+      646,
+      262
+    ],
+    "screens": [
+      1.0,
+      0.085,
+      0.034,
+      0.013
+    ]
+  },
+  {
+    "name": "SM_Drive_SteamTurbine_6",
+    "asset": "5f2b08370a7399a8ab7e25be4d13e5579f6ac66768696207941588aa1c97cf18",
+    "original": "8fde8691622c537cc0dcdf38d465f4bb3d176fd331173ddf3b61b121bc0b574d",
+    "triangles": [
+      3072,
+      1598,
+      646,
+      262
+    ],
+    "screens": [
+      1.0,
+      0.085,
+      0.034,
+      0.013
+    ]
+  },
+  {
+    "name": "SM_Drive_SteamTurbine_7",
+    "asset": "3b9d8c2bb04369412323662c88f39ffa9f434efbf24f2dcb1951cd7fe0665480",
+    "original": "141b7e8127ac17c17035cfc52b24ce2576eab49ebbf8ce310eb4a3c90e5479a0",
+    "triangles": [
+      3072,
+      1598,
+      646,
+      262
+    ],
+    "screens": [
+      1.0,
+      0.085,
+      0.034,
+      0.013
+    ]
+  },
+  {
+    "name": "SM_Drive_SteamTurbine_8",
+    "asset": "d538bfdc94ad85697db3e84f66995cc5ee0607b8296837c25a91ea931d1e377f",
+    "original": "ad3cb7e4b1b6379ce8d6f03e3d9d3eff43f90b1f4ae480b4d4937fd8a990969a",
+    "triangles": [
+      196,
+      64
+    ],
+    "screens": [
+      1.0,
+      0.032
+    ]
+  },
+  {
+    "name": "SM_Drive_Still_3",
+    "asset": "28791930d96e54d24b1e1cfa92ef50908dae2bc321437fcabf365b5830941a77",
+    "original": "e056590e4f117757fd02a5a9561652ea3b0e6018f4e4f8d57a67532e6bebf662",
+    "triangles": [
+      5432,
+      2824,
+      1140,
+      462
+    ],
+    "screens": [
+      1.0,
+      0.085,
+      0.034,
+      0.013
+    ]
+  },
+  {
+    "name": "SM_Drive_Still_5",
+    "asset": "7369ac002b58d6ed268b116001d503eea79005c6a9fd698ecc9ba7d02e329f3c",
+    "original": "b4b0767c02d6e70b4325034fa253a04e1db184a61e1506355ddd282dc63dea53",
+    "triangles": [
+      6320,
+      3286,
+      1328,
+      538
+    ],
+    "screens": [
+      1.0,
+      0.085,
+      0.034,
+      0.013
+    ]
+  },
+  {
+    "name": "SM_Drive_Still_7",
+    "asset": "b39e3a1bbcb0f6c60f59e7c47f4468121aa505a724f4be0652966f9502f4de86",
+    "original": "4d8f4e3375bd25e864b1dd6f8d84eab710e4a5a767a7e8db2b4d580d68922697",
+    "triangles": [
+      5432,
+      2824,
+      1140,
+      462
+    ],
+    "screens": [
+      1.0,
+      0.085,
+      0.034,
+      0.013
+    ]
+  },
+  {
+    "name": "SM_Drive_Toolbench_2",
+    "asset": "c80485f2bea2574bbbf3652438b5f2264dca89c4c6ec9bc5e4c0f1861a6a34f6",
+    "original": "0e459cc1bac01da9afe279b4460d18d280be38bbc34f4f9ce475dc22b1de4c23",
+    "triangles": [
+      3648,
+      1896,
+      766,
+      310
+    ],
+    "screens": [
+      1.0,
+      0.085,
+      0.034,
+      0.013
+    ]
+  },
+  {
+    "name": "SM_Drive_Toolbench_24",
+    "asset": "1cb53689d5d0bff17b971352c57859a6d0087ee09bf84d9c63429cf6ac4c5116",
+    "original": "08d59523bd05bbe606007507382fe83118d3db9fcd1c39dec101ea60d6c0166d",
+    "triangles": [
+      620,
+      204
+    ],
+    "screens": [
+      1.0,
+      0.032
+    ]
+  },
+  {
+    "name": "SM_Drive_Toolbench_28",
+    "asset": "64534092806fdc21d2dcc55292316088710f75b17a30d3f07d84deb9a829fc18",
+    "original": "491ffd6f2cffe401567c18990f8bc19ebd415efd539e175f773d69e74c419936",
+    "triangles": [
+      3296,
+      1714,
+      692,
+      280
+    ],
+    "screens": [
+      1.0,
+      0.085,
+      0.034,
+      0.013
+    ]
+  },
+  {
+    "name": "SM_Drive_Toolbench_3",
+    "asset": "a3f9649671f6e0732114e8a23cf21751b661d5855bf542e4eff20616cf8912f2",
+    "original": "68bb01c4e766aa01b6e4fbcb37308aadf6b56f05f4b0185d35bb1770417485d9",
+    "triangles": [
+      3648,
+      1896,
+      766,
+      310
+    ],
+    "screens": [
+      1.0,
+      0.085,
+      0.034,
+      0.013
+    ]
+  },
+  {
+    "name": "SM_Drive_Toolbench_30",
+    "asset": "7a24aae0fd1855726e4d432128d5b62315dd476269cbdc313d52716fdef7babe",
+    "original": "e20a44e1eacc481b8dd5844f5406f7f96dacb431ea2c747eb68f0e3956f7c43c",
+    "triangles": [
+      320,
+      106
+    ],
+    "screens": [
+      1.0,
+      0.032
+    ]
+  },
+  {
+    "name": "SM_Drive_Toolbench_31",
+    "asset": "930bb72872e14f8ed8dca214dda3bd5d6551a9b5f08fdb1e4936afd7b2cbe894",
+    "original": "2b00fd5bea3324dab7ee4509d4c0dba160e5b2c1d612a847625eb443ca1fd3f0",
+    "triangles": [
+      700,
+      232
+    ],
+    "screens": [
+      1.0,
+      0.032
+    ]
+  },
+  {
+    "name": "SM_Drive_Toolbench_33",
+    "asset": "4229fd96fdfb7cbe99021ebd2f155fa810160b7c74245f6b7975295be7c84d9d",
+    "original": "c574b16ea3cc64839654487559ee3018eff62b20696ef329350e58a5b08cc825",
+    "triangles": [
+      3216,
+      1672,
+      676,
+      274
+    ],
+    "screens": [
+      1.0,
+      0.085,
+      0.034,
+      0.013
+    ]
+  },
+  {
+    "name": "SM_Drive_Toolbench_34",
+    "asset": "eeb6fe5d6f5553d5f77d8bd2e478cb11545bd93384e9e58409c0511779399100",
+    "original": "913dd933dfb65545e132df99c061f05a91e91d1d8328bbe63cec6db3475850f3",
+    "triangles": [
+      3216,
+      1672,
+      676,
+      274
+    ],
+    "screens": [
+      1.0,
+      0.085,
+      0.034,
+      0.013
+    ]
+  },
+  {
+    "name": "SM_Drive_Toolbench_38",
+    "asset": "4d82bfd97861e0a2ad5d9a0db9fcafa07540ef73aaea265b1e8b247f3af3a33b",
+    "original": "59f31b2ca71769cf0729122eefdc58559e187442869b6d06a2f1001f39799787",
+    "triangles": [
+      252,
+      84
+    ],
+    "screens": [
+      1.0,
+      0.032
+    ]
+  },
+  {
+    "name": "SM_Drive_Toolbench_39",
+    "asset": "e791f76e73e57b72433aa437a723e2fdff55ae79c84d43f05f595a2758dfc5d6",
+    "original": "d03ab3c933ed3e0f3253dc0c85d412ed1a5072e05eee566f7808a6d6e1d1172e",
+    "triangles": [
+      252,
+      84
+    ],
+    "screens": [
+      1.0,
+      0.032
+    ]
+  },
+  {
+    "name": "SM_Drive_Toolbench_5",
+    "asset": "f176734195b75d112f7963dbc59cd893d5a65033486556d0be47982f5ccc35e7",
+    "original": "bfb09d40d51e0587e38b0107aae0df28f0050b394dca24b7d7d4bdd67424db9f",
+    "triangles": [
+      2528,
+      1112,
+      404
+    ],
+    "screens": [
+      1.0,
+      0.061,
+      0.02
+    ]
+  },
+  {
+    "name": "SM_Drive_Transmuter_10",
+    "asset": "8b4d23469c9eaa01b541060c6fa15ba8f6fbaf25a9f3a32d487ce73cfd7a90ae",
+    "original": "c22979e958a896f611409930fcdf19b2a6e6e706788fcf1be58aeed8fbbefbc4",
+    "triangles": [
+      3961,
+      2060,
+      831,
+      335
+    ],
+    "screens": [
+      1.0,
+      0.085,
+      0.034,
+      0.013
+    ]
+  },
+  {
+    "name": "SM_Drive_Transmuter_6",
+    "asset": "b09afe8e892e56451901171575ec8afbe9097c0d37bf72784940fd11a6d8da54",
+    "original": "893881ba43475cfc8b6f43e529e78c98f774962fc159bc445e8ac655a28f3ce4",
+    "triangles": [
+      428,
+      142
+    ],
+    "screens": [
+      1.0,
+      0.032
+    ]
+  },
+  {
+    "name": "SM_Drive_Transmuter_7",
+    "asset": "0748d7b06673ebc9a47ccfef5d5fa3528449aedf4aa69a984c98584b2998b793",
+    "original": "d90ca815fbaaefa1b3d98218124d02b312d8cb3e1c044cb66da218ac81adb740",
+    "triangles": [
+      4748,
+      2468,
+      998,
+      404
+    ],
+    "screens": [
+      1.0,
+      0.085,
+      0.034,
+      0.013
+    ]
+  },
+  {
+    "name": "SM_Drive_Washdeck_4",
+    "asset": "214baefd403e4a3692ac91c43de5f3cbc8de77eea1ea406fe6849519f654f243",
+    "original": "0bd745be842636571f30196d381ad2756852514ae0261a523a87bf6cb13090bc",
+    "triangles": [
+      13532,
+      7036,
+      2842,
+      1150
+    ],
+    "screens": [
+      1.0,
+      0.085,
+      0.034,
+      0.013
+    ]
+  },
+  {
+    "name": "SM_Drive_Washdeck_5",
+    "asset": "cd029bbac3ffae13dde2d8e2f8ae1beb90169593892913335c85178a6f906b3a",
+    "original": "bc81b8f3a9eb8164510ebe37d11438656cf4ca7eea560e390c7eae8ecc7ce7bf",
+    "triangles": [
+      13532,
+      7036,
+      2842,
+      1150
+    ],
+    "screens": [
+      1.0,
+      0.085,
+      0.034,
+      0.013
+    ]
+  },
+  {
+    "name": "SM_Drive_Wetassembly_12",
+    "asset": "bffa9cefa41afd6d464b9726976212479cdd044c1b627d04ae3bd96fc5b69cdd",
+    "original": "adc58f45d81275d75f99d215dc26836f20df7f1c425b2394d4acfac47c1338bb",
+    "triangles": [
+      3252,
+      1692,
+      682,
+      276
+    ],
+    "screens": [
+      1.0,
+      0.085,
+      0.034,
+      0.013
+    ]
+  },
+  {
+    "name": "SM_Drive_Wetassembly_4",
+    "asset": "2765fa9cbf48d65e6a154af4dd2d5c2f584c78cbd7c7d1246181c86caa2283d9",
+    "original": "53eda044ce4aaec78c293facb3ec171b06c166f64ccb0a28b0de222b31c77c9e",
+    "triangles": [
+      18040,
+      9380,
+      3788,
+      1534
+    ],
+    "screens": [
+      1.0,
+      0.085,
+      0.034,
+      0.013
+    ]
+  },
+  {
+    "name": "SM_FI_DistanceCard",
+    "asset": "4bdc6924f6183d3482d3379837c6e0334a910be57359210c3122ddf29a3b6780"
+  },
+  {
+    "name": "SM_Feed0_DPBlastFurnace_2",
+    "asset": "24f1070f7ee4632d6d2909c77d1ec50b8cb2f7a299c36b6a95235869c96d62a9",
+    "original": "c005e8159656bee0c4f9a43fc9b3e31e31516d7d74da5b92330c01c3bb86e5ae",
+    "triangles": [
+      278,
+      92
+    ],
+    "screens": [
+      1.0,
+      0.032
+    ]
+  },
+  {
+    "name": "SM_Feed0_DPEtchingLine_2",
+    "asset": "04f025eea0c13690eccc5c4f5173776e9f67e605294e69d15da7f838cb376cd7",
+    "original": "cd52fade87870ea381b362a5e38920e65757862d6f4f613c7449a241737dc7d0",
+    "triangles": [
+      264,
+      88
+    ],
+    "screens": [
+      1.0,
+      0.032
+    ]
+  },
+  {
+    "name": "SM_Feed0_DPFilterPress_2",
+    "asset": "72b4f577b8e59f356e6a1cb4f90d2dc7b6d6aced96e7ff730e38d6411f28c571",
+    "original": "4faf1dce88f0c59837bf3de04720ab366e215971a141eabea37d03a672958219",
+    "triangles": [
+      278,
+      92
+    ],
+    "screens": [
+      1.0,
+      0.032
+    ]
+  },
+  {
+    "name": "SM_Feed0_DPGasScrubber_2",
+    "asset": "ac51f44c29f031c53a1804737ea3e92ac93e4a3a1c4c6f591eedf7beb2cd8623",
+    "original": "4145723e5a30225d41ab7bba1b688a9bef8502fb156ae0c00316c95046fd64ea",
+    "triangles": [
+      1208,
+      532,
+      194
+    ],
+    "screens": [
+      1.0,
+      0.061,
+      0.02
+    ]
+  },
+  {
+    "name": "SM_Feed0_DPLimeSlaker_2",
+    "asset": "f28339aff03d0fa5741e821b3e3a8290f05cb59384eb51809b19f5bcc531489b",
+    "original": "3751e075e769528bd8d04686849ad14a55a10bfa93112c2b18f0cdb90aaa66b4",
+    "triangles": [
+      1208,
+      532,
+      194
+    ],
+    "screens": [
+      1.0,
+      0.061,
+      0.02
+    ]
+  },
+  {
+    "name": "SM_Feed0_DPPrecastBed_2",
+    "asset": "c3f6473c2dad4f12d75e4b3353a4051e48ca14b2d8e914b2f5af8ebfa8d4f274",
+    "original": "926b16e2ba1deb9a85e8d2b0a0dc244477bec7e9030b40aa62a7cfa63e9b7274",
+    "triangles": [
+      264,
+      88
+    ],
+    "screens": [
+      1.0,
+      0.032
+    ]
+  },
+  {
+    "name": "SM_Feed0_DPPrecisionAssembler_2",
+    "asset": "6e9c0b96f578096c5f7c4e9547e76f7a749cab57c4a9c6cd3f151ae79a78031a",
+    "original": "8627dc9558f39d9ce3f06226f583ba3ca50db346b61ae8da7188284fdaea779c",
+    "triangles": [
+      5446,
+      2832,
+      1144,
+      460
+    ],
+    "screens": [
+      1.0,
+      0.085,
+      0.034,
+      0.013
+    ]
+  },
+  {
+    "name": "SM_Feed0_DPRailServiceDepot_2",
+    "asset": "09dd451d8e196ea9d065aa0362a6b029bbd9c18246b5c657525251dde24c3431",
+    "original": "9268b4099fe990b72c33ad823e3395d7ecbe2194df9029b5ab8a2c61beacdebc",
+    "triangles": [
+      284,
+      94
+    ],
+    "screens": [
+      1.0,
+      0.032
+    ]
+  },
+  {
+    "name": "SM_Feed0_DPSlagGranulator_2",
+    "asset": "828bcf410d894c9abaead202110b8b97e43278efc8b106714e2367755817ef77",
+    "original": "0d6af339e9f6205fe18d8db1a0ee4e7a360207074e4478316fc590f15576769e",
+    "triangles": [
+      194,
+      64
+    ],
+    "screens": [
+      1.0,
+      0.032
+    ]
+  },
+  {
+    "name": "SM_FieldGauge",
+    "asset": "b4aa8c8e856c9ec79a04b01a74c9a6f6f514bfb3740d90d2a941ba61c24603c8",
+    "original": "3ce6bd183f31764ce6a36da728cc9326423fe2d49f167377613f686172278feb",
+    "triangles": [
+      3308,
+      1720,
+      694,
+      282
+    ],
+    "screens": [
+      1.0,
+      0.085,
+      0.034,
+      0.013
+    ]
+  },
+  {
+    "name": "SM_Goods0_DPAnnealingLehr_3",
+    "asset": "498cab603baff835ed3d8de66af5d52ec1a5216ca1c2459e66f31f3d218c2e28",
+    "original": "01b3734fad1808516ef71eeb303f409e0f0a53cf65211f4ddf0d3c52b4b4e043",
+    "triangles": [
+      264,
+      88
+    ],
+    "screens": [
+      1.0,
+      0.032
+    ]
+  },
+  {
+    "name": "SM_Goods0_DPCoilWinder_3",
+    "asset": "787024e1773af8e83dbddae1b89bde1f1472a954895994821b4bc397bbe1204c",
+    "original": "c369b07af9185bb58d3ad4d73a4f8cbb15a066d7a7ff5c49bea532a32c1b7e36",
+    "triangles": [
+      5446,
+      2832,
+      1144,
+      460
+    ],
+    "screens": [
+      1.0,
+      0.085,
+      0.034,
+      0.013
+    ]
+  },
+  {
+    "name": "SM_Goods0_DPForgingHammer_3",
+    "asset": "4e4c4c74aac8f90cb895d3b2489edf9901424b0fcd3aa5ba6b6120d538df9426",
+    "original": "e8fbd8eeddacd87d6f308e2c6b806413a42012b2e3b62e2640e534eaff645c4d",
+    "triangles": [
+      300,
+      100
+    ],
+    "screens": [
+      1.0,
+      0.032
+    ]
+  },
+  {
+    "name": "SM_Goods0_DPPrecastBed_3",
+    "asset": "4f9c05cfce8d098c5e7254a2554a3d71e2eaf35821d30bfae0c07e52e8859452",
+    "original": "8cdd4e6a748e6d9b371ac7e87f6d05298584b850d46c96a90e5c8533bef69d6e",
+    "triangles": [
+      316,
+      104
+    ],
+    "screens": [
+      1.0,
+      0.032
+    ]
+  },
+  {
+    "name": "SM_Goods0_DPRubberCalender_3",
+    "asset": "45f5993fa73fdc866e5352d76b1056b1307b0821e9e882955fca3151ded4f67e",
+    "original": "907df315e2d5d050c83c300a155b8318fe93e81e92aed6c79b10713b1a0ec741",
+    "triangles": [
+      220,
+      72
+    ],
+    "screens": [
+      1.0,
+      0.032
+    ]
+  },
+  {
+    "name": "SM_Goods0_DPTarStill_3",
+    "asset": "a5810f76a51deb603171138fb401319e22e4631f36688de7a310088852a26b0b",
+    "original": "c605e1b8d4781896ac4b0d760ebc4105b2d312b62d7a9ae9fb1502f853edc265",
+    "triangles": [
+      4502,
+      2342,
+      946,
+      382
+    ],
+    "screens": [
+      1.0,
+      0.085,
+      0.034,
+      0.013
+    ]
+  },
+  {
+    "name": "SM_Goods0_DPTunnelKiln_3",
+    "asset": "9c2cb351e4ac10719a97f267420e186f855c72a6b534f8f1fe12d3a9ed149a4b",
+    "original": "4b10a0e2e49308d8a34c9003e1e9c7e82f970d1eef996453b9a2206b3a6497b2",
+    "triangles": [
+      3150,
+      1637,
+      661,
+      268
+    ],
+    "screens": [
+      1.0,
+      0.085,
+      0.034,
+      0.013
+    ]
+  },
+  {
+    "name": "T_FI_Distance_Accelerator",
+    "asset": "b908a49c39db575bebd39e4eb446d6447dda7db19fd07772f9e45b457264312a"
+  },
+  {
+    "name": "T_FI_Distance_Alloypot",
+    "asset": "ab9c25e798c75b3618c6b45d3ea579f62979d0f40fb0de308d30b682e27f97ac"
+  },
+  {
+    "name": "T_FI_Distance_Boiler",
+    "asset": "9124b5126ffbaec4dd7fb0fd4fc1f1be61984ef539b862bb51e327acf29c7e96"
+  },
+  {
+    "name": "T_FI_Distance_Breaker",
+    "asset": "ce2c6d1d52244dca08d3f1495a3a403f666bf1ae452675b14f097a41b52a7026"
+  },
+  {
+    "name": "T_FI_Distance_Castingwheel",
+    "asset": "7702c1d4235b91a3a9b50bc98610132795b1adc50a387862dec79054d74bf212"
+  },
+  {
+    "name": "T_FI_Distance_Cleanbench",
+    "asset": "8186a411a76de7f7d890e26514b35e4b0b32c86401918fa479be2eaa898cf7fa"
+  },
+  {
+    "name": "T_FI_Distance_Cylindermill",
+    "asset": "1922997d9253c2b9415465397e0cadeeb158486f544f4892343bc62a257857e5"
+  },
+  {
+    "name": "T_FI_Distance_DPAcidPlant",
+    "asset": "bd8ea6d80bce5ee88b8e20db9b46873dcf34c4449bc0120580fc6035ecd10949"
+  },
+  {
+    "name": "T_FI_Distance_DPAirCompressor",
+    "asset": "2f4a5d3c58a6719c9b06b680d1f0f5d76c9103091bcc72b320f868d8c423262d"
+  },
+  {
+    "name": "T_FI_Distance_DPAirCondenser",
+    "asset": "f68a582dc83c0793059b11d46e9ee452c97a2d202baf02fb69f629fdfadddd22"
+  },
+  {
+    "name": "T_FI_Distance_DPAnnealingLehr",
+    "asset": "27163715502b2c3dfe682ceea9bb74287b3735c3d5e7af92fb9be62a951ca345"
+  },
+  {
+    "name": "T_FI_Distance_DPBlastFurnace",
+    "asset": "5f2efe4a239d51dac72678388103eafe0ae256eed59c730a8bed40e7b9c57cea"
+  },
+  {
+    "name": "T_FI_Distance_DPCalibrationBench",
+    "asset": "a5b038f48f44f0226ab9c12ea22d0dc11c58c40316466b6ac40ebba5588eea40"
+  },
+  {
+    "name": "T_FI_Distance_DPCementMill",
+    "asset": "938e55e8e45a11d6408cbffb9a0d28788ed3c9c9d0b25b2c0acae283b92369dd"
+  },
+  {
+    "name": "T_FI_Distance_DPClinkerCooler",
+    "asset": "a06ee27b463c94ae60e036bcc86f1aa0b62e3e1d03066088d63aadbf165fb38d"
+  },
+  {
+    "name": "T_FI_Distance_DPCoilWinder",
+    "asset": "1b7878ca4a10b493af708138c4320e2d12b2baa7eb4e47a23f56b863133ece33"
+  },
+  {
+    "name": "T_FI_Distance_DPCokeOvenBattery",
+    "asset": "3492cf28852efdf468ddf8002dbd2e13ab88d8d3961139d2753b18f2d5707599"
+  },
+  {
+    "name": "T_FI_Distance_DPContinuousCaster",
+    "asset": "ddd6b5ea6b88d05cfdba68dede92eb9c69452932ae9fbff35e3acc52206ae249"
+  },
+  {
+    "name": "T_FI_Distance_DPCoolingTower",
+    "asset": "614ddd775a27c5ad6454b1745cf2bffb501c898d7b13238d925a6f6be43ed756"
+  },
+  {
+    "name": "T_FI_Distance_DPCopperConverter",
+    "asset": "214f1ae6f444f33dd5a2fe535c7fc9039b5cce032d4acb74d966a79d78d3c0fe"
+  },
+  {
+    "name": "T_FI_Distance_DPElectrolyticRecoveryCell",
+    "asset": "47cfd3007626660253e574748ae919be9ea5a6ad73e21a9a9c6d1203e878f7f1"
+  },
+  {
+    "name": "T_FI_Distance_DPEtchingLine",
+    "asset": "2fa38fe0d013a7ea513e0a661e399a603430b2934dd738e393f088b812c298de"
+  },
+  {
+    "name": "T_FI_Distance_DPFeedHeater",
+    "asset": "1da2e79dfe63bc667744cc92252438e2510e7471cd46bf94753940fff1b1b2f8"
+  },
+  {
+    "name": "T_FI_Distance_DPFibreBushing",
+    "asset": "85a500919961eb1955460905a6abd36f2cccf9035f16634f4d5439dfb484ee64"
+  },
+  {
+    "name": "T_FI_Distance_DPFibreGrader",
+    "asset": "4838a240eda6d2cc63d393f5c2ad193d8706c0fbb07d13915d1c6d0e5549721a"
+  },
+  {
+    "name": "T_FI_Distance_DPFilterPress",
+    "asset": "85e953999657d5f8973c292b77548eb484ba5a1ffa129c357539672a00d67db7"
+  },
+  {
+    "name": "T_FI_Distance_DPFloatBath",
+    "asset": "ef6873fbc20f259e051b39eeaa961ce5b3055c889722f04b8df1bc4a83f8fba8"
+  },
+  {
+    "name": "T_FI_Distance_DPForgingHammer",
+    "asset": "2391f2027f5b25ace8664e11945d10bddbcb34dfe1a7d5f98702263541c770ca"
+  },
+  {
+    "name": "T_FI_Distance_DPFractionatingColumn",
+    "asset": "9e68d3a34d3e2a9597ba0403cd69cde6e3b245b31b976b9a92290bc489097234"
+  },
+  {
+    "name": "T_FI_Distance_DPGasScrubber",
+    "asset": "74802ab623fc798e619c2ca7829239ba33f8421c65ee8fee9a31e501aeb66e46"
+  },
+  {
+    "name": "T_FI_Distance_DPGlassFurnace",
+    "asset": "d2debe0a3db8c5183a0950f9ebf7ad5ccacb05059f1b39f34b372f5fbd099fe5"
+  },
+  {
+    "name": "T_FI_Distance_DPLimeSlaker",
+    "asset": "4dd1bb257ad5aa5d0f626100c859ee53c079201301b9610f7570fdc0ae90c229"
+  },
+  {
+    "name": "T_FI_Distance_DPMatteSmelter",
+    "asset": "db592d942f2332a8aa96f5e83a6a74d6d079338243e47d14b551d3e0938a070b"
+  },
+  {
+    "name": "T_FI_Distance_DPMechanicalAssembler",
+    "asset": "95cf314c59767ca3059c641226e9ce22be984a44beb87618633359beef856ae3"
+  },
+  {
+    "name": "T_FI_Distance_DPPaperMill",
+    "asset": "84920ec9f40cc666dd9eb9e3a96fafe156bb65856c027d61bde4ac2357254db9"
+  },
+  {
+    "name": "T_FI_Distance_DPPrecastBed",
+    "asset": "027d3828c2b196cceb8fcf377ed4314778fd8be820bf3c70e200debde7239bf1"
+  },
+  {
+    "name": "T_FI_Distance_DPPrecisionAssembler",
+    "asset": "44d187b7e7db7e583444a74dbd65747df9b7ef06fdb3035e5a43786a3cc8f304"
+  },
+  {
+    "name": "T_FI_Distance_DPPressureSwingSeparator",
+    "asset": "ca7b420acd17da80e2b8da60925192305bce70643b21bf2d2e9feb82e7d7ed1d"
+  },
+  {
+    "name": "T_FI_Distance_DPProcessReactor",
+    "asset": "2e830baea4037a3043da817d74fbcd6129c6358b8a9de6ebfafd45718b790194"
+  },
+  {
+    "name": "T_FI_Distance_DPPropagationNursery",
+    "asset": "656b627c6de3378303491ef8af92dbb15eef0cc61a62d28866a0796786c75bff"
+  },
+  {
+    "name": "T_FI_Distance_DPPulpDigester",
+    "asset": "898e5746c9171dfb5b5ff64a296a269d00b5291f3c3999fe152143fed57bcb3d"
+  },
+  {
+    "name": "T_FI_Distance_DPRailServiceDepot",
+    "asset": "a6d08268ea562baa9ce4c10757ace2df06be11233335023acddd4dbdce4cf878"
+  },
+  {
+    "name": "T_FI_Distance_DPRecoveryBoiler",
+    "asset": "20effbeee8fad188f67c80a8f9cc821ad839b0ba7bffe2525c541d248313caf1"
+  },
+  {
+    "name": "T_FI_Distance_DPRubberCalender",
+    "asset": "7a1239d6befa5b411a716a54d5d918b5fbfae160448c3f679c504c9de7aa741f"
+  },
+  {
+    "name": "T_FI_Distance_DPSettlingTank",
+    "asset": "88cda92feb47980717af0bae08f300294ab0e0f29f44f4c72596fb3bb2d27ad5"
+  },
+  {
+    "name": "T_FI_Distance_DPSlagGranulator",
+    "asset": "a83cdd97b65bdef5ee9a3f22c62d85bf99991a8d02f9167199d0a956538b326d"
+  },
+  {
+    "name": "T_FI_Distance_DPSolventStill",
+    "asset": "af0f71f49f5bd54b4456cc2769eb254033dea941e3dd8abd3fe957d7c4c2d35a"
+  },
+  {
+    "name": "T_FI_Distance_DPSteelConverter",
+    "asset": "f07119044074d03c768e01e13fc30b534653828f6b9bb48cd95dad7c790535c4"
+  },
+  {
+    "name": "T_FI_Distance_DPSurfaceCondenser",
+    "asset": "8385beff97f7e635ea659f9dc2dd2b4cd1a923f199c13f4a7b609eca5c995fc8"
+  },
+  {
+    "name": "T_FI_Distance_DPTarStill",
+    "asset": "4745349f5ebe130c09a93eedb43e5bb122b3d90ac034e0b5f0d5dbeb9315e880"
+  },
+  {
+    "name": "T_FI_Distance_DPTimberSplitter",
+    "asset": "0d578a5db725df8c489ec8678a5f97aea0103ba8c3d04c72b310127cc5dd742c"
+  },
+  {
+    "name": "T_FI_Distance_DPTransportWorkshop",
+    "asset": "f41eb4294fed3a861075012bee6ad476d8dbf8281400fc2633cac64230a13f46"
+  },
+  {
+    "name": "T_FI_Distance_DPTunnelKiln",
+    "asset": "51b46967a5ede5187298ad090845ba88995c8cfe928870c5f9237871d71bdbe5"
+  },
+  {
+    "name": "T_FI_Distance_DPWheelLathe",
+    "asset": "d2a7b1d6e4aad17387bc17c2da0b0614ac0830618fb761e360f0d86bdd209185"
+  },
+  {
+    "name": "T_FI_Distance_DPWorkshopBench",
+    "asset": "ef30f2003f0dc0304be57aeafec4574f78db277176118caa30155113723d305d"
+  },
+  {
+    "name": "T_FI_Distance_Filler",
+    "asset": "066673d1779ba414ebec9d659168fae41d14bbac683cea5771817263e96c4928"
+  },
+  {
+    "name": "T_FI_Distance_Fittingtable",
+    "asset": "3ae6e3ef379e9240f879fbe39c267785822a2061ce21c69bc45d385689e4ba94"
+  },
+  {
+    "name": "T_FI_Distance_Fractionator",
+    "asset": "a71e7dc12beeb541dcc5074a26df9fc84be858e657975d385fd0fcefa198a4ac"
+  },
+  {
+    "name": "T_FI_Distance_Gantry",
+    "asset": "6b6731e8f8482651ab47d83df5ee0179507dc1cab5494f8a95c2daadece9e6d9"
+  },
+  {
+    "name": "T_FI_Distance_Hearth",
+    "asset": "b0aadbe4c91513d1d37855f3b5e45b044c17eed9a3385992cb4198de111c603d"
+  },
+  {
+    "name": "T_FI_Distance_HighMast",
+    "asset": "79ff9d2d48e3baa24648988a454fa39b1a3a909344bc0c2bcf0cc969629cddf7"
+  },
+  {
+    "name": "T_FI_Distance_Imprinter",
+    "asset": "0cf3092213e014f6305a0da897aae08747ee9376ae2ea047614d5958509099ba"
+  },
+  {
+    "name": "T_FI_Distance_Kiln",
+    "asset": "771d902cd7cab119c0540b68605eb3865ff063442d0f76fdcb603a6b1bc0bf5e"
+  },
+  {
+    "name": "T_FI_Distance_Melttower",
+    "asset": "9b4cdbe0101c43b4adb7bd7001e09f570ff288dc8ad8435c0e69445bbd536df0"
+  },
+  {
+    "name": "T_FI_Distance_MineHead",
+    "asset": "87a8f931c63376541ad13b5de535558af2ddb80a9cde1d4c2d4adc6b27b00a43"
+  },
+  {
+    "name": "T_FI_Distance_Mixer",
+    "asset": "f046db66a0e053f919f149f2a74d3760d5623651ddc1612c842420a4933d6923"
+  },
+  {
+    "name": "T_FI_Distance_OilMill",
+    "asset": "76251e2be63478581b7f5c9ec1d6ba8e86ed41ed4ffe1db4e32955fe0fb3500b"
+  },
+  {
+    "name": "T_FI_Distance_Preheater",
+    "asset": "aad3dad5d4fa8de23afbe2745bb97233965ea35aaa94514686787bf08637e303"
+  },
+  {
+    "name": "T_FI_Distance_Reactor",
+    "asset": "c5ae8f0b418aadc85bf41999a360d8fa1352b69736c0e604660fe55ff0b48088"
+  },
+  {
+    "name": "T_FI_Distance_RidgeRotor",
+    "asset": "41037b27ccccaf6125c8d93ad22898b1be06be9ce6f5aeeed6ff815b0d9493d8"
+  },
+  {
+    "name": "T_FI_Distance_Rollstand",
+    "asset": "809a1d46a1a848414baaf91c51ba639eb233d8995ebd971133fcbc09c5fee9ff"
+  },
+  {
+    "name": "T_FI_Distance_Ropeway",
+    "asset": "d7cde462415fa4bf5b12ab6f7804d479498f4dacbb061094fd9d1440f5457548"
+  },
+  {
+    "name": "T_FI_Distance_Settler",
+    "asset": "d8d7df60f2555b49b4c2790d1d9e7652c572c406a2c4dd4cedf384ac30693b0e"
+  },
+  {
+    "name": "T_FI_Distance_Shaker",
+    "asset": "186023d7b016e95a52e9ea7a7f29f8db6014b49bf2a67f4aab42da357c339414"
+  },
+  {
+    "name": "T_FI_Distance_SteamTurbine",
+    "asset": "86c223aa85a87163293290867ddb5c5ef46644ce4fc39a854449b998769e3bb1"
+  },
+  {
+    "name": "T_FI_Distance_Still",
+    "asset": "2b0c5c1967b9e4c7f1ef7a31bb24a672d235413c9fbda005fc4489c621e0d096"
+  },
+  {
+    "name": "T_FI_Distance_Toolbench",
+    "asset": "dbb803c7f172db93112735c0d87446af1ce326cfd884725e6b34a8a237a2b76f"
+  },
+  {
+    "name": "T_FI_Distance_Transmuter",
+    "asset": "46c74deeda8d07ffa1e45b2a442653b3611c1ce8d67926f782ab6adf170dd4a8"
+  },
+  {
+    "name": "T_FI_Distance_Washdeck",
+    "asset": "b2e2846bd225d8612aa8ded80a476170ab1bf6cb84c58297810b0435c9fff593"
+  },
+  {
+    "name": "T_FI_Distance_Wetassembly",
+    "asset": "49b9547d7bdcfaa5603f9950eb596986a78f31823726377079e0384a85b2cceb"
+  }
+]

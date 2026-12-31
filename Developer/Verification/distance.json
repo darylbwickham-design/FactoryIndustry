@@ -1,0 +1,1129 @@
+{
+  "assemblies": [
+    {
+      "id": "Accelerator",
+      "sourceTriangles": 308025,
+      "captureParts": 3,
+      "componentTriangles": 331641,
+      "lastLOD": 27885,
+      "minimumViewCoverage": 486,
+      "center": [
+        -0.25,
+        -2.0,
+        752.0
+      ],
+      "span": 4400.86523
+    },
+    {
+      "id": "Alloypot",
+      "sourceTriangles": 206168,
+      "captureParts": 16,
+      "componentTriangles": 227452,
+      "lastLOD": 22507,
+      "minimumViewCoverage": 691,
+      "center": [
+        -0.25,
+        -2.0,
+        524.638489
+      ],
+      "span": 2533.71826
+    },
+    {
+      "id": "Boiler",
+      "sourceTriangles": 228389,
+      "captureParts": 7,
+      "componentTriangles": 236465,
+      "lastLOD": 20862,
+      "minimumViewCoverage": 554,
+      "center": [
+        0.0,
+        -1.0,
+        849.0
+      ],
+      "span": 3433.19409
+    },
+    {
+      "id": "Breaker",
+      "sourceTriangles": 101858,
+      "captureParts": 5,
+      "componentTriangles": 108554,
+      "lastLOD": 9646,
+      "minimumViewCoverage": 731,
+      "center": [
+        0.0,
+        3.72354126,
+        468.0
+      ],
+      "span": 2091.83301
+    },
+    {
+      "id": "Castingwheel",
+      "sourceTriangles": 137536,
+      "captureParts": 9,
+      "componentTriangles": 148456,
+      "lastLOD": 15143,
+      "minimumViewCoverage": 724,
+      "center": [
+        -0.25,
+        -2.0,
+        441.0
+      ],
+      "span": 2462.34131
+    },
+    {
+      "id": "Cleanbench",
+      "sourceTriangles": 127798,
+      "captureParts": 4,
+      "componentTriangles": 151758,
+      "lastLOD": 14342,
+      "minimumViewCoverage": 803,
+      "center": [
+        0.0,
+        -2.0,
+        547.912659
+      ],
+      "span": 2554.85864
+    },
+    {
+      "id": "Cylindermill",
+      "sourceTriangles": 215006,
+      "captureParts": 23,
+      "componentTriangles": 222428,
+      "lastLOD": 22262,
+      "minimumViewCoverage": 572,
+      "center": [
+        -0.25,
+        -2.0,
+        510.5
+      ],
+      "span": 3126.26318
+    },
+    {
+      "id": "DPAcidPlant",
+      "sourceTriangles": 149110,
+      "captureParts": 8,
+      "componentTriangles": 155162,
+      "lastLOD": 13591,
+      "minimumViewCoverage": 685,
+      "center": [
+        31.75,
+        -0.25,
+        994.232483
+      ],
+      "span": 3073.71704
+    },
+    {
+      "id": "DPAirCompressor",
+      "sourceTriangles": 127536,
+      "captureParts": 6,
+      "componentTriangles": 135728,
+      "lastLOD": 11828,
+      "minimumViewCoverage": 617,
+      "center": [
+        0.0,
+        -0.25,
+        497.0
+      ],
+      "span": 2506.50879
+    },
+    {
+      "id": "DPAirCondenser",
+      "sourceTriangles": 139219,
+      "captureParts": 7,
+      "componentTriangles": 145179,
+      "lastLOD": 12454,
+      "minimumViewCoverage": 675,
+      "center": [
+        -132.5,
+        -0.25,
+        432.25
+      ],
+      "span": 2280.4812
+    },
+    {
+      "id": "DPAnnealingLehr",
+      "sourceTriangles": 119818,
+      "captureParts": 5,
+      "componentTriangles": 126042,
+      "lastLOD": 11080,
+      "minimumViewCoverage": 667,
+      "center": [
+        1.5,
+        -0.25,
+        443.5
+      ],
+      "span": 2464.29858
+    },
+    {
+      "id": "DPBlastFurnace",
+      "sourceTriangles": 147000,
+      "captureParts": 5,
+      "componentTriangles": 155194,
+      "lastLOD": 13650,
+      "minimumViewCoverage": 651,
+      "center": [
+        0.0,
+        -0.25,
+        1365.0
+      ],
+      "span": 3757.09717
+    },
+    {
+      "id": "DPCalibrationBench",
+      "sourceTriangles": 102224,
+      "captureParts": 8,
+      "componentTriangles": 112188,
+      "lastLOD": 10735,
+      "minimumViewCoverage": 624,
+      "center": [
+        0.0,
+        -2.0,
+        507.0
+      ],
+      "span": 2517.62036
+    },
+    {
+      "id": "DPCementMill",
+      "sourceTriangles": 95768,
+      "captureParts": 4,
+      "componentTriangles": 102812,
+      "lastLOD": 9246,
+      "minimumViewCoverage": 653,
+      "center": [
+        0.0,
+        -2.0,
+        505.5
+      ],
+      "span": 2516.30054
+    },
+    {
+      "id": "DPClinkerCooler",
+      "sourceTriangles": 124753,
+      "captureParts": 6,
+      "componentTriangles": 130757,
+      "lastLOD": 11330,
+      "minimumViewCoverage": 560,
+      "center": [
+        0.0,
+        -2.0,
+        450.5
+      ],
+      "span": 2470.18848
+    },
+    {
+      "id": "DPCoilWinder",
+      "sourceTriangles": 116169,
+      "captureParts": 5,
+      "componentTriangles": 135711,
+      "lastLOD": 12220,
+      "minimumViewCoverage": 704,
+      "center": [
+        0.0,
+        -0.25,
+        466.5
+      ],
+      "span": 2480.73926
+    },
+    {
+      "id": "DPCokeOvenBattery",
+      "sourceTriangles": 119650,
+      "captureParts": 8,
+      "componentTriangles": 128129,
+      "lastLOD": 11972,
+      "minimumViewCoverage": 696,
+      "center": [
+        -0.149993896,
+        -2.0,
+        684.0
+      ],
+      "span": 2692.27173
+    },
+    {
+      "id": "DPContinuousCaster",
+      "sourceTriangles": 113042,
+      "captureParts": 5,
+      "componentTriangles": 121042,
+      "lastLOD": 11331,
+      "minimumViewCoverage": 588,
+      "center": [
+        0.0,
+        -2.0,
+        499.25
+      ],
+      "span": 2510.83545
+    },
+    {
+      "id": "DPCoolingTower",
+      "sourceTriangles": 119414,
+      "captureParts": 4,
+      "componentTriangles": 125478,
+      "lastLOD": 11085,
+      "minimumViewCoverage": 737,
+      "center": [
+        1.75,
+        -0.25,
+        1136.0
+      ],
+      "span": 3298.98828
+    },
+    {
+      "id": "DPCopperConverter",
+      "sourceTriangles": 117147,
+      "captureParts": 6,
+      "componentTriangles": 124451,
+      "lastLOD": 11178,
+      "minimumViewCoverage": 664,
+      "center": [
+        0.0,
+        -0.25,
+        665.0
+      ],
+      "span": 2671.62158
+    },
+    {
+      "id": "DPElectrolyticRecoveryCell",
+      "sourceTriangles": 107979,
+      "captureParts": 7,
+      "componentTriangles": 117043,
+      "lastLOD": 10765,
+      "minimumViewCoverage": 698,
+      "center": [
+        1.5,
+        -0.25,
+        476.75
+      ],
+      "span": 2490.61255
+    },
+    {
+      "id": "DPEtchingLine",
+      "sourceTriangles": 102052,
+      "captureParts": 7,
+      "componentTriangles": 124556,
+      "lastLOD": 11537,
+      "minimumViewCoverage": 656,
+      "center": [
+        0.0,
+        -0.25,
+        497.589996
+      ],
+      "span": 2507.021
+    },
+    {
+      "id": "DPFeedHeater",
+      "sourceTriangles": 137045,
+      "captureParts": 6,
+      "componentTriangles": 145329,
+      "lastLOD": 12860,
+      "minimumViewCoverage": 641,
+      "center": [
+        0.0,
+        -0.25,
+        500.0
+      ],
+      "span": 2508.44214
+    },
+    {
+      "id": "DPFibreBushing",
+      "sourceTriangles": 112468,
+      "captureParts": 5,
+      "componentTriangles": 128760,
+      "lastLOD": 11682,
+      "minimumViewCoverage": 678,
+      "center": [
+        0.0,
+        -0.25,
+        575.5
+      ],
+      "span": 2578.9729
+    },
+    {
+      "id": "DPFibreGrader",
+      "sourceTriangles": 132038,
+      "captureParts": 5,
+      "componentTriangles": 142710,
+      "lastLOD": 12618,
+      "minimumViewCoverage": 644,
+      "center": [
+        0.0,
+        -2.0,
+        432.25
+      ],
+      "span": 2455.89648
+    },
+    {
+      "id": "DPFilterPress",
+      "sourceTriangles": 104585,
+      "captureParts": 12,
+      "componentTriangles": 114359,
+      "lastLOD": 11586,
+      "minimumViewCoverage": 638,
+      "center": [
+        0.0,
+        -0.25,
+        465.0
+      ],
+      "span": 2478.82422
+    },
+    {
+      "id": "DPFloatBath",
+      "sourceTriangles": 89976,
+      "captureParts": 4,
+      "componentTriangles": 96024,
+      "lastLOD": 8487,
+      "minimumViewCoverage": 671,
+      "center": [
+        -134.0,
+        -0.25,
+        454.75
+      ],
+      "span": 2297.70093
+    },
+    {
+      "id": "DPForgingHammer",
+      "sourceTriangles": 113806,
+      "captureParts": 4,
+      "componentTriangles": 124120,
+      "lastLOD": 11667,
+      "minimumViewCoverage": 693,
+      "center": [
+        0.0,
+        -8.0,
+        774.5
+      ],
+      "span": 2713.83643
+    },
+    {
+      "id": "DPFractionatingColumn",
+      "sourceTriangles": 171433,
+      "captureParts": 8,
+      "componentTriangles": 177485,
+      "lastLOD": 15378,
+      "minimumViewCoverage": 648,
+      "center": [
+        1.75,
+        -0.25,
+        1394.23254
+      ],
+      "span": 3709.78296
+    },
+    {
+      "id": "DPGasScrubber",
+      "sourceTriangles": 141724,
+      "captureParts": 8,
+      "componentTriangles": 150112,
+      "lastLOD": 13322,
+      "minimumViewCoverage": 697,
+      "center": [
+        0.0,
+        -0.25,
+        794.232483
+      ],
+      "span": 2822.27734
+    },
+    {
+      "id": "DPGlassFurnace",
+      "sourceTriangles": 108790,
+      "captureParts": 4,
+      "componentTriangles": 116850,
+      "lastLOD": 10295,
+      "minimumViewCoverage": 787,
+      "center": [
+        -150.25,
+        -0.25,
+        588.5
+      ],
+      "span": 2408.42236
+    },
+    {
+      "id": "DPLimeSlaker",
+      "sourceTriangles": 108987,
+      "captureParts": 4,
+      "componentTriangles": 117427,
+      "lastLOD": 10490,
+      "minimumViewCoverage": 674,
+      "center": [
+        0.0,
+        -0.25,
+        538.897522
+      ],
+      "span": 2544.11279
+    },
+    {
+      "id": "DPMatteSmelter",
+      "sourceTriangles": 112802,
+      "captureParts": 5,
+      "componentTriangles": 120342,
+      "lastLOD": 10680,
+      "minimumViewCoverage": 752,
+      "center": [
+        0.0,
+        -0.25,
+        865.0
+      ],
+      "span": 2912.46411
+    },
+    {
+      "id": "DPMechanicalAssembler",
+      "sourceTriangles": 123934,
+      "captureParts": 8,
+      "componentTriangles": 133015,
+      "lastLOD": 11938,
+      "minimumViewCoverage": 541,
+      "center": [
+        0.149993896,
+        17.5,
+        507.0
+      ],
+      "span": 3137.83325
+    },
+    {
+      "id": "DPPaperMill",
+      "sourceTriangles": 135971,
+      "captureParts": 7,
+      "componentTriangles": 142693,
+      "lastLOD": 12756,
+      "minimumViewCoverage": 704,
+      "center": [
+        0.0,
+        -2.0,
+        480.0
+      ],
+      "span": 2494.3623
+    },
+    {
+      "id": "DPPrecastBed",
+      "sourceTriangles": 100185,
+      "captureParts": 4,
+      "componentTriangles": 108209,
+      "lastLOD": 9470,
+      "minimumViewCoverage": 661,
+      "center": [
+        0.0,
+        -2.0,
+        498.0
+      ],
+      "span": 2509.74927
+    },
+    {
+      "id": "DPPrecisionAssembler",
+      "sourceTriangles": 127706,
+      "captureParts": 8,
+      "componentTriangles": 144796,
+      "lastLOD": 13246,
+      "minimumViewCoverage": 630,
+      "center": [
+        0.0,
+        -2.0,
+        500.0
+      ],
+      "span": 2801.03223
+    },
+    {
+      "id": "DPPressureSwingSeparator",
+      "sourceTriangles": 121993,
+      "captureParts": 8,
+      "componentTriangles": 128045,
+      "lastLOD": 11420,
+      "minimumViewCoverage": 667,
+      "center": [
+        1.75,
+        -0.25,
+        668.897522
+      ],
+      "span": 2678.10449
+    },
+    {
+      "id": "DPProcessReactor",
+      "sourceTriangles": 203943,
+      "captureParts": 11,
+      "componentTriangles": 210539,
+      "lastLOD": 18415,
+      "minimumViewCoverage": 569,
+      "center": [
+        0.0,
+        -0.25,
+        569.5
+      ],
+      "span": 3168.42212
+    },
+    {
+      "id": "DPPropagationNursery",
+      "sourceTriangles": 109666,
+      "captureParts": 6,
+      "componentTriangles": 118998,
+      "lastLOD": 11202,
+      "minimumViewCoverage": 705,
+      "center": [
+        0.0,
+        -0.25,
+        533.5
+      ],
+      "span": 2539.12866
+    },
+    {
+      "id": "DPPulpDigester",
+      "sourceTriangles": 140730,
+      "captureParts": 8,
+      "componentTriangles": 147152,
+      "lastLOD": 13126,
+      "minimumViewCoverage": 682,
+      "center": [
+        -0.25,
+        -0.25,
+        994.232483
+      ],
+      "span": 3089.1106
+    },
+    {
+      "id": "DPRailServiceDepot",
+      "sourceTriangles": 130500,
+      "captureParts": 9,
+      "componentTriangles": 146860,
+      "lastLOD": 12870,
+      "minimumViewCoverage": 599,
+      "center": [
+        0.0,
+        -2.0,
+        585.0
+      ],
+      "span": 2995.01074
+    },
+    {
+      "id": "DPRecoveryBoiler",
+      "sourceTriangles": 135718,
+      "captureParts": 3,
+      "componentTriangles": 142496,
+      "lastLOD": 12537,
+      "minimumViewCoverage": 771,
+      "center": [
+        0.0,
+        -0.25,
+        989.5
+      ],
+      "span": 3082.13428
+    },
+    {
+      "id": "DPRubberCalender",
+      "sourceTriangles": 142205,
+      "captureParts": 7,
+      "componentTriangles": 152703,
+      "lastLOD": 13694,
+      "minimumViewCoverage": 676,
+      "center": [
+        0.0,
+        -0.25,
+        473.5
+      ],
+      "span": 2486.53149
+    },
+    {
+      "id": "DPSettlingTank",
+      "sourceTriangles": 133212,
+      "captureParts": 6,
+      "componentTriangles": 142232,
+      "lastLOD": 12804,
+      "minimumViewCoverage": 645,
+      "center": [
+        0.0,
+        -0.25,
+        480.0
+      ],
+      "span": 2782.99512
+    },
+    {
+      "id": "DPSlagGranulator",
+      "sourceTriangles": 126267,
+      "captureParts": 7,
+      "componentTriangles": 133233,
+      "lastLOD": 12445,
+      "minimumViewCoverage": 692,
+      "center": [
+        0.0,
+        -0.25,
+        491.0
+      ],
+      "span": 2501.33081
+    },
+    {
+      "id": "DPSolventStill",
+      "sourceTriangles": 127098,
+      "captureParts": 8,
+      "componentTriangles": 134622,
+      "lastLOD": 12045,
+      "minimumViewCoverage": 645,
+      "center": [
+        0.0,
+        -0.25,
+        694.232483
+      ],
+      "span": 2703.39917
+    },
+    {
+      "id": "DPSteelConverter",
+      "sourceTriangles": 120670,
+      "captureParts": 6,
+      "componentTriangles": 129200,
+      "lastLOD": 12013,
+      "minimumViewCoverage": 593,
+      "center": [
+        0.0,
+        -0.25,
+        1065.0
+      ],
+      "span": 3191.07251
+    },
+    {
+      "id": "DPSurfaceCondenser",
+      "sourceTriangles": 137866,
+      "captureParts": 9,
+      "componentTriangles": 143826,
+      "lastLOD": 12676,
+      "minimumViewCoverage": 641,
+      "center": [
+        31.75,
+        -0.25,
+        510.0
+      ],
+      "span": 2500.02905
+    },
+    {
+      "id": "DPTarStill",
+      "sourceTriangles": 166949,
+      "captureParts": 8,
+      "componentTriangles": 177503,
+      "lastLOD": 15399,
+      "minimumViewCoverage": 703,
+      "center": [
+        1.75,
+        -0.25,
+        794.232483
+      ],
+      "span": 3084.09058
+    },
+    {
+      "id": "DPTimberSplitter",
+      "sourceTriangles": 113725,
+      "captureParts": 3,
+      "componentTriangles": 121205,
+      "lastLOD": 10640,
+      "minimumViewCoverage": 593,
+      "center": [
+        0.0,
+        -2.0,
+        496.0
+      ],
+      "span": 2508.01611
+    },
+    {
+      "id": "DPTransportWorkshop",
+      "sourceTriangles": 125285,
+      "captureParts": 9,
+      "componentTriangles": 138261,
+      "lastLOD": 12104,
+      "minimumViewCoverage": 585,
+      "center": [
+        0.0,
+        -2.0,
+        535.0
+      ],
+      "span": 2829.18701
+    },
+    {
+      "id": "DPTunnelKiln",
+      "sourceTriangles": 106680,
+      "captureParts": 4,
+      "componentTriangles": 115894,
+      "lastLOD": 10026,
+      "minimumViewCoverage": 684,
+      "center": [
+        0.149993896,
+        -8.0,
+        542.0
+      ],
+      "span": 2556.96362
+    },
+    {
+      "id": "DPWheelLathe",
+      "sourceTriangles": 109744,
+      "captureParts": 6,
+      "componentTriangles": 117776,
+      "lastLOD": 10524,
+      "minimumViewCoverage": 612,
+      "center": [
+        0.0,
+        -2.0,
+        478.0
+      ],
+      "span": 2492.68213
+    },
+    {
+      "id": "DPWorkshopBench",
+      "sourceTriangles": 99402,
+      "captureParts": 8,
+      "componentTriangles": 106620,
+      "lastLOD": 9791,
+      "minimumViewCoverage": 658,
+      "center": [
+        0.0,
+        -2.0,
+        497.5
+      ],
+      "span": 2509.31567
+    },
+    {
+      "id": "Filler",
+      "sourceTriangles": 121384,
+      "captureParts": 6,
+      "componentTriangles": 128666,
+      "lastLOD": 11270,
+      "minimumViewCoverage": 537,
+      "center": [
+        0.0,
+        -2.0,
+        523.25
+      ],
+      "span": 2532.12744
+    },
+    {
+      "id": "Fittingtable",
+      "sourceTriangles": 130296,
+      "captureParts": 9,
+      "componentTriangles": 170832,
+      "lastLOD": 21153,
+      "minimumViewCoverage": 678,
+      "center": [
+        0.0,
+        -2.0,
+        557.0
+      ],
+      "span": 2563.44727
+    },
+    {
+      "id": "Fractionator",
+      "sourceTriangles": 212136,
+      "captureParts": 5,
+      "componentTriangles": 224052,
+      "lastLOD": 19925,
+      "minimumViewCoverage": 474,
+      "center": [
+        0.0,
+        -2.0,
+        1025.0
+      ],
+      "span": 3638.94434
+    },
+    {
+      "id": "Gantry",
+      "sourceTriangles": 188297,
+      "captureParts": 13,
+      "componentTriangles": 220697,
+      "lastLOD": 20662,
+      "minimumViewCoverage": 582,
+      "center": [
+        0.0,
+        -2.0,
+        903.5
+      ],
+      "span": 4523.81152
+    },
+    {
+      "id": "Hearth",
+      "sourceTriangles": 99086,
+      "captureParts": 5,
+      "componentTriangles": 112510,
+      "lastLOD": 10852,
+      "minimumViewCoverage": 763,
+      "center": [
+        0.0,
+        3.72354126,
+        485.508423
+      ],
+      "span": 1699.0332
+    },
+    {
+      "id": "HighMast",
+      "sourceTriangles": 181271,
+      "captureParts": 4,
+      "componentTriangles": 186971,
+      "lastLOD": 15423,
+      "minimumViewCoverage": 612,
+      "center": [
+        0.0,
+        -2.0,
+        1457.25
+      ],
+      "span": 3815.02075
+    },
+    {
+      "id": "Imprinter",
+      "sourceTriangles": 197556,
+      "captureParts": 10,
+      "componentTriangles": 221436,
+      "lastLOD": 21717,
+      "minimumViewCoverage": 569,
+      "center": [
+        0.0,
+        -2.0,
+        791.75
+      ],
+      "span": 3373.62939
+    },
+    {
+      "id": "Kiln",
+      "sourceTriangles": 197445,
+      "captureParts": 4,
+      "componentTriangles": 212229,
+      "lastLOD": 19302,
+      "minimumViewCoverage": 533,
+      "center": [
+        0.0,
+        -2.0,
+        775.0
+      ],
+      "span": 3577.59009
+    },
+    {
+      "id": "Melttower",
+      "sourceTriangles": 148083,
+      "captureParts": 6,
+      "componentTriangles": 157995,
+      "lastLOD": 14340,
+      "minimumViewCoverage": 841,
+      "center": [
+        0.25,
+        -2.0,
+        1030.5
+      ],
+      "span": 3142.38623
+    },
+    {
+      "id": "MineHead",
+      "sourceTriangles": 299345,
+      "captureParts": 18,
+      "componentTriangles": 306749,
+      "lastLOD": 28657,
+      "minimumViewCoverage": 620,
+      "center": [
+        0.0,
+        -2.0,
+        963.0
+      ],
+      "span": 3412.79248
+    },
+    {
+      "id": "Mixer",
+      "sourceTriangles": 280147,
+      "captureParts": 7,
+      "componentTriangles": 294563,
+      "lastLOD": 25858,
+      "minimumViewCoverage": 529,
+      "center": [
+        0.0,
+        17.5,
+        565.388
+      ],
+      "span": 3150.27222
+    },
+    {
+      "id": "OilMill",
+      "sourceTriangles": 159241,
+      "captureParts": 9,
+      "componentTriangles": 169429,
+      "lastLOD": 14887,
+      "minimumViewCoverage": 459,
+      "center": [
+        0.0,
+        -2.0,
+        541.106995
+      ],
+      "span": 3149.12134
+    },
+    {
+      "id": "Preheater",
+      "sourceTriangles": 235562,
+      "captureParts": 16,
+      "componentTriangles": 241350,
+      "lastLOD": 21880,
+      "minimumViewCoverage": 461,
+      "center": [
+        0.0,
+        -2.0,
+        470.5
+      ],
+      "span": 3099.10693
+    },
+    {
+      "id": "Reactor",
+      "sourceTriangles": 171507,
+      "captureParts": 6,
+      "componentTriangles": 177251,
+      "lastLOD": 15092,
+      "minimumViewCoverage": 710,
+      "center": [
+        0.0,
+        -2.0,
+        594.10498
+      ],
+      "span": 2599.67505
+    },
+    {
+      "id": "RidgeRotor",
+      "sourceTriangles": 63160,
+      "captureParts": 2,
+      "componentTriangles": 68860,
+      "lastLOD": 5974,
+      "minimumViewCoverage": 382,
+      "center": [
+        -14.053299,
+        1.47355652,
+        837.25
+      ],
+      "span": 2020.5459
+    },
+    {
+      "id": "Rollstand",
+      "sourceTriangles": 104642,
+      "captureParts": 8,
+      "componentTriangles": 159134,
+      "lastLOD": 20036,
+      "minimumViewCoverage": 616,
+      "center": [
+        -0.25,
+        3.72354126,
+        439.0
+      ],
+      "span": 2184.99219
+    },
+    {
+      "id": "Ropeway",
+      "sourceTriangles": 103360,
+      "captureParts": 5,
+      "componentTriangles": 109344,
+      "lastLOD": 9342,
+      "minimumViewCoverage": 653,
+      "center": [
+        0.0,
+        -1.25,
+        825.0
+      ],
+      "span": 2862.07178
+    },
+    {
+      "id": "Settler",
+      "sourceTriangles": 160120,
+      "captureParts": 6,
+      "componentTriangles": 165864,
+      "lastLOD": 14832,
+      "minimumViewCoverage": 678,
+      "center": [
+        0.0,
+        -2.0,
+        485.369995
+      ],
+      "span": 2498.90308
+    },
+    {
+      "id": "Shaker",
+      "sourceTriangles": 126214,
+      "captureParts": 5,
+      "componentTriangles": 149102,
+      "lastLOD": 15262,
+      "minimumViewCoverage": 816,
+      "center": [
+        0.0,
+        -2.0,
+        464.325012
+      ],
+      "span": 2481.35425
+    },
+    {
+      "id": "SteamTurbine",
+      "sourceTriangles": 229775,
+      "captureParts": 9,
+      "componentTriangles": 235475,
+      "lastLOD": 19904,
+      "minimumViewCoverage": 520,
+      "center": [
+        0.0,
+        -1.0,
+        626.0
+      ],
+      "span": 3216.22925
+    },
+    {
+      "id": "Still",
+      "sourceTriangles": 231773,
+      "captureParts": 8,
+      "componentTriangles": 242519,
+      "lastLOD": 21610,
+      "minimumViewCoverage": 600,
+      "center": [
+        0.0,
+        -2.0,
+        866.5
+      ],
+      "span": 3453.31372
+    },
+    {
+      "id": "Toolbench",
+      "sourceTriangles": 90200,
+      "captureParts": 5,
+      "componentTriangles": 125848,
+      "lastLOD": 15442,
+      "minimumViewCoverage": 689,
+      "center": [
+        -0.25,
+        3.72354126,
+        407.75
+      ],
+      "span": 1689.2865
+    },
+    {
+      "id": "Transmuter",
+      "sourceTriangles": 221186,
+      "captureParts": 7,
+      "componentTriangles": 235843,
+      "lastLOD": 20511,
+      "minimumViewCoverage": 612,
+      "center": [
+        0.0,
+        -2.0,
+        824.75
+      ],
+      "span": 3408.14624
+    },
+    {
+      "id": "Washdeck",
+      "sourceTriangles": 268894,
+      "captureParts": 9,
+      "componentTriangles": 293613,
+      "lastLOD": 27548,
+      "minimumViewCoverage": 602,
+      "center": [
+        0.0,
+        -2.0,
+        534.5
+      ],
+      "span": 3647.53906
+    },
+    {
+      "id": "Wetassembly",
+      "sourceTriangles": 194922,
+      "captureParts": 6,
+      "componentTriangles": 216233,
+      "lastLOD": 19187,
+      "minimumViewCoverage": 683,
+      "center": [
+        -0.25,
+        -2.0,
+        746.875
+      ],
+      "span": 3328.82056
+    }
+  ],
+  "views": 128,
+  "atlasSize": 1024,
+  "cardTriangles": 2,
+  "editorAssertions": 875,
+  "scope": "Reopened component geometry and offline atlas checks. Runtime performance and transitions unmeasured."
+}

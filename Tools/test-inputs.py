@@ -44,7 +44,7 @@ class IndustryInputs(TestCase):
         # Check the actual selection without creating an archive or an SDK.
         with mock.patch.dict(scope, verify=lambda: None):
             paths = package["source_payload"]()
-        self.assertEqual(sum(p.endswith(".uasset") for p in paths), 2818)
+        self.assertEqual(sum(p.endswith(".uasset") for p in paths), 2980)
         self.assertFalse(any(p.startswith(".qa/") or "private-import" in p or
                              "works-before-" in p or "IndustryRecipeValues.inl" in p for p in paths))
         self.assertIn("Developer/Verification/content.json", paths)
@@ -53,8 +53,10 @@ class IndustryInputs(TestCase):
         for count in (466, 791, 792):
             with self.subTest(count=count), self.assertRaisesRegex(RuntimeError, "Fresh Industry"):
                 package["audit_rows"](("PASS old audit\n" * count).encode())
-        rows = b"PASS no global production recipe catalogue\n" + b"PASS editor check\n" * 791
-        self.assertEqual(len(package["audit_rows"](rows)), 792)
+        with self.assertRaisesRegex(RuntimeError, "Fresh Industry"):
+            package["audit_rows"](b"PASS no global production recipe catalogue\n" + b"PASS editor check\n"*874)
+        rows = b"PASS no global production recipe catalogue\nPASS 80 distance assemblies\n" + b"PASS editor check\n"*873
+        self.assertEqual(len(package["audit_rows"](rows)), 875)
         with self.assertRaises(RuntimeError):
             package["audit_rows"](rows + b"FAIL test\n")
 

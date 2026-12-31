@@ -162,7 +162,8 @@ void UIndustryMachineMotion::TickComponent(float dt,ELevelTick TickType,FActorCo
  auto* PC=GetWorld()->GetFirstPlayerController();
  auto* Camera=PC?PC->GetViewTarget():nullptr;
  const double Dist=Camera?FVector::DistSquared(Camera->GetActorLocation(),Plant->GetActorLocation()):0.;
- const bool DormantVisual=!Plant->GetIsSignificant()||Dist>FMath::Square(Wind?50000.:16000.)||
+ const bool Impostor=UpdateDistance(Plant,FName(P.Plant),PC);
+ const bool DormantVisual=Impostor||!Plant->GetIsSignificant()||Dist>FMath::Square(Wind?50000.:16000.)||
   (Dist>FMath::Square(4000.)&&!Plant->WasRecentlyRendered(1.f));
  const bool Wake=WasDormant&&!DormantVisual;
  WasDormant=DormantVisual;
@@ -246,13 +247,13 @@ void UIndustryMachineMotion::TickComponent(float dt,ELevelTick TickType,FActorCo
  const bool Settled=!Live&&!Changed&&Next==Band&&Speed==0&&Signal==Band&&Needle==0&&Rest<0;
  // Settled equipment has no poses to advance. Poll the authoritative
  // state four times per second, restoring motion immediately on wake.
- const float Interval=DormantVisual?.5f:Settled?.25f:Dist>64000000.?.1f:Dist>16000000.?.05f:0.f;
+ const float Interval=Impostor?.20f:DormantVisual?.5f:Settled?.25f:Dist>64000000.?.1f:Dist>16000000.?.05f:0.f;
  if(!FMath::IsNearlyEqual(GetComponentTickInterval(),Interval))SetComponentTickInterval(Interval);
  if(Settled&&!Wake)return;
  bool Heading=false;
  if(FCString::Strcmp(P.Plant,TEXT("Toolbench"))==0){
   for(UIndustryMachineMotion* D:Followers)if(IsValid(D)&&D->Selected&&D->GetFName()==TEXT("Drive_Toolbench_41")){Heading=true;break;}
-  if(Changed||Band<0)for(UIndustryMachineMotion* D:Followers)if(IsValid(D)&&D->GetFName()==TEXT("Drive_Toolbench_4"))
+  if(Wake||Changed||Band<0)for(UIndustryMachineMotion* D:Followers)if(IsValid(D)&&D->GetFName()==TEXT("Drive_Toolbench_4"))
    for(USceneComponent* C:D->GetAttachChildren())if(C&&C->GetFName()==TEXT("HeadingPlaten"))C->SetVisibility(Heading);
  }
  double Seconds=dt;
@@ -279,7 +280,7 @@ void UIndustryMachineMotion::TickComponent(float dt,ELevelTick TickType,FActorCo
  const double Offset=Speed-Target;
  const double Slope=Acceleration+Omega*Offset;
  const double E=FMath::Exp(-Omega*Seconds);
- const double Distance=Target*Seconds+Offset*(1-E)/Omega+Slope*(1-E*(1+Omega*Seconds))/(Omega*Omega);
+ const double PhaseAdvance=Target*Seconds+Offset*(1-E)/Omega+Slope*(1-E*(1+Omega*Seconds))/(Omega*Omega);
  const double OldSpeed=Speed;
  Speed=FMath::Max(0.,Target+(Offset+Slope*Seconds)*E);
  Acceleration=(Acceleration-Omega*Slope*Seconds)*E;
@@ -291,13 +292,17 @@ void UIndustryMachineMotion::TickComponent(float dt,ELevelTick TickType,FActorCo
   Acceleration=-2*W*Speed-W*W*(Phase-Rest);
   if(Rest-Phase<.0001){Phase=Rest;Rest=-1;Speed=Acceleration=0.;}
  }else{
-  Phase+=FMath::Max(0.,Distance);
+  Phase+=FMath::Max(0.,PhaseAdvance);
   if(FMath::Abs(Target-Speed)<.00005&&FMath::Abs(Acceleration)<.0002){Speed=Target;Acceleration=0.;}
  }
  const double Gauge=FMath::Clamp(.79*Speed+.022*Acceleration+.012*Speed*FMath::Sin(Phase*11.),0.,1.);
  Needle+=(Gauge-Needle)*(1.-FMath::Exp(-Seconds*13.));
  if(Gauge==0&&Needle<.0001)Needle=0;
- if(DormantVisual)return;
+ if(DormantVisual){
+  // The actual status lens stays independent of the static capture.
+  Pose(Phase,Speed,Signal,Needle);
+  return;
+ }
  for(UIndustryMachineMotion* D:Followers)if(IsValid(D)){
   const auto& Part=HWDriveData::Parts[D->Track];
   // A completed batch advances a carousel by ONE station. Shafts without
