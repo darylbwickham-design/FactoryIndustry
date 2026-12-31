@@ -67,13 +67,21 @@ def stamp():
     return {'sources': batch(files(module / 'Source')), 'descriptor': digest(descriptor),
             'shipping': digest(shipping), 'editor': digest(editor)}
 
+def check_dependencies(desc):
+    # AbstractInstance ships with the game. It is not a third mod download.
+    expected = {'SML': {'SemVersion': '^3.12.1'}, 'FactoryParts': {'SemVersion': '^0.4.1'},
+                'AbstractInstance': {'BasePlugin': True}}
+    plugins = desc['Plugins']
+    check(len(plugins) == len(expected) and {p['Name'] for p in plugins} == set(expected) and
+          all(p == dict(expected[p['Name']], Name=p['Name'], Enabled=True) for p in plugins),
+          'Unexpected dependency')
+
 def validate():
     check((stage / 'build.json').is_file(), 'No build receipt for this project')
     check(read(stage / 'build.json') == stamp(), 'Rebuild and record both targets before packaging')
     desc = read(descriptor)
     check(desc['GameVersion'] == '>=588266 <588267', 'Unexpected game version')
-    check({p['Name']: p['SemVersion'] for p in desc['Plugins']} ==
-          {'SML': '^3.12.1', 'FactoryParts': '^0.4.1'}, 'Unexpected dependency')
+    check_dependencies(desc)
     check(desc['VersionName'].removesuffix('-dev') == desc['SemVersion'], 'Version mismatch')
     return desc['VersionName']
 
@@ -100,6 +108,7 @@ def fingerprint(values):
     return digest(json.dumps(values, sort_keys=True, separators=(',', ':')).encode())
 
 def inputs():
+    check_dependencies(read(descriptor))
     content = files(module / 'Content')
     check(not any(p.stem in archive_only for p in content.values()), 'Retired biomass package present')
     hashes = batch(content)
@@ -204,9 +213,12 @@ def audit_rows(data):
     # fresh evidence for each fitted stock role, even if other tests grow.
     catalog = module / 'Source/FactoryIndustry/Private/IndustryNativeRoles.inl'
     roles = set(re.findall(r'\{TEXT\("[^"]+"\),TEXT\("([^"]+)"\)', catalog.read_text()))
-    suffix = ' trim and terminal alignment at five rotations'
-    checked = {row[5:-len(suffix)] for row in rows if row.endswith(suffix)}
-    check(len(rows) >= 974 and len(roles) == 20 and checked == roles and
+    checks = ('trim and terminal alignment at five rotations',
+              'single transform placement guides at five rotations',
+              'isolated construction geometry')
+    required = {f'PASS {key} {test}' for key in roles for test in checks}
+    required.add('PASS 53 transport and 19 power guides')
+    check(len(rows) >= 1015 and len(roles) == 20 and required.issubset(rows) and
           'PASS 80 distance assemblies' in rows and all(line.startswith('PASS ') for line in rows) and
           'PASS no global production recipe catalogue' in rows, 'Fresh Industry editor audit required')
     return rows

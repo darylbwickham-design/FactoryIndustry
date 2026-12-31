@@ -3,10 +3,48 @@
 #include "FGPowerConnectionComponent.h"
 #include "Buildables/FGBuildable.h"
 #include "FGBackgroundThread.h"
+#include "InstanceData.h"
+#include "Components/MeshComponent.h"
 #include "Engine/SimpleConstructionScript.h"
 
 namespace IndustryNative
 {
+
+    // The SDK copies the connection's relative transform onto the marker.
+    // Both need the same parent, including on a rotated or nested hologram.
+    inline USceneComponent* GuideParent(USceneComponent* Socket,USceneComponent* Root)
+    {
+        return Socket->GetAttachParent() ? Socket->GetAttachParent() : Root;
+    }
+
+    // Do not let the effect rebuild stock proxy meshes from the class's
+    // instance list. Use an empty list on this fitted actor only. Native
+    // code can still query the object and the original template is intact.
+    inline void IsolateInstances(UObject* Owner,TObjectPtr<UAbstractInstanceDataObject>& Data)
+    {
+        if (Data && Data->HasValidInstanceData())
+            Data=NewObject<UAbstractInstanceDataObject>(Owner,NAME_None,RF_Transient);
+    }
+
+    struct FConstructionAccess : AFGBuildable
+    {
+        static void RetireInstances(AFGBuildable* Building)
+        {
+            Building->Internal_CallRemoveInstances();
+            IsolateInstances(Building,Building->*(&FConstructionAccess::mInstanceDataCDO));
+        }
+    };
+
+    inline void RetireMesh(UMeshComponent* Mesh,bool Preview)
+    {
+        // HiddenInGame and visibility are independent. The native build
+        // effect toggles hidden state again when it reveals the building.
+        Mesh->SetRenderCustomDepth(false);
+        Mesh->SetHiddenInGame(true,false);
+        Mesh->SetVisibility(false,false);
+        Mesh->ComponentTags.Remove(FName(*MAIN_MESH_NAME));
+        if (!Preview) Mesh->SetCollisionEnabled(ECollisionEnabled::NoCollision);
+    }
 
     inline const FName MaskTag(TEXT("FactoryIndustry.StockFogRetired"));
     struct FMaskPlan

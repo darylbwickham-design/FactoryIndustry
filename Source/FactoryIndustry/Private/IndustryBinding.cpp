@@ -86,15 +86,15 @@ namespace IndustryNative
 
         static void Guide(AFGBuildableHologram* Preview,USceneComponent* Socket)
         {
-            // Recreate the native markers after moving the socket, including
-            // on classes whose original markers attach to the root instead.
+            // Keep the native arrow direction, clearance and frame offsets.
+            auto* Parent=GuideParent(Socket,Preview->GetRootComponent());
             TArray<UStaticMeshComponent*> Guides;
             if (auto* Belt=Cast<UFGFactoryConnectionComponent>(Socket))
-                Guides=(Preview->*(&FPlacementAccess::SetupFactoryConnectionMesh))(Belt,true,true,Socket);
+                Guides=(Preview->*(&FPlacementAccess::SetupFactoryConnectionMesh))(Belt,true,true,Parent);
             else if (auto* Pipe=Cast<UFGPipeConnectionComponent>(Socket))
-                Guides=(Preview->*(&FPlacementAccess::SetupPipeConnectionMesh))(Pipe,true,true,Socket);
+                Guides=(Preview->*(&FPlacementAccess::SetupPipeConnectionMesh))(Pipe,true,true,Parent);
             else if (auto* Power=Cast<UFGPowerConnectionComponent>(Socket))
-                Guides=(Preview->*(&FPlacementAccess::SetupPowerConnectionMesh))(Power,Socket);
+                Guides=(Preview->*(&FPlacementAccess::SetupPowerConnectionMesh))(Power,Parent);
             for (auto* Part : Guides)
                 if (Part && !Part->IsRegistered()) Part->RegisterComponent();
         }
@@ -429,25 +429,16 @@ void AIndustryBinding::QueueActor(AActor* Actor)
             }
         return;
     }
-    // A deferred actor can be initialized before its native BeginPlay sets
-    // up connection markers and pooled decorations. FitPreview also runs
-    // immediately after native BeginPlay for the very first snap query.
+    // The spawn delegate also covers late profile activation and loaded
+    // actors. Deferred spawns normally fit synchronously in the hooks.
     if (Actor->HasActorBegunPlay() && Actor->GetRootComponent() && IndustryNative::Match(Actor))
     {
-        Attach(Actor);
+        UIndustryPresentation::Fit(Actor);
         return;
     }
     if (!Actor->IsA<AFGHologram>() && !IndustryNative::Match(Actor)) return;
     GetWorldTimerManager().SetTimerForNextTick(FTimerDelegate::CreateWeakLambda(this,
-        [this,Weak=TWeakObjectPtr<AActor>(Actor)]{ if (Weak.IsValid()) Attach(Weak.Get()); }));
-}
-void AIndustryBinding::Attach(AActor* Actor)
-{
-    if (Actor->FindComponentByClass<UIndustryPresentation>() || !Actor->GetRootComponent()) return;
-    const auto* Matched=IndustryNative::Match(Actor);
-    if (!Matched) return;
-    auto* View=NewObject<UIndustryPresentation>(Actor,NAME_None,RF_Transient);
-    View->Bind(Actor,Matched->Descriptor);
+        [Weak=TWeakObjectPtr<AActor>(Actor)]{ UIndustryPresentation::Fit(Weak.Get()); }));
 }
 UIndustryPresentation::UIndustryPresentation()
 {
@@ -456,15 +447,18 @@ UIndustryPresentation::UIndustryPresentation()
     PrimaryComponentTick.TickGroup=TG_PostPhysics;
 }
 
-void UIndustryPresentation::FitPreview(AFGBuildableHologram* Actor)
+void UIndustryPresentation::Fit(AActor* Actor)
 {
-    // The initial snap query can occur immediately after BeginPlay, before
-    // the deferred-spawn fallback. Never attach in an unbound loaded save.
-    if (!IsValid(Actor) || !Actor->GetWorld() || !Actor->GetRootComponent()) return;
+    if (!IsValid(Actor) || Actor->IsTemplate() || !Actor->GetWorld() || !Actor->GetRootComponent()) return;
+    if (Actor->ActorHasTag(TEXT("FactoryIndustry.Fitted"))) return;
+    const auto* Role=IndustryNative::Match(Actor);
+    if (!Role) return;
     const auto* Registry=Actor->GetWorld()->GetSubsystem<UIndustryProviderRegistry>();
     if (!Registry || !Registry->UsesVanilla() || Actor->FindComponentByClass<UIndustryPresentation>()) return;
-    const auto* Role=IndustryNative::Match(Actor);
-    if (Role) NewObject<UIndustryPresentation>(Actor,NAME_None,RF_Transient)->Bind(Actor,Role->Descriptor);
+    auto* View=NewObject<UIndustryPresentation>(Actor,NAME_None,RF_Transient);
+    View->Bind(Actor,Role->Descriptor);
+    // An incomplete early spawn must not block the deferred fallback.
+    if (!View->IsRegistered()) View->DestroyComponent();
 }
 
 void UIndustryPresentation::Bind(AActor* Actor,FName Descriptor)
@@ -560,15 +554,13 @@ void UIndustryPresentation::Bind(AActor* Actor,FName Descriptor)
         if (auto* Mesh=Cast<UMeshComponent>(Part))
         {
             if (Lane(Part)!=INDEX_NONE) continue;
-            // A hidden stock component must not keep writing the old silhouette.
-            if (Preview) Mesh->SetRenderCustomDepth(false);
-            Mesh->SetHiddenInGame(true,false);
-            if (Building) Mesh->SetCollisionEnabled(ECollisionEnabled::NoCollision);
+            RetireMesh(Mesh,Preview!=nullptr);
         }
     if (Building)
     {
+        Frame->ComponentTags.AddUnique(FName(*MAIN_MESH_NAME));
         RetireStockMasks(Building);
-        Building->Internal_CallRemoveInstances();
+        FConstructionAccess::RetireInstances(Building);
         if (Source)
         {
             TArray<FFGClearanceData> Bounds;

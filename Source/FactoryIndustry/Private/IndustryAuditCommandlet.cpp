@@ -292,6 +292,7 @@ int32 UIndustryAuditCommandlet::Main(const FString& Params)
         FString::Printf(TEXT("catwalks %d additional snaps %d additional ladders %d"),Extensions,ExtraSnaps,ExtraLadders));
     FFileHelper::SaveStringArrayToFile(Walkways,*(FPaths::ProjectSavedDir()/TEXT("IndustryWalkways.txt")));
     TArray<FString> NativePorts,NativeVolumes;
+    int32 TransportGuides=0,PowerGuides=0;
     for (const auto& Role : IndustryNative::Roles)
     {
         auto* Type=LoadClass<AFGBuildable>(nullptr,Role.Path);
@@ -414,16 +415,75 @@ int32 UIndustryAuditCommandlet::Main(const FString& Params)
             Test(Clearance<6.,FString::Printf(TEXT("%s power %s nearest housing %.2f cm"),Role.Key,*LocalPower.ToString(),Clearance));
         }
 
+        // Simulate the native reveal on a transient component. Check that
+        // its old body cannot reappear and the source instance list survives.
+        auto* OldMesh=NewObject<UStaticMeshComponent>(GetTransientPackage());
+        OldMesh->SetStaticMesh(Housing);
+        OldMesh->ComponentTags.Add(FName(*MAIN_MESH_NAME));
+        OldMesh->SetRenderCustomDepth(true);
+        IndustryNative::RetireMesh(OldMesh,false);
+        OldMesh->SetHiddenInGame(false,false);
+        auto* Original=Stock?Stock->GetLightweightInstanceData():nullptr;
+        const int32 InstanceCount=Original?Original->GetInstanceData().Num():0;
+        TObjectPtr<UAbstractInstanceDataObject> LocalData=Original;
+        IndustryNative::IsolateInstances(OldMesh,LocalData);
+        const bool Isolated=InstanceCount ?
+            (LocalData && LocalData!=Original && LocalData->GetOuter()==OldMesh && !LocalData->HasValidInstanceData()) :
+            LocalData==Original;
+        Test(Stock && Housing && Isolated && Original==Stock->GetLightweightInstanceData() &&
+            (!Original || Original->GetInstanceData().Num()==InstanceCount) && !OldMesh->IsVisible() &&
+            !OldMesh->bRenderCustomDepth && !OldMesh->ComponentHasTag(FName(*MAIN_MESH_NAME)) &&
+            OldMesh->GetCollisionEnabled()==ECollisionEnabled::NoCollision,
+            FString(Role.Key)+TEXT(" isolated construction geometry"));
+
         FIndustryEquipment Item;
         Test(Registry->FindEquipment(Role.Key,Item) && Item.NativeDescriptor==Role.Descriptor,
             FString(TEXT("mapping "))+Role.Key);
         // Exercise the same socket-local transform used to attach the trim
         // to the frame. Include off-grid yaw, negative coordinates and the
         // elevated utility models. Do not change a template or spawn a world.
-        bool Aligned=true;
+        bool Aligned=true,GuidesAligned=true;
+        int32 Counts[4]={};
+        TArray<FTransform> GuidePoses;
+        // DescribePorts and Bind sort by name. Spare openings are capped.
+        for (const auto& Port : Item.Ports)
+        {
+            const int32 J=(Port.Pipe?2:0)+(Port.Output?1:0);
+            if (Counts[J]>=Role.Lanes[J]) continue;
+            ++Counts[J];
+            GuidePoses.Add(Port.Local);
+        }
+        for (int32 J=0;J<4;++J) GuidesAligned&=Counts[J]==Role.Lanes[J];
+        TransportGuides+=GuidePoses.Num();
+        if (FName(Role.Key)==TEXT("Rollstand"))
+            GuidesAligned&=GuidePoses.Num()==2 &&
+                GuidePoses[0].GetLocation().Equals(FVector(-700,-400,100),.01) &&
+                GuidePoses[1].GetLocation().Equals(FVector(700,-200,100),.01);
+        if (HasPower)
+        {
+            ++PowerGuides;
+            GuidePoses.Add(FTransform(LocalPower));
+        }
         for (double Yaw : {0.,45.,90.,180.,270.})
         {
             const FTransform Root(FRotator(0,Yaw,0),FVector(-15200,11900,2140));
+            // The stripped SDK does not draw guides. Reproduce its relative
+            // placement on real scene components and check the world result.
+            auto* Base=NewObject<USceneComponent>(GetTransientPackage());
+            Base->SetWorldTransform(Root);
+            for (const auto& Pose : GuidePoses)
+            {
+                auto* Socket=NewObject<USceneComponent>(GetTransientPackage());
+                Socket->SetupAttachment(Base);
+                Socket->SetRelativeTransform(Pose);
+                auto* Marker=NewObject<UStaticMeshComponent>(GetTransientPackage());
+                Marker->SetupAttachment(IndustryNative::GuideParent(Socket,Base));
+                const FTransform Arrow(FRotator(0,180,0),FVector(37,0,15));
+                Marker->SetRelativeTransform(Arrow*Socket->GetRelativeTransform());
+                GuidesAligned&=Marker->GetAttachParent()==Base &&
+                    Marker->GetComponentTransform().Equals(Arrow*Pose*Root,.001) &&
+                    Socket->GetComponentTransform().Equals(Pose*Root,.001);
+            }
             if (HasPower)
             {
                 auto* Plug=NewObject<UFGPowerConnectionComponent>(GetTransientPackage());
@@ -445,7 +505,9 @@ int32 UIndustryAuditCommandlet::Main(const FString& Params)
             }
         }
         Test(Aligned,FString(Role.Key)+TEXT(" trim and terminal alignment at five rotations"));
+        Test(GuidesAligned,FString(Role.Key)+TEXT(" single transform placement guides at five rotations"));
     }
+    Test(TransportGuides==53 && PowerGuides==19,TEXT("53 transport and 19 power guides"));
     for (auto* Name : {TEXT("SM_FI_BlankPipe"),TEXT("SM_FI_BlankBelt")})
     {
         auto* Mesh=LoadObject<UStaticMesh>(nullptr,*FString::Printf(TEXT("/FactoryIndustry/Works/%s.%s"),Name,Name));

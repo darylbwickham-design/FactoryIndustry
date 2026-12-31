@@ -30,7 +30,6 @@ private:
     UPROPERTY() TArray<FIndustryPlacement> Placements;
     bool bReconcilePending = false;
     void QueueActor(AActor* Actor);
-    void Attach(AActor* Actor);
     FDelegateHandle SpawnHandle;
 };
 
@@ -40,7 +39,7 @@ class UIndustryPresentation : public UActorComponent
     GENERATED_BODY()
 public:
     UIndustryPresentation();
-    static void FitPreview(class AFGBuildableHologram* Actor);
+    static void Fit(AActor* Actor);
     void Bind(AActor* Actor, FName Descriptor);
     virtual void TickComponent(float Delta,ELevelTick Tick,FActorComponentTickFunction* Function) override;
 private:

@@ -47,6 +47,17 @@ class FFactoryIndustryModule final : public FDefaultModuleImpl
         if (Actor && Actor->ActorHasTag(IndustryNative::MaskTag)) Scope.Cancel();
     }
     FDelegateHandle PoolHandle;
+    static void BeforeConstruction(TCallScope<void(*)(AFGBuildable*)>&,AFGBuildable* Building)
+    {
+        // Native BeginPlay collects effect geometry and creates instances.
+        // Leave the hook scope open so SML runs the original exactly once.
+        UIndustryPresentation::Fit(Building);
+    }
+    static void AfterPreview(AFGBuildableHologram* Preview)
+    {
+        UIndustryPresentation::Fit(Preview);
+    }
+    FDelegateHandle ConstructionHandle;
     FDelegateHandle HologramHandle;
     FDelegateHandle SnapHandle;
     FDelegateHandle ClearanceHandle;
@@ -55,8 +66,10 @@ public:
     {
 #if !WITH_EDITOR
         PoolHandle=SUBSCRIBE_METHOD(FFGBackgroundThread::RegisterActor,&FFactoryIndustryModule::SkipStockFog);
+        if (const auto* Building=GetDefault<AFGBuildable>())
+            ConstructionHandle=SUBSCRIBE_METHOD_VIRTUAL(AFGBuildable::BeginPlay,Building,&FFactoryIndustryModule::BeforeConstruction);
         if (const auto* Placement=GetDefault<AFGBuildableHologram>())
-            HologramHandle=SUBSCRIBE_METHOD_VIRTUAL_AFTER(AFGBuildableHologram::BeginPlay,Placement,&UIndustryPresentation::FitPreview);
+            HologramHandle=SUBSCRIBE_METHOD_VIRTUAL_AFTER(AFGBuildableHologram::BeginPlay,Placement,&FFactoryIndustryModule::AfterPreview);
         if (const auto* Sample = GetDefault<AFGConveyorBeltHologram>())
         {
             SnapHandle = SUBSCRIBE_METHOD_VIRTUAL(AFGConveyorBeltHologram::TrySnapToActor, Sample, &FFactoryIndustryModule::AimBelt);
@@ -70,6 +83,7 @@ public:
     {
 #if !WITH_EDITOR
         if (PoolHandle.IsValid()) UNSUBSCRIBE_METHOD(FFGBackgroundThread::RegisterActor,PoolHandle);
+        if (ConstructionHandle.IsValid()) UNSUBSCRIBE_METHOD(AFGBuildable::BeginPlay,ConstructionHandle);
         if (HologramHandle.IsValid()) UNSUBSCRIBE_METHOD(AFGBuildableHologram::BeginPlay,HologramHandle);
         if (SnapHandle.IsValid()) UNSUBSCRIBE_METHOD(AFGConveyorBeltHologram::TrySnapToActor, SnapHandle);
         if (ClearanceHandle.IsValid()) UNSUBSCRIBE_METHOD(AFGConveyorBeltHologram::GetIgnoredClearanceActors, ClearanceHandle);
