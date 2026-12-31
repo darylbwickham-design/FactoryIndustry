@@ -1,4 +1,6 @@
 #include "IndustryBinding.h"
+#include "IndustryFitting.h"
+#include "Buildables/FGBuildableWire.h"
 #include "Hologram/FGBuildableHologram.h"
 #include "IndustryEquipment.h"
 #include "IndustryNativeRoles.h"
@@ -50,10 +52,138 @@ namespace IndustryNative
         const FString Path=FString::Printf(TEXT("/FactoryIndustry/Works/%s.%s"),*Key,*Key);
         return LoadObject<UStaticMesh>(nullptr,*Path);
     }
+
+    // Form pointers to the protected SDK methods from a derived scope. They
+    // are invoked on the real hologram, never on a downcast or another actor.
+    // SetupComponent supplies the native depth pass, materials and slot rules.
+    struct FPlacementAccess : AFGBuildableHologram
+    {
+        static UStaticMeshComponent* Add(AFGBuildableHologram* Preview,USceneComponent* Parent,
+            UStaticMesh* Mesh,const FVector& Location)
+        {
+            // Only the rigid shell is needed here, even for a moving part.
+            // Never run a production driver or create a second snap socket.
+            auto* Model=NewObject<UStaticMeshComponent>(Preview,NAME_None,RF_Transient);
+            Model->SetStaticMesh(Mesh);
+            Model->SetRelativeLocation(Location);
+            Model->SetCollisionEnabled(ECollisionEnabled::NoCollision);
+            Model->SetGenerateOverlapEvents(false);
+            Model->SetCanEverAffectNavigation(false);
+            Model->SetCastShadow(false);
+            Model->SetMobility(EComponentMobility::Movable);
+            const FName Name=MakeUniqueObjectName(Preview,UStaticMeshComponent::StaticClass(),TEXT("IndustryPreview"));
+            auto Setup=&FPlacementAccess::SetupComponent;
+            auto* Part=Cast<UStaticMeshComponent>((Preview->*Setup)(Parent,Model,Name,NAME_None));
+            if (Part!=Model) Model->DestroyComponent();
+            if (!Part) return nullptr;
+            Part->ComponentTags.AddUnique(TEXT("IndustryDetail"));
+            Part->SetCastShadow(false);
+            Part->SetCollisionEnabled(ECollisionEnabled::NoCollision);
+            Part->SetRelativeLocation(Location);
+            if (!Part->IsRegistered()) Part->RegisterComponent();
+            return Part;
+        }
+
+        static void Guide(AFGBuildableHologram* Preview,USceneComponent* Socket)
+        {
+            // Recreate the native markers after moving the socket, including
+            // on classes whose original markers attach to the root instead.
+            TArray<UStaticMeshComponent*> Guides;
+            if (auto* Belt=Cast<UFGFactoryConnectionComponent>(Socket))
+                Guides=(Preview->*(&FPlacementAccess::SetupFactoryConnectionMesh))(Belt,true,true,Socket);
+            else if (auto* Pipe=Cast<UFGPipeConnectionComponent>(Socket))
+                Guides=(Preview->*(&FPlacementAccess::SetupPipeConnectionMesh))(Pipe,true,true,Socket);
+            else if (auto* Power=Cast<UFGPowerConnectionComponent>(Socket))
+                Guides=(Preview->*(&FPlacementAccess::SetupPowerConnectionMesh))(Power,Socket);
+            for (auto* Part : Guides)
+                if (Part && !Part->IsRegistered()) Part->RegisterComponent();
+        }
+
+        static void Refresh(AFGBuildableHologram* Preview)
+        {
+            // BeginPlay already applied the initial stencil to the stock
+            // components. Reapply it once after creating all replacement parts.
+            auto Apply=&FPlacementAccess::SetMaterialState;
+            (Preview->*Apply)(Preview->GetHologramMaterialState());
+        }
+    };
+
+
+    // The stock actor can already have submitted its decoration before the
+    // profile is applied (notably on save load). Return those handles via
+    // the game-thread API. A later RegisterActor is filtered by the same tag.
+    static void RetireStockMasks(AFGBuildable* Building)
+    {
+        if (Building->GetNetMode()==NM_DedicatedServer) return;
+        const auto Plan=InspectMasks(Building);
+        if (Plan.OnlyFog())
+        {
+            Building->Tags.AddUnique(MaskTag);
+            if (!Building->mPoolHandles.IsEmpty())
+            {
+                auto Handles=MoveTemp(Building->mPoolHandles);
+                FFGBackgroundThread::RemoveHandles(Handles,Building->GetActorLocation(),Building->GetWorld());
+            }
+        }
+        // Some models (Constructor) also store input planes in shared sparse
+        // data. Never edit a vanilla default, its decoration or its children.
+        auto* Original=Building->GetBuildableSparseData();
+        if (Original && !Original->mFogPlaneLocations.IsEmpty())
+        {
+            auto* Field=FindFProperty<FObjectPropertyBase>(AFGBuildable::StaticClass(),TEXT("mBuildableSparseDataCDO"));
+            if (Field && Field->GetObjectPropertyValue_InContainer(Building)==Original)
+                Field->SetObjectPropertyValue_InContainer(Building,WithoutFog(Building,Original));
+        }
+    }
+
+    // Save-loaded wires can already have rendered their cached stock endpoints.
+    // Rebuild the display span through the game's wire helpers. Never disconnect
+    // a circuit, change a saved cost/length or move an unrelated wire endpoint.
+    static void RefreshWire(AFGBuildableWire* Wire)
+    {
+        if (!IsValid(Wire) || Wire->GetNetMode()==NM_DedicatedServer) return;
+        auto* First=Wire->GetConnection(0);
+        auto* Second=Wire->GetConnection(1);
+        if (!IsValid(First) || !IsValid(Second)) return;
+        auto Fitted=[](const UFGCircuitConnectionComponent* Connection)
+        {
+            return Connection->ComponentHasTag(TEXT("IndustryPowerTerminal"));
+        };
+        if (!Fitted(First) && !Fitted(Second)) return;
+        const auto& Existing=Wire->GetWireInstances();
+        if (Existing.IsEmpty()) return;
+        TArray<FWireInstance> Spans;
+        AFGBuildableWire::CreateWireInstancesBetweenConnections(Spans,First,Second,Wire->GetActorTransform());
+        if (Spans.Num()!=Existing.Num()) return;
+        for (int32 I=0;I<Spans.Num();++I)
+        {
+            Spans[I].WireMesh=Existing[I].WireMesh;
+            if (IsValid(Spans[I].WireMesh)) AFGBuildableWire::UpdateWireInstanceMesh(Spans[I]);
+        }
+    }
+
+    static void QueueWire(AFGBuildableWire* Wire)
+    {
+        if (!IsValid(Wire) || Wire->GetNetMode()==NM_DedicatedServer) return;
+        Wire->GetWorldTimerManager().SetTimerForNextTick(FTimerDelegate::CreateWeakLambda(Wire,
+            [Wire](){RefreshWire(Wire);}));
+    }
+
+    static void FitPower(UFGPowerConnectionComponent* Socket,const FTransform& Frame,const FVector& Local)
+    {
+        if (!IsValid(Socket) || Socket->IsHidden()) return;
+        PlaceTerminal(Socket,Frame,Local);
+        TArray<AFGBuildableWire*> Attached;
+        Socket->GetWires(Attached);
+        for (auto* Wire : Attached) QueueWire(Wire);
+    }
+
     static UStaticMeshComponent* Mount(AActor* Actor,USceneComponent* Parent,UStaticMesh* Mesh,
         const FVector& Location,bool Collision=false)
     {
         if (!Mesh) return nullptr;
+        if (auto* Preview=Cast<AFGBuildableHologram>(Actor))
+            return FPlacementAccess::Add(Preview,Parent,Mesh,Location);
         auto* Part=NewObject<UStaticMeshComponent>(Actor,NAME_None,RF_Transient);
         Part->SetMobility(EComponentMobility::Movable);
         Part->SetStaticMesh(Mesh);
@@ -287,9 +417,22 @@ void AIndustryBinding::EndPlay(const EEndPlayReason::Type Reason)
 void AIndustryBinding::QueueActor(AActor* Actor)
 {
     if (!Actor || (!Actor->IsA<AFGHologram>() && !Actor->IsA<AFGBuildable>())) return;
-    // Handle complete actors synchronously. Only deferred blueprint construction
-    // needs another chance after its construction script populates components.
-    if (Actor->IsActorInitialized() && Actor->GetRootComponent() && IndustryNative::Match(Actor))
+    if (auto* Wire=Cast<AFGBuildableWire>(Actor))
+    {
+        // At world load only queue existing spans touching a mapped machine.
+        // Newly constructed spans already use the relocated sockets.
+        for (int32 End=0;End<2;++End)
+            if (auto* Port=Wire->GetConnection(End); IsValid(Port) && Port->GetOwner() && IndustryNative::Match(Port->GetOwner()))
+            {
+                IndustryNative::QueueWire(Wire);
+                break;
+            }
+        return;
+    }
+    // A deferred actor can be initialized before its native BeginPlay sets
+    // up connection markers and pooled decorations. FitPreview also runs
+    // immediately after native BeginPlay for the very first snap query.
+    if (Actor->HasActorBegunPlay() && Actor->GetRootComponent() && IndustryNative::Match(Actor))
     {
         Attach(Actor);
         return;
@@ -408,17 +551,23 @@ void UIndustryPresentation::Bind(AActor* Actor,FName Descriptor)
                     PowerField->SetPropertyValue_InContainer(Building,Settings.PowerMW);
         }
     }
-    UMaterialInterface* PreviewMaterial=nullptr;
+    auto* Preview=Cast<AFGBuildableHologram>(Actor);
+    if (!Building && !Preview) return;
+    // Check native hologram setup before suppressing its original body.
+    auto* Frame=Mount(Actor,Root,Body,FVector::ZeroVector,Building!=nullptr);
+    if (!Frame) return;
     for (auto* Part : Existing)
         if (auto* Mesh=Cast<UMeshComponent>(Part))
         {
             if (Lane(Part)!=INDEX_NONE) continue;
-            if (!Building && !PreviewMaterial && Mesh->GetNumMaterials()>0) PreviewMaterial=Mesh->GetMaterial(0);
+            // A hidden stock component must not keep writing the old silhouette.
+            if (Preview) Mesh->SetRenderCustomDepth(false);
             Mesh->SetHiddenInGame(true,false);
             if (Building) Mesh->SetCollisionEnabled(ECollisionEnabled::NoCollision);
         }
     if (Building)
     {
+        RetireStockMasks(Building);
         Building->Internal_CallRemoveInstances();
         if (Source)
         {
@@ -452,17 +601,25 @@ void UIndustryPresentation::Bind(AActor* Actor,FName Descriptor)
             }
         }
     }
-    auto* Frame=Mount(Actor,Root,Body,FVector::ZeroVector,Building!=nullptr);
     // The deck is load-bearing on the server too. Only holograms omit collision.
     for (auto* Object : Templates)
     {
         if (Object->GetFName()!=TEXT("AccessExtension")) continue;
         auto* Detail=CastChecked<UStaticMeshComponent>(Object);
-        if (auto* Deck=Mount(Actor,Frame,Detail->GetStaticMesh(),Detail->GetRelativeLocation(),Building!=nullptr))
-            if (PreviewMaterial) Deck->SetMaterial(0,PreviewMaterial);
+        Mount(Actor,Frame,Detail->GetStaticMesh(),Detail->GetRelativeLocation(),Building!=nullptr);
     }
     if (Building) TransferAccess(Building,Frame,Templates,Existing,Key,Source!=nullptr);
-    if (PreviewMaterial) Frame->SetMaterial(0,PreviewMaterial);
+    FVector Terminal;
+    if (PowerAnchor(Key,Templates,Terminal))
+    {
+        for (auto* Object : Existing)
+            if (auto* Power=Cast<UFGPowerConnectionComponent>(Object))
+                if (!Power->IsHidden())
+                {
+                    FitPower(Power,Frame->GetComponentTransform(),Terminal);
+                    if (Preview && Render) FPlacementAccess::Guide(Preview,Power);
+                }
+    }
     for (int32 J=0;J<4;++J)
     {
         for (int32 I=0;I<Native[J].Num();++I)
@@ -483,11 +640,24 @@ void UIndustryPresentation::Bind(AActor* Actor,FName Descriptor)
                     if (Mobility==EComponentMobility::Static) Socket->SetMobility(Mobility);
                 }
             }
-            if (!Render || !Building) continue;
+            if (!Render) continue;
+            if (Preview)
+            {
+                FPlacementAccess::Guide(Preview,Socket);
+                continue;
+            }
             const bool Pipe=J>=2,Output=J%2!=0;
-            const FVector Offset(Pipe?-14.:(Source?38.:-63.5),0.,Source||Pipe?0.:-72.384);
+            const auto Local=Source ? Authored[J][I]->GetRelativeTransform() :
+                Socket->GetComponentTransform().GetRelativeTransform(Frame->GetComponentTransform());
+            const auto Pose=TrimPose(Local,Pipe,Source!=nullptr);
             auto Trim=[&](const TCHAR* Name){
-                return Mount(Actor,Socket,LoadObject<UStaticMesh>(nullptr,*IndustryArtPath(Name)),Offset);
+                auto* Detail=Mount(Actor,Frame,LoadObject<UStaticMesh>(nullptr,*IndustryArtPath(Name)),Pose.GetLocation());
+                if (Detail)
+                {
+                    Detail->SetRelativeRotation(Pose.GetRotation());
+                    Detail->SetCastShadow(false);
+                }
+                return Detail;
             };
             if (Pipe || Source) Trim(Pipe?TEXT("SM_Port5Collar"):TEXT("SM_Port5Lining"));
             Trim(Pipe?TEXT("SM_FieldSeal"):TEXT("SM_FieldGuide"));
@@ -512,7 +682,6 @@ void UIndustryPresentation::Bind(AActor* Actor,FName Descriptor)
                     Authored[J][I]->GetRelativeLocation());
                 if (!Cap) continue;
                 Cap->SetRelativeRotation(Authored[J][I]->GetRelativeRotation());
-                if (PreviewMaterial) Cap->SetMaterial(0,PreviewMaterial);
             }
         for (auto* Object : Templates)
         {
@@ -525,9 +694,17 @@ void UIndustryPresentation::Bind(AActor* Actor,FName Descriptor)
                     if (auto* Instance=Mount(Actor,Frame,Detail->GetStaticMesh(),Detail->GetRelativeLocation()))
                     {
                         Instance->SetRelativeTransform(Detail->GetRelativeTransform());
-                        if (PreviewMaterial) Instance->SetMaterial(0,PreviewMaterial);
                     }
                 }
+                continue;
+            }
+            if (Preview)
+            {
+                // No product stock, molten effects or alternate tooling in a
+                // placement ghost. Use the authored idle pose of its hardware.
+                if (Template->Selected && Template->IsVisible())
+                    if (auto* Hardware=Mount(Actor,Frame,Template->GetStaticMesh(),Template->GetRelativeLocation()))
+                        Hardware->SetRelativeTransform(Template->GetRelativeTransform());
                 continue;
             }
             auto* Part=NewObject<UIndustryMachineMotion>(Actor,Template->GetFName(),RF_Transient);
@@ -539,7 +716,6 @@ void UIndustryPresentation::Bind(AActor* Actor,FName Descriptor)
             Part->Selected=Template->Selected;
             Part->PrimaryComponentTick.bStartWithTickEnabled=Building && Part->Kind==2;
             Part->Pose(0,0,0,0);
-            if (PreviewMaterial) Part->SetMaterial(0,PreviewMaterial);
             Part->RegisterComponent();
             if (Template->GetFName()==TEXT("Drive_Toolbench_4"))
             {
@@ -561,10 +737,10 @@ void UIndustryPresentation::Bind(AActor* Actor,FName Descriptor)
         RPM=Drive->RPM;
         Stroke=Drive->Stroke;
         Rotor=Mount(Actor,Frame,Moving,Pivot);
-        if (PreviewMaterial) Rotor->SetMaterial(0,PreviewMaterial);
         Pillar=Drive->Pillar;
         Lens=Mount(Actor,Frame,LoadObject<UStaticMesh>(nullptr,*IndustryArtPath(TEXT("SM_FieldLens"))),Pillar);
     }
+    if (Preview && Render) FPlacementAccess::Refresh(Preview);
     Actor->Tags.AddUnique(TEXT("FactoryIndustry.Fitted"));
     if (Building && Render)
     {

@@ -200,7 +200,14 @@ def verify():
 
 def audit_rows(data):
     rows = data.decode('utf-16' if data.startswith(b'\xff\xfe') else 'utf-8-sig').splitlines()
-    check(len(rows) >= 875 and 'PASS 80 distance assemblies' in rows and all(line.startswith('PASS ') for line in rows) and
+    # The previous Steam build already passed the distance checks. Require
+    # fresh evidence for each fitted stock role, even if other tests grow.
+    catalog = module / 'Source/FactoryIndustry/Private/IndustryNativeRoles.inl'
+    roles = set(re.findall(r'\{TEXT\("[^"]+"\),TEXT\("([^"]+)"\)', catalog.read_text()))
+    suffix = ' trim and terminal alignment at five rotations'
+    checked = {row[5:-len(suffix)] for row in rows if row.endswith(suffix)}
+    check(len(rows) >= 974 and len(roles) == 20 and checked == roles and
+          'PASS 80 distance assemblies' in rows and all(line.startswith('PASS ') for line in rows) and
           'PASS no global production recipe catalogue' in rows, 'Fresh Industry editor audit required')
     return rows
 

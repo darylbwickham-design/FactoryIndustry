@@ -9,6 +9,7 @@
 #if WITH_EDITOR
 #include "StaticMeshResources.h"
 #include "IndustryDistance.h"
+#include "IndustryFitting.h"
 #include "Engine/Texture2D.h"
 #include "Materials/MaterialInstanceConstant.h"
 #include "Serialization/MemoryWriter.h"
@@ -309,6 +310,8 @@ int32 UIndustryAuditCommandlet::Main(const FString& Params)
                     }
             }
         }
+        UStaticMesh* Housing=nullptr;
+        bool PreviewParts=true;
         FString Key=Role.Key;
         if (Key.RemoveFromStart(TEXT("Native.")))
         {
@@ -318,6 +321,8 @@ int32 UIndustryAuditCommandlet::Main(const FString& Params)
                 auto* Mesh=LoadObject<UStaticMesh>(nullptr,*(TEXT("/FactoryIndustry/Works/")+Name+TEXT(".")+Name));
                 Test(Mesh && Mesh->GetMaterial(0) && Mesh->GetNumLODs()>0 &&
                      Mesh->GetBoundingBox().IsValid,TEXT("loaded ")+Name);
+                if (!*Suffix) Housing=Mesh;
+                else PreviewParts=Mesh!=nullptr;
                 if (!Mesh) continue;
                 Inspect(TEXT("Native.")+Key,Name,Mesh,FTransform::Identity);
                 auto Box=Mesh->GetBoundingBox();
@@ -325,6 +330,33 @@ int32 UIndustryAuditCommandlet::Main(const FString& Params)
                     *Key,*Name,*Name,Box.Min.X,Box.Min.Y,Box.Min.Z,Box.Max.X,Box.Max.Y,Box.Max.Z,Mesh->GetNumLODs()));
             }
         }
+
+        // Verify the native templates loaded from this SDK, rather than
+        // inferring terminal counts from the Industry recipe catalogue.
+        int32 PowerCount=0;
+        bool SinglePin=true;
+        TArray<UObject*> Parts;
+        if (auto* Plant=FindIndustryEquipment(Role.Key))
+            Plant->GetDefaultObject()->GetDefaultSubobjects(Parts);
+        FVector LocalPower=FVector::ZeroVector;
+        const bool HasPower=IndustryNative::PowerAnchor(Role.Key,Parts,LocalPower);
+        auto* Stock=Type?Type->GetDefaultObject<AFGBuildable>():nullptr;
+        if (Stock)
+        {
+            const auto Masks=IndustryNative::InspectMasks(Stock);
+            const bool Belts=Role.Lanes[0]+Role.Lanes[1]>0;
+            bool Independent=true;
+            if (auto* Sparse=Stock->GetBuildableSparseData(); Sparse && !Sparse->mFogPlaneLocations.IsEmpty())
+            {
+                const int32 Count=Sparse->mFogPlaneLocations.Num();
+                auto* Copy=IndustryNative::WithoutFog(GetTransientPackage(),Sparse);
+                Independent=Copy!=Sparse && Copy->mFogPlaneLocations.IsEmpty() &&
+                    Sparse->mFogPlaneLocations.Num()==Count && Copy->FogPlaneMesh==Sparse->FogPlaneMesh;
+            }
+            Test(Independent && Masks.OnlyFog()==Belts && !Masks.Other,
+                FString::Printf(TEXT("%s isolated masks %d other pooled %d"),Role.Key,Masks.Fog,Masks.Other));
+        }
+
         auto* Actual=Cast<UBlueprintGeneratedClass>(Type);
         for (auto* C=Actual; C; C=Cast<UBlueprintGeneratedClass>(C->GetSuperClass()))
         {
@@ -334,6 +366,11 @@ int32 UIndustryAuditCommandlet::Main(const FString& Params)
                 auto* Template=Cast<USceneComponent>(Node->GetActualComponentTemplate(Actual));
                 auto* Pipe=Cast<UFGPipeConnectionComponent>(Template);
                 auto* Belt=Cast<UFGFactoryConnectionComponent>(Template);
+                if (auto* Power=Cast<UFGPowerConnectionComponent>(Template); Power && !Power->IsHidden())
+                {
+                    ++PowerCount;
+                    SinglePin&=Power->GetWireConnectionLocations().IsEmpty();
+                }
                 if (!Pipe && !Belt) continue;
                 NativePorts.Add(FString::Printf(TEXT("%s|%s|%s|%d|%s|%s|%s"),Role.Descriptor,
                     *Node->GetVariableName().ToString(),Pipe?TEXT("Pipe"):TEXT("Belt"),
@@ -342,9 +379,72 @@ int32 UIndustryAuditCommandlet::Main(const FString& Params)
                     *Template->GetRelativeRotation().ToString()));
             }
         }
+
+        const bool Unpowered=FName(Role.Key)==TEXT("Native.FrackingExtractor");
+        Test(SinglePin && PowerCount==(Unpowered?0:1) && HasPower==!Unpowered,
+            FString::Printf(TEXT("%s exposed power sockets %d"),Role.Key,PowerCount));
+
+        // Test the terminal against actual render triangles at LOD0. A wire
+        // endpoint should be just inside the insulator or on the cabinet top.
+        for (auto* Object : Parts)
+        {
+            auto* Part=Cast<UStaticMeshComponent>(Object);
+            if (!Part) continue;
+            if (Object->GetFName()==TEXT("HighwaterBody")) Housing=Part->GetStaticMesh();
+            if (auto* Motion=Cast<UIndustryMachineMotion>(Part); Motion && Motion->Selected && Motion->IsVisible())
+                PreviewParts&=Motion->GetStaticMesh()!=nullptr && Motion->GetRelativeTransform().IsValid();
+        }
+        Test(Housing && Housing->GetNumLODs() && PreviewParts,FString(Role.Key)+TEXT(" placement shell and idle hardware"));
+        if (HasPower && Housing && Housing->GetRenderData() && Housing->GetNumLODs())
+        {
+            const auto& LOD=Housing->GetRenderData()->LODResources[0];
+            const auto& VB=LOD.VertexBuffers.PositionVertexBuffer;
+            const auto Indices=LOD.IndexBuffer.GetArrayView();
+            double Clearance=DBL_MAX;
+            for (int32 Triangle=0;Triangle+2<Indices.Num();Triangle+=3)
+            {
+                const FVector A(VB.VertexPosition(Indices[Triangle]));
+                if (FMath::Abs(A.X-LocalPower.X)>150 || FMath::Abs(A.Y-LocalPower.Y)>150 ||
+                    FMath::Abs(A.Z-LocalPower.Z)>100) continue;
+                const FVector B(VB.VertexPosition(Indices[Triangle+1])),C(VB.VertexPosition(Indices[Triangle+2]));
+                if (FVector::CrossProduct(B-A,C-A).IsNearlyZero()) continue;
+                const FVector Near=FMath::ClosestPointOnTriangleToPoint(LocalPower,A,B,C);
+                Clearance=FMath::Min(Clearance,FVector::Dist(Near,LocalPower));
+            }
+            Test(Clearance<6.,FString::Printf(TEXT("%s power %s nearest housing %.2f cm"),Role.Key,*LocalPower.ToString(),Clearance));
+        }
+
         FIndustryEquipment Item;
         Test(Registry->FindEquipment(Role.Key,Item) && Item.NativeDescriptor==Role.Descriptor,
             FString(TEXT("mapping "))+Role.Key);
+        // Exercise the same socket-local transform used to attach the trim
+        // to the frame. Include off-grid yaw, negative coordinates and the
+        // elevated utility models. Do not change a template or spawn a world.
+        bool Aligned=true;
+        for (double Yaw : {0.,45.,90.,180.,270.})
+        {
+            const FTransform Root(FRotator(0,Yaw,0),FVector(-15200,11900,2140));
+            if (HasPower)
+            {
+                auto* Plug=NewObject<UFGPowerConnectionComponent>(GetTransientPackage());
+                IndustryNative::PlaceTerminal(Plug,Root,LocalPower);
+                Aligned&=Plug->GetComponentLocation().Equals(Root.GetLocation()+Root.GetRotation().RotateVector(LocalPower),.001)
+                    && Plug->ComponentHasTag(TEXT("IndustryPowerTerminal"));
+            }
+            for (const auto& Port : Item.Ports)
+            {
+                const bool Authored=!Parts.IsEmpty();
+                const auto Detail=IndustryNative::TrimPose(Port.Local,Port.Pipe,Authored)*Root;
+                const auto Socket=Port.Local*Root;
+                // The pipe collar is authored 14 cm behind its connector.
+                // Belt guides have an offset pivot built into the source mesh.
+                const FVector Mark=Port.Pipe?FVector(14,0,0):FVector(63.5,0,72.384);
+                const FVector Expected=(!Port.Pipe && Authored)?FVector(101.5,0,72.384):FVector::ZeroVector;
+                Aligned&=Detail.TransformPosition(Mark).Equals(Socket.TransformPosition(Expected),.01) &&
+                    Detail.GetRotation().Equals(Socket.GetRotation(),.0001);
+            }
+        }
+        Test(Aligned,FString(Role.Key)+TEXT(" trim and terminal alignment at five rotations"));
     }
     for (auto* Name : {TEXT("SM_FI_BlankPipe"),TEXT("SM_FI_BlankBelt")})
     {

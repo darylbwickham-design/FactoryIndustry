@@ -1,6 +1,7 @@
 #include "Modules/ModuleManager.h"
 #include "IndustryMachinery.h"
 #include "IndustryBinding.h"
+#include "IndustryFitting.h"
 #include "Hologram/FGBuildableHologram.h"
 #include "FGFactoryConnectionComponent.h"
 #include "Hologram/FGConveyorBeltHologram.h"
@@ -39,6 +40,13 @@ class FFactoryIndustryModule final : public FDefaultModuleImpl
   Aim.Normal=Aim.ImpactNormal=Best->GetForwardVector();
   if(!Scope(Preview,Aim))Scope(Preview,Hit);
  }
+    // The decoration pool can register after the presentation has been
+    // fitted. Only the audited fog-only actors opt out of that registration.
+    static void SkipStockFog(TCallScope<void(*)(AActor*,float)>& Scope,AActor* Actor,float)
+    {
+        if (Actor && Actor->ActorHasTag(IndustryNative::MaskTag)) Scope.Cancel();
+    }
+    FDelegateHandle PoolHandle;
     FDelegateHandle HologramHandle;
     FDelegateHandle SnapHandle;
     FDelegateHandle ClearanceHandle;
@@ -46,6 +54,7 @@ public:
     void StartupModule() override
     {
 #if !WITH_EDITOR
+        PoolHandle=SUBSCRIBE_METHOD(FFGBackgroundThread::RegisterActor,&FFactoryIndustryModule::SkipStockFog);
         if (const auto* Placement=GetDefault<AFGBuildableHologram>())
             HologramHandle=SUBSCRIBE_METHOD_VIRTUAL_AFTER(AFGBuildableHologram::BeginPlay,Placement,&UIndustryPresentation::FitPreview);
         if (const auto* Sample = GetDefault<AFGConveyorBeltHologram>())
@@ -60,6 +69,7 @@ public:
     void ShutdownModule() override
     {
 #if !WITH_EDITOR
+        if (PoolHandle.IsValid()) UNSUBSCRIBE_METHOD(FFGBackgroundThread::RegisterActor,PoolHandle);
         if (HologramHandle.IsValid()) UNSUBSCRIBE_METHOD(AFGBuildableHologram::BeginPlay,HologramHandle);
         if (SnapHandle.IsValid()) UNSUBSCRIBE_METHOD(AFGConveyorBeltHologram::TrySnapToActor, SnapHandle);
         if (ClearanceHandle.IsValid()) UNSUBSCRIBE_METHOD(AFGConveyorBeltHologram::GetIgnoredClearanceActors, ClearanceHandle);

@@ -2,6 +2,7 @@
 from pathlib import Path
 from unittest import TestCase, main, mock
 import runpy
+import re
 
 package = runpy.run_path(str(Path(__file__).with_name("package-local.py")))
 scope = package["inputs"].__globals__
@@ -56,7 +57,15 @@ class IndustryInputs(TestCase):
         with self.assertRaisesRegex(RuntimeError, "Fresh Industry"):
             package["audit_rows"](b"PASS no global production recipe catalogue\n" + b"PASS editor check\n"*874)
         rows = b"PASS no global production recipe catalogue\nPASS 80 distance assemblies\n" + b"PASS editor check\n"*873
-        self.assertEqual(len(package["audit_rows"](rows)), 875)
+        with self.assertRaisesRegex(RuntimeError, "Fresh Industry"):
+            package["audit_rows"](rows)
+        catalog = package["module"] / "Source/FactoryIndustry/Private/IndustryNativeRoles.inl"
+        keys = re.findall(r'\{TEXT\("[^"]+"\),TEXT\("([^"]+)"\)', catalog.read_text())
+        checks = [f"PASS {key} trim and terminal alignment at five rotations\n".encode() for key in keys]
+        rows += b"PASS editor check\n" * 79 + b"".join(checks)
+        self.assertEqual(len(package["audit_rows"](rows)), 974)
+        with self.assertRaisesRegex(RuntimeError, "Fresh Industry"):
+            package["audit_rows"](rows.replace(checks[-1], checks[0]))
         with self.assertRaises(RuntimeError):
             package["audit_rows"](rows + b"FAIL test\n")
 
